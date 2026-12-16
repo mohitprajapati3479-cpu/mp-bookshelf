@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1915'/%3E%3Crect x='14' y='14' width='16' height='36' rx='3' fill='%23b55a2e'/%3E%3Crect x='34' y='14' width='16' height='36' rx='3' fill='%23e5dfd5'/%3E%3C/svg%3E">
 <title>MP Bookshelf — HD Reader &amp; Book Chat</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -145,7 +146,7 @@
 </div>
 
 <script type="module">
-import { getCustomBooks, mountBookChat } from './book_chat.js';
+import { getCustomBooks, mountBookChat, dataUrlToBlobUrl } from './book_chat.js';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
@@ -199,9 +200,24 @@ $('#stBooks').onclick = () => setSideTab('books');
 $('#stChaps').onclick = () => setSideTab('chaps');
 $('#q').oninput = () => renderSide();
 
+const BLOB_URLS = new Map();
 function pdfHref(b) {
-  if (b.pdf_data_url) return b.pdf_data_url;
-  return b.pdf_url ? ('./' + encodeURI(b.pdf_url)) : '';
+  if (!b) return '';
+  if (b.pdf_data_url) {
+    if (!BLOB_URLS.has(b.id)) BLOB_URLS.set(b.id, dataUrlToBlobUrl(b.pdf_data_url));
+    return BLOB_URLS.get(b.id);
+  }
+  return b.pdf_url ? ('./' + b.pdf_url.split('/').map(encodeURIComponent).join('/')) : '';
+}
+
+function setPdfFrame(src) {
+  const oldFrame = $('#pdfFrame');
+  const nextFrame = document.createElement('iframe');
+  nextFrame.id = 'pdfFrame';
+  nextFrame.title = 'Book PDF';
+  nextFrame.hidden = !src;
+  if (src) nextFrame.src = src;
+  oldFrame.replaceWith(nextFrame);
 }
 
 function jumpPdf(page) {
@@ -209,7 +225,7 @@ function jumpPdf(page) {
   const href = pdfHref(CUR);
   if (!href) return;
   if (MODE === 'sum') setMode('split');
-  $('#pdfFrame').src = href + '#page=' + page;
+  setPdfFrame(href + '#page=' + page);
   $('#pdfPageBadge').textContent = 'Page ' + page;
 }
 
@@ -296,9 +312,8 @@ function selectBook(id, switchToChaps = false) {
   $('#pdfName').textContent = '1. Written PDF · ' + CUR.title;
   $('#pdfTabLink').href = href || '#';
   $('#pdfTabLink').hidden = !href;
-  $('#pdfFrame').hidden = !href;
   $('#noPdf').hidden = Boolean(href);
-  if (href) $('#pdfFrame').src = href + '#page=1';
+  setPdfFrame(href ? (href + '#page=1') : '');
   $('#pdfPageBadge').textContent = 'Page 1';
   renderSummary();
   if (switchToChaps) setSideTab('chaps');
@@ -321,8 +336,12 @@ const baseBooks = await fetch('./books-files/index.json').then(r => r.json()).ca
 const customBooks = await getCustomBooks();
 BOOKS = [...baseBooks, ...customBooks];
 $('#stBooks').textContent = `Books (${BOOKS.length})`;
-const hashId = location.hash.slice(1);
+const hashId = decodeURIComponent(location.hash.slice(1));
 selectBook(hashId || BOOKS[0]?.id, Boolean(hashId));
+window.addEventListener('hashchange', () => {
+  const nextId = decodeURIComponent(location.hash.slice(1));
+  if (nextId && nextId !== CUR?.id) selectBook(nextId, true);
+});
 </script>
 </body>
 </html>

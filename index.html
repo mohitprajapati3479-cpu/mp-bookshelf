@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1915'/%3E%3Crect x='14' y='14' width='16' height='36' rx='3' fill='%23b55a2e'/%3E%3Crect x='34' y='14' width='16' height='36' rx='3' fill='%23e5dfd5'/%3E%3C/svg%3E">
 <title>MP Bookshelf</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:wght@400;500;600&family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&family=DM+Serif+Display&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -194,7 +195,7 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import {
   isStaticHost, getCustomBooks, saveCustomBook,
-  loadLocalEntries, saveLocalEntry, loadLocalMeta, saveLocalMeta, mountBookChat
+  loadLocalEntries, saveLocalEntry, loadLocalMeta, saveLocalMeta, mountBookChat, dataUrlToBlobUrl
 } from './book_chat.js';
 
 const $ = s => document.querySelector(s);
@@ -274,10 +275,10 @@ function preload(list) {
 }
 preload(pages);
 
-await Promise.all([
+Promise.all([
   '600 40px "Inter"', '600 40px "Noto Sans Devanagari"', '600 40px "Noto Sans Gujarati"',
   '600 60px "Cormorant Garamond"', '700 60px "Cormorant Garamond"'
-].map(f => document.fonts.load(f).catch(() => null)));
+].map(f => document.fonts.load(f).catch(() => null))).then(() => { if (cur && !busy) redraw(); });
 
 // ---------- renderer / scene ----------
 const renderer = new THREE.WebGLRenderer({ canvas: $('#gl'), antialias: true });
@@ -399,21 +400,14 @@ const EDGE = tex(pageEdges());
 // ---------- bookcase (3 compartments: Years, Categories, Books) ----------
 const woodMat = new THREE.MeshStandardMaterial({ map: tex(wood(), true, [2, 1]), roughness: .75, metalness: 0, envMapIntensity: .3 });
 const backMat = new THREE.MeshStandardMaterial({ map: tex(wood('#2c1b10'), true, [1, 3]), roughness: .9, envMapIntensity: .2 });
-const box = (w, h, d, m, x, y, z, cast = true) => { const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); o.position.set(x, y, z); o.castShadow = cast; o.receiveShadow = true; scene.add(o); return o; };
+const box = (w, h, d, m, x, y, z, cast = true, parent = scene) => { const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); o.position.set(x, y, z); o.castShadow = cast; o.receiveShadow = true; parent.add(o); return o; };
 
 const ROWH = 2.8, PER_BOOKS = 12;
-const bookRows = Math.max(2, Math.ceil(BOOK_LIST.length / PER_BOOKS));
-const totalLowerRows = bookRows; // Books rows start at SHELF[0] (-2.59) and go down!
-const topY = 5.9, botY = -2.66 - (totalLowerRows - 1) * ROWH;
-const caseH = topY - botY + 0.14;
-const caseMidY = (topY + botY) / 2;
-
-box(7.9, caseH, .1, backMat, 0, caseMidY, -2.05, false);
-for (const x of [-3.98, 3.98]) box(.16, caseH, 2.25, woodMat, x, caseMidY, -.98, true);
+const topY = 5.9;
 for (const y of [5.9, 3.02, 0.14, -2.66]) box(7.9, .14, 2.15, woodMat, 0, y, -1, true);
-for (let r = 1; r < totalLowerRows; r++) box(7.9, .14, 2.15, woodMat, 0, -2.66 - r * ROWH, -1, true);
 const wall = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0x1b120b, roughness: 1 }));
-wall.position.set(0, caseMidY, -2.2); wall.receiveShadow = true; scene.add(wall);
+wall.position.set(0, 1.0, -2.2); wall.receiveShadow = true; scene.add(wall);
+const booksGroup = new THREE.Group(); scene.add(booksGroup);
 
 // ---------- books placement ----------
 const SHELF = [-2.59, .21, 3.09]; // [Books row 0, Categories (middle), Years (top)]
@@ -455,8 +449,8 @@ function buildBook({ W, H, T, color, label, subtitle = 'Journal' }) {
   return b;
 }
 
-function place(b, x, shelfY, z = 0, lean = 0) {
-  const holder = new THREE.Group(); holder.position.set(x, shelfY + b.H / 2, z); scene.add(holder);
+function place(b, x, shelfY, z = 0, lean = 0, parent = scene) {
+  const holder = new THREE.Group(); holder.position.set(x, shelfY + b.H / 2, z); parent.add(holder);
   b.restQ = new THREE.Quaternion().setFromEuler(new THREE.Euler(0, Math.PI / 2, lean));
   b.book.quaternion.copy(b.restQ); holder.add(b.book); b.holder = holder; return b;
 }
@@ -486,19 +480,32 @@ catList.forEach((c, j) => {
 fillers(-3.86, catX0 - .15, SHELF[1]);
 fillers(catX0 + catList.length * .5 + .1, 3.86, SHELF[1]);
 
-// 3. Dedicated Books Khana (SHELF[0] and lower rows): Every single PDF Book individually!
+let maxRow = 2;
 function placeBookItem(bk, idx) {
   const r = Math.floor(idx / PER_BOOKS), c = idx % PER_BOOKS;
   const rowCount = Math.min(PER_BOOKS, BOOK_LIST.length - r * PER_BOOKS);
   const step = Math.min(0.56, 7.2 / Math.max(1, rowCount));
   const x0 = -(rowCount * step) / 2;
-  const b = place(buildBook({ W: 1.7, H: 2.35, T: Math.min(0.42, step - 0.08), color: BCOL[idx % BCOL.length], label: bk.title, subtitle: bk.lang || 'Book' }), x0 + c * step + .0355, SHELF[0] - r * ROWH);
+  const b = place(buildBook({ W: 1.7, H: 2.35, T: Math.min(0.42, step - 0.08), color: BCOL[idx % BCOL.length], label: bk.title, subtitle: bk.lang || 'Book' }), x0 + c * step + .0355, SHELF[0] - r * ROWH, 0, 0, booksGroup);
   b.pdfBook = bk; b.key = 'bk:' + bk.id; books[b.key] = b;
 }
-BOOK_LIST.forEach((bk, idx) => placeBookItem(bk, idx));
+function rebuildBooksShelf() {
+  booksGroup.clear();
+  for (const k of Object.keys(books)) { if (k.startsWith('bk:')) delete books[k]; }
+  const bookRows = Math.max(2, Math.ceil(BOOK_LIST.length / PER_BOOKS));
+  const botY = -2.66 - (bookRows - 1) * ROWH;
+  const caseH = topY - botY + 0.14;
+  const caseMidY = (topY + botY) / 2;
+  box(7.9, caseH, .1, backMat, 0, caseMidY, -2.05, false, booksGroup);
+  for (const x of [-3.98, 3.98]) box(.16, caseH, 2.25, woodMat, x, caseMidY, -.98, true, booksGroup);
+  for (let r = 1; r < bookRows; r++) box(7.9, .14, 2.15, woodMat, 0, -2.66 - r * ROWH, -1, true, booksGroup);
+  wall.position.y = caseMidY;
+  maxRow = bookRows;
+  BOOK_LIST.forEach((bk, idx) => placeBookItem(bk, idx));
+}
+rebuildBooksShelf();
 
 let camRow = 1; // Start showing Categories + Books Row 1 right away!
-const maxRow = totalLowerRows; // 0=Top(Years+Cats), 1=Mid(Cats+Books1), 2=Books1+Books2
 const yearBooks = () => Object.values(books);
 
 // ---------- tweens ----------
@@ -566,9 +573,14 @@ function arrows(sp) {
 }
 
 // ---------- Individual PDF Book Spreads (1. Written Part -> 2. Chapter-by-Chapter Summarization) ----------
+const BOOK_BLOB_URLS = new Map();
 function openBookPdfUrl(bk, page = 1) {
-  if (bk.pdf_data_url) { window.open(bk.pdf_data_url, '_blank'); return; }
-  location.href = './books.html#' + bk.id;
+  if (bk.pdf_data_url) {
+    if (!BOOK_BLOB_URLS.has(bk.id)) BOOK_BLOB_URLS.set(bk.id, dataUrlToBlobUrl(bk.pdf_data_url));
+    window.open(BOOK_BLOB_URLS.get(bk.id) + '#page=' + page, '_blank');
+    return;
+  }
+  location.href = './books.html#' + encodeURIComponent(bk.id);
 }
 
 function pdfBookSpread(bk, i = 0) {
@@ -1063,7 +1075,7 @@ $('#saveBookBtn').onclick = async () => {
   };
   await saveCustomBook(bk);
   BOOK_LIST.push(bk);
-  placeBookItem(bk, BOOK_LIST.length - 1);
+  rebuildBooksShelf();
   bookChat.syncScope();
   $('#addBookMsg').textContent = `Added "${title}" to the 3D Books Shelf!`;
   $('#newBookPdf').value = ''; $('#newBookTitle').value = ''; $('#newBookOverview').value = ''; $('#newBookChaps').value = '';
@@ -1118,6 +1130,8 @@ const bookChat = mountBookChat({
     const bk = BOOK_LIST.find(x => x.id === bookId);
     if (!bk) return;
     bookChat.close();
+    stopDemo();
+    while (busy) await new Promise(r => setTimeout(r, 40));
     if (mode === 'read') await closeBook();
     camRow = 2;
     await openBook('bk:' + bookId);
@@ -1284,10 +1298,18 @@ $('#otd').textContent = `On this day · ${TODAY.getDate()} ${MS[TODAY.getMonth()
 $('#otd').onclick = () => jumpTo(thisYear, todayStr);
 
 addEventListener('wheel', e => { if (mode !== 'shelf' || !$('#addModal').hidden || !$('#fontModal').hidden) return; wheelAcc += e.deltaY; if (performance.now() < wheelLock || Math.abs(wheelAcc) < 40) return; scrollRow(Math.sign(wheelAcc)); wheelAcc = 0; wheelLock = performance.now() + 500; }, { passive: true });
-addEventListener('keydown', e => { if (e.target.matches?.('input, textarea, select') || demoOn) return;
+function stopDemo() {
+  if (!demoOn) return;
+  demoStop = true; paused = false; demoOn = false;
+  document.body.classList.remove('demo');
+  crumbs();
+}
+addEventListener('keydown', e => {
+  if (e.key === 'Escape' && demoOn) { stopDemo(); return; }
+  if (e.target.matches?.('input, textarea, select') || demoOn) return;
   if (mode === 'read' && e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (mode === 'read' && e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
   if (mode === 'shelf' && e.key === 'ArrowDown') { e.preventDefault(); scrollRow(1); } if (mode === 'shelf' && e.key === 'ArrowUp') { e.preventDefault(); scrollRow(-1); }
-  if (e.key === 'Escape' || e.key === 'Backspace') back();
+  if (e.key === 'Escape') back();
   if (e.key === 'l' || e.key === 'L') pullCord();
 });
 addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); if (mode === 'read') reading.book.position.copy(readPose(reading)); });
@@ -1337,7 +1359,12 @@ renderer.setAnimationLoop(() => {
   renderer.render(scene, camera);
 });
 crumbs();
-$('#load').style.opacity = 0; setTimeout(() => $('#load')?.remove(), 500);
+const loadEl = $('#load');
+if (loadEl) {
+  loadEl.style.pointerEvents = 'none';
+  loadEl.style.opacity = '0';
+  setTimeout(() => loadEl.remove(), 500);
+}
 </script>
 </body>
 </html>

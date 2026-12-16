@@ -74,7 +74,15 @@ export function saveLocalMeta(m) {
   try { localStorage.setItem('mp_local_meta', JSON.stringify(m)); } catch {}
 }
 
-export function getBookChatKey() {
+export function dataUrlToBlobUrl(dataUrl) {
+  if (!dataUrl || !dataUrl.startsWith('data:')) return dataUrl || '';
+  const [head, b64] = dataUrl.split(',');
+  const mime = (head.match(/data:([^;]+)/) || ['', 'application/pdf'])[1];
+  const bin = atob(b64);
+  const arr = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+  return URL.createObjectURL(new Blob([arr], { type: mime }));
+}
   try { return localStorage.getItem('mp_gemini_key') || ''; } catch { return ''; }
 }
 
@@ -177,10 +185,11 @@ export function mountBookChat({ getBooks, getActiveBookId, onOpenChapter }) {
     </header>
     <div class="cbar">
       <select id="mpChatScope" aria-label="Book scope"></select>
-      <div id="mpChatKeyBox" hidden style="display:flex;gap:6px;align-items:center">
-        <input type="password" id="mpChatKeyIn" placeholder="Optional Gemini API key (saved in browser)">
+      <form id="mpChatKeyBox" style="display:none;gap:6px;align-items:center" onsubmit="return false">
+        <input type="text" autocomplete="username" hidden aria-hidden="true">
+        <input type="password" id="mpChatKeyIn" autocomplete="new-password" placeholder="Optional Gemini API key (saved in browser)">
         <button type="button" class="cclose" id="mpChatKeySave">Save</button>
-      </div>
+      </form>
     </div>
     <div class="cmsgs" id="mpChatMsgs">
       <div class="msg bot">
@@ -204,7 +213,6 @@ export function mountBookChat({ getBooks, getActiveBookId, onOpenChapter }) {
   const msgs = el.querySelector('#mpChatMsgs');
   const scopeSel = el.querySelector('#mpChatScope');
   const keyBox = el.querySelector('#mpChatKeyBox');
-  keyBox.style.display = 'none';
 
   el.querySelector('#mpChatKeyBtn').onclick = () => {
     const show = keyBox.style.display === 'none';
