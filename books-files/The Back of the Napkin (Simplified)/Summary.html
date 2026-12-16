@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Back of the Napkin (Simplified) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>The Back of the Napkin (Simplified)</h1><div class="meta">MP Bookshelf · Dan Roam (Simplified Edition) · 310 pages · 5.97 MB · 16 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="The Back of the Napkin (Simplified).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (16)</h2><a href="#ch-1" onclick="jumpPdf(5)"><span class="cn">Chapter 1 — A Whole New Way of Looking at Business</span><span class="cp">p.5</span></a>
+<a href="#ch-2" onclick="jumpPdf(20)"><span class="cn">Chapter 2 — Which Problems, Which Pictures, and Who Is &#x27;We&#x27;?</span><span class="cp">p.20</span></a>
+<a href="#ch-3" onclick="jumpPdf(47)"><span class="cn">Chapter 3 — The Four Steps of Visual Thinking</span><span class="cp">p.47</span></a>
+<a href="#ch-4" onclick="jumpPdf(69)"><span class="cn">Chapter 4 — No Thanks, Just Looking</span><span class="cp">p.69</span></a>
+<a href="#ch-5" onclick="jumpPdf(91)"><span class="cn">Chapter 5 — The Six Ways of Seeing</span><span class="cp">p.91</span></a>
+<a href="#ch-6" onclick="jumpPdf(111)"><span class="cn">Chapter 6 — The SQVID</span><span class="cp">p.111</span></a>
+<a href="#ch-7" onclick="jumpPdf(129)"><span class="cn">Chapter 7 — Frameworks for Showing</span><span class="cp">p.129</span></a>
+<a href="#ch-8" onclick="jumpPdf(149)"><span class="cn">Chapter 8 — Showing and the Visual Thinking MBA</span><span class="cp">p.149</span></a>
+<a href="#ch-9" onclick="jumpPdf(160)"><span class="cn">Chapter 9 — Who Are Our Customers?</span><span class="cp">p.160</span></a>
+<a href="#ch-10" onclick="jumpPdf(177)"><span class="cn">Chapter 10 — How Many Are Buying?</span><span class="cp">p.177</span></a>
+<a href="#ch-11" onclick="jumpPdf(196)"><span class="cn">Chapter 11 — Where Is Our Business?</span><span class="cp">p.196</span></a>
+<a href="#ch-12" onclick="jumpPdf(221)"><span class="cn">Chapter 12 — When Can We Fix Things?</span><span class="cp">p.221</span></a>
+<a href="#ch-13" onclick="jumpPdf(242)"><span class="cn">Chapter 13 — How Can We Improve Our Business?</span><span class="cp">p.242</span></a>
+<a href="#ch-14" onclick="jumpPdf(255)"><span class="cn">Chapter 14 — Why Should We Even Bother?</span><span class="cp">p.255</span></a>
+<a href="#ch-15" onclick="jumpPdf(276)"><span class="cn">Chapter 15 — Show-and-Tell in Business</span><span class="cp">p.276</span></a>
+<a href="#ch-16" onclick="jumpPdf(295)"><span class="cn">Chapter 16 — Drawing Conclusions</span><span class="cp">p.295</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="The Back of the Napkin (Simplified).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>Dan Roam&#x27;s classic visual problem-solving guide in clear simplified format: how anyone can use simple pen-and-paper drawings to understand complex business problems, find hidden patterns, and explain solutions clearly.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>Chapter 1 — A Whole New Way of Looking at Business</h3><button class="jbtn" type="button" onclick="jumpPdf(5)">Pages 5–19 · Open in PDF →</button></div><p class="csum">Business at its core is solving problems. Visual thinking uses simple pictures—not artistic talent—to clarify your own thoughts first and then create a shared language with others.</p><ul class=pts><li>Simple sketches help you think before they help you present.</li><li>Visual thinking is about clarity, not making pretty art.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>Chapter 2 — Which Problems, Which Pictures, and Who Is &#x27;We&#x27;?</h3><button class="jbtn" type="button" onclick="jumpPdf(20)">Pages 20–46 · Open in PDF →</button></div><p class="csum">Identifies the three types of thinkers in every organization (Black Pen/Builders, Yellow Pen/Analyzers, Red Pen/Connectors) and matches problem types to visual clarity.</p><ul class=pts><li>Black Pen draws straight to action; Yellow Pen adds questions; Red Pen connects the big picture.</li><li>Every role can use visual thinking without being an artist.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>Chapter 3 — The Four Steps of Visual Thinking</h3><button class="jbtn" type="button" onclick="jumpPdf(47)">Pages 47–68 · Open in PDF →</button></div><p class="csum">Introduces the core 4-step loop: Look (gather raw data), See (spot key patterns), Imagine (manipulate and test ideas), and Show (present clearly to others).</p><ul class=pts><li>Look -&gt; See -&gt; Imagine -&gt; Show turns messy info into action.</li><li>Do not jump straight to Showing before Seeing what actually matters.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>Chapter 4 — No Thanks, Just Looking</h3><button class="jbtn" type="button" onclick="jumpPdf(69)">Pages 69–90 · Open in PDF →</button></div><p class="csum">Explains the Look step in detail: collect broad observations, lay everything side-by-side in one view, and strip away noise so relationships jump out.</p><ul class=pts><li>Collect -&gt; Lay out -&gt; Compare side-by-side.</li><li>Never keep related facts trapped in separate files when comparing them.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>Chapter 5 — The Six Ways of Seeing</h3><button class="jbtn" type="button" onclick="jumpPdf(91)">Pages 91–110 · Open in PDF →</button></div><p class="csum">Shows how every problem breaks down into 6 universal questions: Who/What, How Much, Where, When, How, and Why—each pairing naturally with one specific type of picture.</p><ul class=pts><li>Who/What -&gt; Portrait; How Much -&gt; Chart; Where -&gt; Map.</li><li>When -&gt; Timeline; How -&gt; Flowchart; Why -&gt; Multi-variable plot.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>Chapter 6 — The SQVID</h3><button class="jbtn" type="button" onclick="jumpPdf(111)">Pages 111–128 · Open in PDF →</button></div><p class="csum">Presents the SQVID mental dial for Imagine: test every idea across 5 contrasts—Simple vs Elaborate, Qualitative vs Quantitative, Vision vs Execution, Individual vs Comparison, Change vs Status Quo.</p><ul class=pts><li>Use SQVID to refine an idea before drawing it for an audience.</li><li>Tailor the level of detail to what the decision actually requires.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>Chapter 7 — Frameworks for Showing</h3><button class="jbtn" type="button" onclick="jumpPdf(129)">Pages 129–148 · Open in PDF →</button></div><p class="csum">Turns the 6 Ways of Seeing + SQVID into the Visual Thinking Codex—a lookup grid that tells you exactly which chart or diagram to draw for any situation.</p><ul class=pts><li>Match your question type directly to its natural visual framework.</li><li>A napkin + pen is best for early discovery; computers are for final polish.</li></ul></article>
+<article class="card" id="ch-8"><div class="chead"><h3>Chapter 8 — Showing and the Visual Thinking MBA</h3><button class="jbtn" type="button" onclick="jumpPdf(149)">Pages 149–159 · Open in PDF →</button></div><p class="csum">Applies the entire Visual Thinking toolkit to real business strategy and leadership, showing how executives diagnose company challenges on one page.</p><ul class=pts><li>Complex MBA frameworks simplify dramatically into 6 visual building blocks.</li><li>Lead meetings at a whiteboard to build shared understanding fast.</li></ul></article>
+<article class="card" id="ch-9"><div class="chead"><h3>Chapter 9 — Who Are Our Customers?</h3><button class="jbtn" type="button" onclick="jumpPdf(160)">Pages 160–176 · Open in PDF →</button></div><p class="csum">Demonstrates Who/What thinking using Portrait diagrams to map who your real customers are, what motivates them, and where segments differ.</p><ul class=pts><li>Draw customer portraits to align product, sales, and support teams.</li><li>Separate real buyer behavior from assumptions.</li></ul></article>
+<article class="card" id="ch-10"><div class="chead"><h3>Chapter 10 — How Many Are Buying?</h3><button class="jbtn" type="button" onclick="jumpPdf(177)">Pages 177–195 · Open in PDF →</button></div><p class="csum">Uses How Much charts (bars, pies, ratios) to compare quantities, sales numbers, and conversion bottlenecks visually.</p><ul class=pts><li>Quantify key segments side-by-side so priorities become obvious.</li><li>Charts reveal disproportionate winners and leaks immediately.</li></ul></article>
+<article class="card" id="ch-11"><div class="chead"><h3>Chapter 11 — Where Is Our Business?</h3><button class="jbtn" type="button" onclick="jumpPdf(196)">Pages 196–220 · Open in PDF →</button></div><p class="csum">Applies Where thinking through Maps—both physical geography and conceptual landscape maps showing competitors, channels, and market gaps.</p><ul class=pts><li>Maps reveal overlap, whitespace, and distribution gaps.</li><li>Position competitors visually to see where you actually stand out.</li></ul></article>
+<article class="card" id="ch-12"><div class="chead"><h3>Chapter 12 — When Can We Fix Things?</h3><button class="jbtn" type="button" onclick="jumpPdf(221)">Pages 221–241 · Open in PDF →</button></div><p class="csum">Applies When thinking via Timelines to sequence dependencies, milestones, and realistic recovery schedules.</p><ul class=pts><li>Put events and tasks on a single timeline to spot bottlenecks.</li><li>Sequence fixes in the right order instead of rushing everything at once.</li></ul></article>
+<article class="card" id="ch-13"><div class="chead"><h3>Chapter 13 — How Can We Improve Our Business?</h3><button class="jbtn" type="button" onclick="jumpPdf(242)">Pages 242–254 · Open in PDF →</button></div><p class="csum">Uses How thinking via Flowcharts to trace step-by-step operations, handoffs, and broken workflows.</p><ul class=pts><li>Draw the actual end-to-end workflow to spot wasted steps.</li><li>Fix system bottlenecks rather than blaming individuals.</li></ul></article>
+<article class="card" id="ch-14"><div class="chead"><h3>Chapter 14 — Why Should We Even Bother?</h3><button class="jbtn" type="button" onclick="jumpPdf(255)">Pages 255–275 · Open in PDF →</button></div><p class="csum">Tackles Why questions using Multi-Variable Plots to connect cause-and-effect across multiple changing factors.</p><ul class=pts><li>Combine multiple variables on one plot to see why outcomes shift.</li><li>Connect daily execution back to long-term purpose.</li></ul></article>
+<article class="card" id="ch-15"><div class="chead"><h3>Chapter 15 — Show-and-Tell in Business</h3><button class="jbtn" type="button" onclick="jumpPdf(276)">Pages 276–294 · Open in PDF →</button></div><p class="csum">Breaks down how to deliver memorable presentations by telling a clear visual story rather than reading crowded text slides.</p><ul class=pts><li>Draw live or reveal simple visuals step by step.</li><li>Keep audience engagement open instead of hiding behind a script.</li></ul></article>
+<article class="card" id="ch-16"><div class="chead"><h3>Chapter 16 — Drawing Conclusions</h3><button class="jbtn" type="button" onclick="jumpPdf(295)">Pages 295–310 · Open in PDF →</button></div><p class="csum">Recaps the complete 3 -&gt; 4 -&gt; 5 -&gt; 6 formula (3 tools, 4 steps, 5 SQVID questions, 6 ways of seeing) as an everyday Swiss Army knife for thinking.</p><ul class=pts><li>3 tools (eyes, mind&#x27;s eye, hand-eye) + 4 steps + 5 SQVID + 6 ways.</li><li>Start small: sketch your next problem on paper before opening slides.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "The Back of the Napkin (Simplified).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

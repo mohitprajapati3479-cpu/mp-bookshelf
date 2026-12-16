@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The New Rules for Men (Simple Language) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>The New Rules for Men (Simple Language)</h1><div class="meta">MP Bookshelf · Esquire (Plain English Breakdown) · 277 pages · 2.98 MB · 11 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="The New Rules for Men (Simple Language).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (11)</h2><a href="#ch-1" onclick="jumpPdf(3)"><span class="cn">Chapter 1: The Opposite Sex</span><span class="cp">p.3</span></a>
+<a href="#ch-2" onclick="jumpPdf(26)"><span class="cn">Chapter 2: Drinking</span><span class="cp">p.26</span></a>
+<a href="#ch-3" onclick="jumpPdf(49)"><span class="cn">Chapter 3: Food</span><span class="cp">p.49</span></a>
+<a href="#ch-4" onclick="jumpPdf(114)"><span class="cn">Chapter 4: Working</span><span class="cp">p.114</span></a>
+<a href="#ch-5" onclick="jumpPdf(140)"><span class="cn">Chapter 5: Travel</span><span class="cp">p.140</span></a>
+<a href="#ch-6" onclick="jumpPdf(167)"><span class="cn">Chapter 6: Style</span><span class="cp">p.167</span></a>
+<a href="#ch-7" onclick="jumpPdf(189)"><span class="cn">Chapter 7: Communication</span><span class="cp">p.189</span></a>
+<a href="#ch-8" onclick="jumpPdf(224)"><span class="cn">Chapter 8: Leisure</span><span class="cp">p.224</span></a>
+<a href="#ch-9" onclick="jumpPdf(236)"><span class="cn">Chapter 9: Grooming</span><span class="cp">p.236</span></a>
+<a href="#ch-10" onclick="jumpPdf(250)"><span class="cn">Chapter 10: Health, Fitness &amp; Aging</span><span class="cp">p.250</span></a>
+<a href="#ch-11" onclick="jumpPdf(261)"><span class="cn">Chapter 11: Domestic Life &amp; Family</span><span class="cp">p.261</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="The New Rules for Men (Simple Language).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>Plain-English rewrite of all 11 chapters (851 rules) of Esquire&#x27;s The New Rules for Men, giving a Simple Explanation, Example, and Key Takeaway for every single rule.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>Chapter 1: The Opposite Sex</h3><button class="jbtn" type="button" onclick="jumpPdf(3)">Pages 3–25 · Open in PDF →</button></div><p class="csum">Translates dating and relationship rules into clear lessons: focus on sincerity, patience, and building emotional comfort rather than dramatic stunts.</p><ul class=pts><li>Sincere personal moments outlast expensive spectacles.</li><li>Build trust before sharing deeply personal creative work.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>Chapter 2: Drinking</h3><button class="jbtn" type="button" onclick="jumpPdf(26)">Pages 26–48 · Open in PDF →</button></div><p class="csum">Clear etiquette on moderation, hosting guests comfortably, and keeping social gatherings enjoyable for everyone.</p><ul class=pts><li>Pace yourself and never brag about excess.</li><li>Make guests feel welcome without pressure.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>Chapter 3: Food</h3><button class="jbtn" type="button" onclick="jumpPdf(49)">Pages 49–113 · Open in PDF →</button></div><p class="csum">Simple culinary advice: fresh ingredients beat complexity, taste hygienically with a clean spoon, and keep extra basics on hand for guests.</p><ul class=pts><li>Good hygiene and quality ingredients are the foundation of cooking.</li><li>Prepare slightly more than needed when hosting.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>Chapter 4: Working</h3><button class="jbtn" type="button" onclick="jumpPdf(114)">Pages 114–139 · Open in PDF →</button></div><p class="csum">Practical career principles on leading through service, taking responsibility, and protecting work-life balance.</p><ul class=pts><li>Support your team when needed without encouraging unhealthy burnout.</li><li>Be dependable and leave politics aside.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>Chapter 5: Travel</h3><button class="jbtn" type="button" onclick="jumpPdf(140)">Pages 140–166 · Open in PDF →</button></div><p class="csum">Straightforward travel habits: plan ahead, pack efficiently, stay polite under delays, and respect local culture.</p><ul class=pts><li>Preparation removes half of travel stress.</li><li>Treat service staff everywhere with respect.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>Chapter 6: Style</h3><button class="jbtn" type="button" onclick="jumpPdf(167)">Pages 167–188 · Open in PDF →</button></div><p class="csum">Easy-to-follow clothing advice centered on clean fit, timeless basics, and dressing appropriately for the people you are meeting.</p><ul class=pts><li>Proper fit beats flashy trends every time.</li><li>Keep essentials clean and well maintained.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>Chapter 7: Communication</h3><button class="jbtn" type="button" onclick="jumpPdf(189)">Pages 189–223 · Open in PDF →</button></div><p class="csum">Explains how to speak clearly, listen without judging by appearances, and handle disagreements respectfully.</p><ul class=pts><li>Get to know individuals instead of judging by names or looks.</li><li>Be direct, respectful, and attentive.</li></ul></article>
+<article class="card" id="ch-8"><div class="chead"><h3>Chapter 8: Leisure</h3><button class="jbtn" type="button" onclick="jumpPdf(224)">Pages 224–235 · Open in PDF →</button></div><p class="csum">Reminds you to make genuine time for hobbies, sports, reading, and friendships.</p><ul class=pts><li>Rest and personal hobbies keep work sustainable.</li><li>Be present when spending time with friends.</li></ul></article>
+<article class="card" id="ch-9"><div class="chead"><h3>Chapter 9: Grooming</h3><button class="jbtn" type="button" onclick="jumpPdf(236)">Pages 236–249 · Open in PDF →</button></div><p class="csum">Covers daily personal care basics simply and practically.</p><ul class=pts><li>Good daily hygiene builds quiet confidence.</li><li>Keep grooming simple and consistent.</li></ul></article>
+<article class="card" id="ch-10"><div class="chead"><h3>Chapter 10: Health, Fitness &amp; Aging</h3><button class="jbtn" type="button" onclick="jumpPdf(250)">Pages 250–260 · Open in PDF →</button></div><p class="csum">Focuses on steady movement, good sleep, and caring for long-term health.</p><ul class=pts><li>Consistency in sleep and movement beats short-lived extremes.</li><li>Take care of health before problems grow.</li></ul></article>
+<article class="card" id="ch-11"><div class="chead"><h3>Chapter 11: Domestic Life &amp; Family</h3><button class="jbtn" type="button" onclick="jumpPdf(261)">Pages 261–277 · Open in PDF →</button></div><p class="csum">Closes with clear reminders for home life: put your phone away with family and practice small, daily acts of care.</p><ul class=pts><li>Give children and loved ones your undivided attention.</li><li>Being a good partner or parent comes from daily small kindnesses.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "The New Rules for Men (Simple Language).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

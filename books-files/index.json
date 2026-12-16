@@ -1,0 +1,4457 @@
+[
+ {
+  "id": "BK001",
+  "folder": "The Back of the Napkin (Simplified)",
+  "pdf_file": "The Back of the Napkin (Simplified).pdf",
+  "pdf_url": "books-files/The Back of the Napkin (Simplified)/The Back of the Napkin (Simplified).pdf",
+  "summary_html_url": "books-files/The Back of the Napkin (Simplified)/Summary.html",
+  "summary_md_url": "books-files/The Back of the Napkin (Simplified)/Summary.md",
+  "cover_url": "pages/BK001.jpg",
+  "title": "The Back of the Napkin (Simplified)",
+  "author": "Dan Roam (Simplified Edition)",
+  "lang": "English",
+  "pages": 310,
+  "size_mb": 5.97,
+  "cats": [
+   "books",
+   "books-comm"
+  ],
+  "overview": "Dan Roam's classic visual problem-solving guide in clear simplified format: how anyone can use simple pen-and-paper drawings to understand complex business problems, find hidden patterns, and explain solutions clearly.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "Chapter 1 — A Whole New Way of Looking at Business",
+    "start": 5,
+    "end": 19,
+    "summary": "Business at its core is solving problems. Visual thinking uses simple pictures—not artistic talent—to clarify your own thoughts first and then create a shared language with others.",
+    "points": [
+     "Simple sketches help you think before they help you present.",
+     "Visual thinking is about clarity, not making pretty art."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Chapter 2 — Which Problems, Which Pictures, and Who Is 'We'?",
+    "start": 20,
+    "end": 46,
+    "summary": "Identifies the three types of thinkers in every organization (Black Pen/Builders, Yellow Pen/Analyzers, Red Pen/Connectors) and matches problem types to visual clarity.",
+    "points": [
+     "Black Pen draws straight to action; Yellow Pen adds questions; Red Pen connects the big picture.",
+     "Every role can use visual thinking without being an artist."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Chapter 3 — The Four Steps of Visual Thinking",
+    "start": 47,
+    "end": 68,
+    "summary": "Introduces the core 4-step loop: Look (gather raw data), See (spot key patterns), Imagine (manipulate and test ideas), and Show (present clearly to others).",
+    "points": [
+     "Look -> See -> Imagine -> Show turns messy info into action.",
+     "Do not jump straight to Showing before Seeing what actually matters."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Chapter 4 — No Thanks, Just Looking",
+    "start": 69,
+    "end": 90,
+    "summary": "Explains the Look step in detail: collect broad observations, lay everything side-by-side in one view, and strip away noise so relationships jump out.",
+    "points": [
+     "Collect -> Lay out -> Compare side-by-side.",
+     "Never keep related facts trapped in separate files when comparing them."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Chapter 5 — The Six Ways of Seeing",
+    "start": 91,
+    "end": 110,
+    "summary": "Shows how every problem breaks down into 6 universal questions: Who/What, How Much, Where, When, How, and Why—each pairing naturally with one specific type of picture.",
+    "points": [
+     "Who/What -> Portrait; How Much -> Chart; Where -> Map.",
+     "When -> Timeline; How -> Flowchart; Why -> Multi-variable plot."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Chapter 6 — The SQVID",
+    "start": 111,
+    "end": 128,
+    "summary": "Presents the SQVID mental dial for Imagine: test every idea across 5 contrasts—Simple vs Elaborate, Qualitative vs Quantitative, Vision vs Execution, Individual vs Comparison, Change vs Status Quo.",
+    "points": [
+     "Use SQVID to refine an idea before drawing it for an audience.",
+     "Tailor the level of detail to what the decision actually requires."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Chapter 7 — Frameworks for Showing",
+    "start": 129,
+    "end": 148,
+    "summary": "Turns the 6 Ways of Seeing + SQVID into the Visual Thinking Codex—a lookup grid that tells you exactly which chart or diagram to draw for any situation.",
+    "points": [
+     "Match your question type directly to its natural visual framework.",
+     "A napkin + pen is best for early discovery; computers are for final polish."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Chapter 8 — Showing and the Visual Thinking MBA",
+    "start": 149,
+    "end": 159,
+    "summary": "Applies the entire Visual Thinking toolkit to real business strategy and leadership, showing how executives diagnose company challenges on one page.",
+    "points": [
+     "Complex MBA frameworks simplify dramatically into 6 visual building blocks.",
+     "Lead meetings at a whiteboard to build shared understanding fast."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Chapter 9 — Who Are Our Customers?",
+    "start": 160,
+    "end": 176,
+    "summary": "Demonstrates Who/What thinking using Portrait diagrams to map who your real customers are, what motivates them, and where segments differ.",
+    "points": [
+     "Draw customer portraits to align product, sales, and support teams.",
+     "Separate real buyer behavior from assumptions."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Chapter 10 — How Many Are Buying?",
+    "start": 177,
+    "end": 195,
+    "summary": "Uses How Much charts (bars, pies, ratios) to compare quantities, sales numbers, and conversion bottlenecks visually.",
+    "points": [
+     "Quantify key segments side-by-side so priorities become obvious.",
+     "Charts reveal disproportionate winners and leaks immediately."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Chapter 11 — Where Is Our Business?",
+    "start": 196,
+    "end": 220,
+    "summary": "Applies Where thinking through Maps—both physical geography and conceptual landscape maps showing competitors, channels, and market gaps.",
+    "points": [
+     "Maps reveal overlap, whitespace, and distribution gaps.",
+     "Position competitors visually to see where you actually stand out."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "Chapter 12 — When Can We Fix Things?",
+    "start": 221,
+    "end": 241,
+    "summary": "Applies When thinking via Timelines to sequence dependencies, milestones, and realistic recovery schedules.",
+    "points": [
+     "Put events and tasks on a single timeline to spot bottlenecks.",
+     "Sequence fixes in the right order instead of rushing everything at once."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "Chapter 13 — How Can We Improve Our Business?",
+    "start": 242,
+    "end": 254,
+    "summary": "Uses How thinking via Flowcharts to trace step-by-step operations, handoffs, and broken workflows.",
+    "points": [
+     "Draw the actual end-to-end workflow to spot wasted steps.",
+     "Fix system bottlenecks rather than blaming individuals."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "Chapter 14 — Why Should We Even Bother?",
+    "start": 255,
+    "end": 275,
+    "summary": "Tackles Why questions using Multi-Variable Plots to connect cause-and-effect across multiple changing factors.",
+    "points": [
+     "Combine multiple variables on one plot to see why outcomes shift.",
+     "Connect daily execution back to long-term purpose."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "Chapter 15 — Show-and-Tell in Business",
+    "start": 276,
+    "end": 294,
+    "summary": "Breaks down how to deliver memorable presentations by telling a clear visual story rather than reading crowded text slides.",
+    "points": [
+     "Draw live or reveal simple visuals step by step.",
+     "Keep audience engagement open instead of hiding behind a script."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "Chapter 16 — Drawing Conclusions",
+    "start": 295,
+    "end": 310,
+    "summary": "Recaps the complete 3 -> 4 -> 5 -> 6 formula (3 tools, 4 steps, 5 SQVID questions, 6 ways of seeing) as an everyday Swiss Army knife for thinking.",
+    "points": [
+     "3 tools (eyes, mind's eye, hand-eye) + 4 steps + 5 SQVID + 6 ways.",
+     "Start small: sketch your next problem on paper before opening slides."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK002",
+  "folder": "द बैक ऑफ द नैपकिन (सिंप्लिफाइड)",
+  "pdf_file": "द बैक ऑफ द नैपकिन (सिंप्लिफाइड).pdf",
+  "pdf_url": "books-files/द बैक ऑफ द नैपकिन (सिंप्लिफाइड)/द बैक ऑफ द नैपकिन (सिंप्लिफाइड).pdf",
+  "summary_html_url": "books-files/द बैक ऑफ द नैपकिन (सिंप्लिफाइड)/Summary.html",
+  "summary_md_url": "books-files/द बैक ऑफ द नैपकिन (सिंप्लिफाइड)/Summary.md",
+  "cover_url": "pages/BK002.jpg",
+  "title": "द बैक ऑफ द नैपकिन (Hindi Simplified)",
+  "author": "Dan Roam (Hindi Edition)",
+  "lang": "Hindi",
+  "pages": 481,
+  "size_mb": 8.61,
+  "cats": [
+   "books",
+   "books-comm",
+   "books-regional"
+  ],
+  "overview": "Dan Roam की प्रसिद्ध पुस्तक 'The Back of the Napkin' का पूरा हिंदी सरल संस्करण—सरल चित्रों और 6×6 फ्रेमवर्क की मदद से व्यापार और जीवन की जटिल समस्याओं को देखने, समझने और समझाने की संपूर्ण मार्गदर्शिका।",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "Chapter 1 — व्यवसाय को देखने का एक बिल्कुल नया तरीका",
+    "start": 5,
+    "end": 18,
+    "summary": "व्यवसाय की असली नींव समस्याओं को हल करना है। सरल चित्र केवल दिखाने के लिए नहीं होते—वे खुद के विचारों को स्पष्ट करने और जटिल बातें जल्दी समझाने का सबसे असरदार माध्यम हैं।",
+    "points": [
+     "Visual Thinking के लिए अच्छा कलाकार होना ज़रूरी नहीं है।",
+     "शुरुआती सोच के लिए पेन और कागज़, अंतिम रूप देने के लिए कंप्यूटर का उपयोग करें।"
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Chapter 2 — कौन-सी समस्याएँ, कौन-सी Pictures, और 'हम' कौन हैं?",
+    "start": 19,
+    "end": 41,
+    "summary": "संगठन में काम करने वाले लोगों की 3 सोच शैलियों (Black, Yellow, Red Pen) और यह समझाता है कि हर व्यक्ति अपनी भूमिका के अनुसार Visual Thinking अपना सकता है।",
+    "points": [
+     "समस्या के प्रकार के अनुसार सही चित्र चुनना ही असली कौशल है।",
+     "Engineers, Writers और Designers तीनों इसका अलग तरह से लाभ उठा सकते हैं।"
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Chapter 3 — Visual Thinking के चार Steps",
+    "start": 42,
+    "end": 66,
+    "summary": "Visual Thinking के 4 मुख्य चरण: Look (डेटा जुटाना), See (पैटर्न पहचानना), Imagine (नए विचार गढ़ना), और Show (दूसरों को दिखाना)।",
+    "points": [
+     "Look -> See -> Imagine -> Show का क्रम अपनाने से कोई महत्वपूर्ण बिंदु नहीं छूटता।",
+     "बिना देखे (See) सीधे दिखाने (Show) की गलती से बचें।"
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Chapter 4 — No Thanks, Just Looking",
+    "start": 67,
+    "end": 94,
+    "summary": "Look चरण को विस्तार से समझाता है—सभी जानकारी को एक साथ अगल-बगल (side by side) रखकर देखने से छिपे हुए संबंध तुरंत दिखाई देते हैं।",
+    "points": [
+     "Collect -> Lay out -> Compare का नियम अपनाएं।",
+     "अलग-अलग फ़ाइलों में जानकारी बिखेरने के बजाय एक पेज पर तुलना करें।"
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Chapter 5 — The Six Ways of Seeing (देखने के 6 तरीके)",
+    "start": 95,
+    "end": 127,
+    "summary": "हर समस्या 6 बुनियादी सवालों में टूटती है: Who/What, How Much, Where, When, How, और Why—और हर सवाल के लिए एक तय चित्र (Portrait, Chart, Map, Timeline, Flowchart, Plot) होता है।",
+    "points": [
+     "Who/What -> Portrait; How Much -> Chart; Where -> Map।",
+     "When -> Timeline; How -> Flowchart; Why -> Multi-variable Plot।"
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Chapter 6 — The SQVID मॉडल",
+    "start": 128,
+    "end": 167,
+    "summary": "Imagine चरण के लिए SQVID के 5 प्रश्न: Simple बनाम Elaborate, Qualitative बनाम Quantitative, Vision बनाम Execution, Individual बनाम Comparison, और Change बनाम Status Quo।",
+    "points": [
+     "किसी भी आइडिया को दर्शकों के अनुसार सरल या विस्तृत रूप देने के लिए SQVID का उपयोग करें।",
+     "सही तुलना दिखाकर निर्णय लेना आसान बनाएं।"
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Chapter 7 — Frameworks for Showing",
+    "start": 168,
+    "end": 199,
+    "summary": "6 Ways of Seeing और SQVID को मिलाकर Visual Thinking Codex बनाता है, जिससे तुरंत पता चलता है कि किस स्थिति में कौन-सा डायग्राम बनाना है।",
+    "points": [
+     "Visual Thinking Codex आपकी समस्या और सही चित्र के बीच सीधा पुल बनाता है।",
+     "जल्दी और साफ़ स्केच से मीटिंग में खुली चर्चा संभव होती है।"
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Chapter 8 — Showing और Visual Thinking MBA",
+    "start": 200,
+    "end": 221,
+    "summary": "व्यवसाय की बड़ी रणनीतियों और MBA स्तर की समस्याओं को एक पेज के सरल विज़ुअल मॉडल में बदलने का व्यावहारिक तरीका दिखाता है।",
+    "points": [
+     "बड़े निर्णय एक साफ चित्र पर जल्दी और सही लिए जा सकते हैं।",
+     "नोट्स या स्क्रिप्ट पर निर्भरता कम होती है।"
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Chapter 9 — Who Are Our Customers? (ग्राहकों को समझना)",
+    "start": 222,
+    "end": 249,
+    "summary": "Portrait डायग्राम के ज़रिए ग्राहकों की वास्तविक पहचान, ज़रूरतें और व्यवहार को टीम के सामने स्पष्ट करने की विधि।",
+    "points": [
+     "Who/What -> Portrait से ग्राहक का पूरा विज़ुअल रिकॉर्ड बनाएं।",
+     "अनुमान के बजाय देखे गए तथ्यों पर निर्णय लें।"
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Chapter 10 — How Many Are Buying? (संख्या और मात्रा)",
+    "start": 250,
+    "end": 280,
+    "summary": "How Much और Chart के माध्यम से बिक्री, लागत और ग्राहकों की संख्या की तुलना करना सिखाता है।",
+    "points": [
+     "सही चार्ट से तुरंत पता चलता है कि कहाँ लाभ और कहाँ कमी है।",
+     "बड़े आँकड़ों को सरल दृश्य तुलना में बदलें।"
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Chapter 11 — Where Is Our Business? (स्थिति और बाज़ार)",
+    "start": 281,
+    "end": 321,
+    "summary": "Map फ्रेमवर्क का उपयोग करके भौगोलिक बाज़ार, प्रतिस्पर्धियों और अवसरों की जगह पहचानना।",
+    "points": [
+     "Where -> Map से बाज़ार में खाली अवसर (gaps) दिखाई देते हैं।",
+     "अपने और प्रतिस्पर्धी के स्थान की स्पष्ट तुलना करें।"
+    ]
+   },
+   {
+    "num": 12,
+    "title": "Chapter 12 — When Can We Fix Things? (समय और योजना)",
+    "start": 322,
+    "end": 357,
+    "summary": "Timeline के ज़रिए परियोजनाओं, समय-सीमाओं और चरणबद्ध सुधार की योजना बनाना।",
+    "points": [
+     "When -> Timeline से कार्यों का सही क्रम तय होता है।",
+     "देरी के मुख्य कारण समय-रेखा पर साफ़ दिखते हैं।"
+    ]
+   },
+   {
+    "num": 13,
+    "title": "Chapter 13 — How Can We Improve Our Business? (प्रक्रिया सुधार)",
+    "start": 358,
+    "end": 381,
+    "summary": "Flowchart की मदद से काम करने के तरीकों, प्रक्रिया की रुकावटों और सुधार के रास्तों को दिखाना।",
+    "points": [
+     "How -> Flowchart से प्रक्रिया की हर कड़ी स्पष्ट होती है।",
+     "व्यक्तियों को दोष देने के बजाय सिस्टम की कमी सुधारें।"
+    ]
+   },
+   {
+    "num": 14,
+    "title": "Chapter 14 — Why Should We Even Bother? (कारण और उद्देश्य)",
+    "start": 382,
+    "end": 421,
+    "summary": "Multi-Variable Plot द्वारा कई कारकों के आपसी संबंध और समस्या के मूल 'क्यों' (Why) को समझना।",
+    "points": [
+     "Why -> Plot से असली कारण और प्रभाव एक साथ दिखते हैं।",
+     "लक्ष्य और दैनिक काम के बीच सीधा संबंध स्थापित करें।"
+    ]
+   },
+   {
+    "num": 15,
+    "title": "Chapter 15 — Show-and-Tell और प्रेजेंटेशन कला",
+    "start": 422,
+    "end": 462,
+    "summary": "अच्छी प्रेजेंटेशन में जटिल स्लाइड्स नहीं बल्कि स्पष्ट कहानी और जीवंत स्केच होने चाहिए जो श्रोताओं को जोड़ सकें।",
+    "points": [
+     "श्रोताओं के साथ संवाद करते हुए मुख्य चित्र सामने बनाएं।",
+     "सरल चित्र याद रखना हमेशा आसान होता है।"
+    ]
+   },
+   {
+    "num": 16,
+    "title": "Chapter 16 — Drawing Conclusions (निष्कर्ष और अभ्यास)",
+    "start": 463,
+    "end": 481,
+    "summary": "पूरे 3 -> 4 -> 5 -> 6 टूलकिट का सार और अभ्यास के लिए संक्षिप्त प्रश्न-उत्तर।",
+    "points": [
+     "3 टूल, 4 चरण, 5 SQVID प्रश्न और 6 देखने के तरीके एक साथ काम करते हैं।",
+     "अंत में दिए गए Short Questions से अपनी समझ पक्की करें।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK003",
+  "folder": "The New Rules for Men (Original)",
+  "pdf_file": "The New Rules for Men (Original).pdf",
+  "pdf_url": "books-files/The New Rules for Men (Original)/The New Rules for Men (Original).pdf",
+  "summary_html_url": "books-files/The New Rules for Men (Original)/Summary.html",
+  "summary_md_url": "books-files/The New Rules for Men (Original)/Summary.md",
+  "cover_url": "pages/BK003.jpg",
+  "title": "Esquire's The New Rules for Men (Original)",
+  "author": "Esquire / Hearst Books",
+  "lang": "English",
+  "pages": 197,
+  "size_mb": 6.07,
+  "cats": [
+   "books",
+   "books-comm"
+  ],
+  "overview": "Esquire's witty, illustrated 851-rule handbook covering modern dating, etiquette, food, work, travel, style, communication, and family life.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "Chapter 1: The Opposite Sex",
+    "start": 10,
+    "end": 25,
+    "summary": "Rules on dating, courtship, sincerity over flashiness, listening well, and building genuine comfort in relationships.",
+    "points": [
+     "Meaningful personal moments beat expensive dramatic gestures.",
+     "Build real comfort before oversharing personal creative projects or expectations."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Chapter 2: Drinking",
+    "start": 26,
+    "end": 41,
+    "summary": "Social etiquette around hosting, ordering drinks, pacing yourself, and never making your hangover someone else's problem.",
+    "points": [
+     "Nobody wants to hear about your hangover.",
+     "Know how to be a gracious host and handle social settings calmly."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Chapter 3: Food",
+    "start": 42,
+    "end": 81,
+    "summary": "Practical cooking wisdom: buy quality ingredients, keep prep simple, practice clean kitchen hygiene, and master one reliable breakfast.",
+    "points": [
+     "Great food comes from fresh ingredients and simple technique, not clutter.",
+     "Never taste with your fingers; master one fast, reliable breakfast."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Chapter 4: Working",
+    "start": 82,
+    "end": 99,
+    "summary": "Workplace integrity, leadership through service, respecting colleagues' time, and balancing dedication with a healthy life.",
+    "points": [
+     "Lead by supporting your team, not flexing ego.",
+     "Guard your reputation with reliability and courtesy."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Chapter 5: Travel",
+    "start": 100,
+    "end": 129,
+    "summary": "Packing smart, moving calmly through airports and hotels, tipping fairly, and treating every service worker with respect.",
+    "points": [
+     "Pack light, arrive prepared, and keep calm when travel plans slip.",
+     "How you treat waiters, drivers, and hotel staff reflects your character."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Chapter 6: Style",
+    "start": 130,
+    "end": 141,
+    "summary": "Timeless dressing rules focused on fit, clean shoes, understatement, and dressing appropriately for the occasion.",
+    "points": [
+     "Fit matters more than expensive logos.",
+     "Take care of your shoes and dress one notch sharper when unsure."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Chapter 7: Communication",
+    "start": 142,
+    "end": 153,
+    "summary": "Writing clear messages, listening without interrupting, avoiding assumptions, and knowing when a phone call beats a text.",
+    "points": [
+     "Do not judge people by superficial labels or names.",
+     "Listen closely and say what you mean without passive aggression."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Chapter 8: Leisure",
+    "start": 154,
+    "end": 161,
+    "summary": "Making real time for hobbies, sports, reading, and unplugged rest without turning relaxation into a chore.",
+    "points": [
+     "Protect unstructured downtime to recharge.",
+     "Enjoy music, books, and friends with full presence."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Chapter 9: Grooming",
+    "start": 162,
+    "end": 171,
+    "summary": "Simple, consistent personal hygiene, grooming habits, and subtle fragrance use.",
+    "points": [
+     "Cleanliness and subtle grooming beat overpowering cologne.",
+     "Consistency in daily basics beats occasional effort."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Chapter 10: Health, Fitness & Aging",
+    "start": 172,
+    "end": 179,
+    "summary": "Looking after physical strength, sleep, posture, and mental calm as you age.",
+    "points": [
+     "Stay active regularly rather than chasing extreme short-term fixes.",
+     "Respect sleep and regular checkups."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Chapter 11: Domestic Life & Family",
+    "start": 180,
+    "end": 197,
+    "summary": "Being a present partner and parent: putting your phone away during bedtime stories and showing consistent everyday kindness.",
+    "points": [
+     "Perfection is not required—small daily acts of care build strong families.",
+     "Give children and partners your undivided attention."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK004",
+  "folder": "The New Rules for Men (Hindi Version)",
+  "pdf_file": "The New Rules for Men (Hindi Version).pdf",
+  "pdf_url": "books-files/The New Rules for Men (Hindi Version)/The New Rules for Men (Hindi Version).pdf",
+  "summary_html_url": "books-files/The New Rules for Men (Hindi Version)/Summary.html",
+  "summary_md_url": "books-files/The New Rules for Men (Hindi Version)/Summary.md",
+  "cover_url": "pages/BK004.jpg",
+  "title": "The New Rules for Men (Hindi Version)",
+  "author": "Esquire (Hindi Translation)",
+  "lang": "Hindi",
+  "pages": 252,
+  "size_mb": 3.33,
+  "cats": [
+   "books",
+   "books-comm",
+   "books-regional"
+  ],
+  "overview": "Esquire की 851 नियमों वाली पुस्तक का पूरा हिंदी संस्करण—हर नियम के साथ सरल व्याख्या, व्यावहारिक उदाहरण और मुख्य सीख।",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "अध्याय 1: विपरीत लिंग और रिश्ते (The Opposite Sex)",
+    "start": 3,
+    "end": 22,
+    "summary": "रिश्तों, डेटिंग और विवाह प्रस्ताव में दिखावे के बजाय सच्चाई, सहजता और भावनात्मक जुड़ाव को प्राथमिकता देने के नियम।",
+    "points": [
+     "सच्चे और व्यक्तिगत पल महंगे या नाटकीय दिखावे से अधिक यादगार होते हैं।",
+     "बहुत निजी बातें साझा करने से पहले रिश्ते में सहजता और विश्वास बनने दें।"
+    ]
+   },
+   {
+    "num": 2,
+    "title": "अध्याय 2: मद्यपान और सामाजिक शिष्टाचार (Drinking)",
+    "start": 23,
+    "end": 43,
+    "summary": "सामाजिक समारोहों में संयम, मेज़बानी की समझ और दूसरों के सामने शालीन व्यवहार बनाए रखने के सूत्र।",
+    "points": [
+     "किसी भी आयोजन में आत्म-नियंत्रण और विनम्रता बनाए रखें।",
+     "अतिथि सत्कार और बातचीत में सहज रहें।"
+    ]
+   },
+   {
+    "num": 3,
+    "title": "अध्याय 3: भोजन और रसोई (Food)",
+    "start": 44,
+    "end": 102,
+    "summary": "ताज़ी सामग्री, स्वच्छता, एक भरोसेमंद नाश्ता तैयार करना और मेहमानों को प्रेमपूर्वक परोसने के व्यावहारिक नियम।",
+    "points": [
+     "अच्छे भोजन का आधार ताज़ी सामग्री और सरल तरीका है।",
+     "एक आसान और पौष्टिक नाश्ता हमेशा जल्दी बनाना सीखें।"
+    ]
+   },
+   {
+    "num": 4,
+    "title": "अध्याय 4: कार्य और नेतृत्व (Working)",
+    "start": 103,
+    "end": 126,
+    "summary": "कार्यस्थल पर जिम्मेदारी, टीम का सहयोग, विनम्र नेतृत्व और स्वस्थ कार्य-जीवन संतुलन बनाने के नियम।",
+    "points": [
+     "सच्चा लीडर ज़रूरत के समय टीम के साथ खड़ा रहता है।",
+     "काम के प्रति समर्पण के साथ निजी जीवन का संतुलन भी ज़रूरी है।"
+    ]
+   },
+   {
+    "num": 5,
+    "title": "अध्याय 5: यात्रा (Travel)",
+    "start": 127,
+    "end": 152,
+    "summary": "यात्रा की तैयारी, धैर्य, हल्का सामान और रास्ते में मिलने वाले हर व्यक्ति के प्रति सम्मानजनक व्यवहार।",
+    "points": [
+     "सफर से पहले ज़रूरी तैयारी पूरी रखें ताकि तनाव न हो।",
+     "सेवा कर्मचारियों के प्रति हमेशा विनम्र रहें।"
+    ]
+   },
+   {
+    "num": 6,
+    "title": "अध्याय 6: पहनावा और शैली (Style)",
+    "start": 153,
+    "end": 174,
+    "summary": "अवसर के अनुसार साफ़-सुथरा पहनावा, सही फिटिंग और दिखावे के बिना आत्मविश्वास के नियम।",
+    "points": [
+     "महंगे ब्रांड से ज़्यादा कपड़े की सही फिटिंग और सफाई मायने रखती है।",
+     "अवसर के अनुकूल शालीन चुनाव करें।"
+    ]
+   },
+   {
+    "num": 7,
+    "title": "अध्याय 7: संचार और बातचीत (Communication)",
+    "start": 175,
+    "end": 204,
+    "summary": "स्पष्ट बोलने, ध्यान से सुनने, बिना पूर्वधारणा के लोगों को समझने और कठिन संवाद संभालने के नियम।",
+    "points": [
+     "नाम या बाहरी रूप देखकर किसी के व्यक्तित्व का अनुमान न लगाएं।",
+     "कम और सटीक बोलें तथा दूसरों की बात ध्यान से सुनें।"
+    ]
+   },
+   {
+    "num": 8,
+    "title": "अध्याय 8: अवकाश और शौक (Leisure)",
+    "start": 205,
+    "end": 216,
+    "summary": "खाली समय का सदुपयोग, पढ़ाई, संगीत और दोस्तों के साथ सार्थक समय बिताने के सूत्र।",
+    "points": [
+     "तनाव से बचने के लिए अपने शौक और आराम का समय सुरक्षित रखें।",
+     "डिजिटल स्क्रीन से दूर वास्तविक जीवन का आनंद लें।"
+    ]
+   },
+   {
+    "num": 9,
+    "title": "अध्याय 9: साज-सज्जा और स्वच्छता (Grooming)",
+    "start": 217,
+    "end": 228,
+    "summary": "दैनिक स्वच्छता, सादगी और आत्म-देखभाल के आसान नियम।",
+    "points": [
+     "नियमित साफ-सफाई सबसे बड़ा आकर्षण है।",
+     "हल्का और संतुलित रखरखाव अपनाएं।"
+    ]
+   },
+   {
+    "num": 10,
+    "title": "अध्याय 10: स्वास्थ्य और तंदुरुस्ती (Health)",
+    "start": 229,
+    "end": 237,
+    "summary": "नियमित व्यायाम, संतुलित नींद और उम्र के साथ शारीरिक-मानसिक मजबूती बनाए रखने के सिद्धांत।",
+    "points": [
+     "लगातार छोटे स्वास्थ्य नियम बड़े बदलाव लाते हैं।",
+     "नींद और शरीर के संकेतों को नज़रअंदाज़ न करें।"
+    ]
+   },
+   {
+    "num": 11,
+    "title": "अध्याय 11: घरेलू जीवन और परिवार (Domestic Life)",
+    "start": 238,
+    "end": 252,
+    "summary": "परिवार, जीवनसाथी और बच्चों के साथ पूरा ध्यान देकर समय बिताने और छोटे-छोटे स्नेहपूर्ण कार्यों के नियम।",
+    "points": [
+     "बच्चों को कहानी सुनाते या परिवार के साथ बैठते समय फोन दूर रखें।",
+     "मजबूत रिश्ते रोज़ के छोटे देखभाल भरे कार्यों से बनते हैं।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK005",
+  "folder": "The New Rules for Men (Simple Language)",
+  "pdf_file": "The New Rules for Men (Simple Language).pdf",
+  "pdf_url": "books-files/The New Rules for Men (Simple Language)/The New Rules for Men (Simple Language).pdf",
+  "summary_html_url": "books-files/The New Rules for Men (Simple Language)/Summary.html",
+  "summary_md_url": "books-files/The New Rules for Men (Simple Language)/Summary.md",
+  "cover_url": "pages/BK005.jpg",
+  "title": "The New Rules for Men (Simple Language)",
+  "author": "Esquire (Plain English Breakdown)",
+  "lang": "English",
+  "pages": 277,
+  "size_mb": 2.98,
+  "cats": [
+   "books",
+   "books-comm"
+  ],
+  "overview": "Plain-English rewrite of all 11 chapters (851 rules) of Esquire's The New Rules for Men, giving a Simple Explanation, Example, and Key Takeaway for every single rule.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "Chapter 1: The Opposite Sex",
+    "start": 3,
+    "end": 25,
+    "summary": "Translates dating and relationship rules into clear lessons: focus on sincerity, patience, and building emotional comfort rather than dramatic stunts.",
+    "points": [
+     "Sincere personal moments outlast expensive spectacles.",
+     "Build trust before sharing deeply personal creative work."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Chapter 2: Drinking",
+    "start": 26,
+    "end": 48,
+    "summary": "Clear etiquette on moderation, hosting guests comfortably, and keeping social gatherings enjoyable for everyone.",
+    "points": [
+     "Pace yourself and never brag about excess.",
+     "Make guests feel welcome without pressure."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Chapter 3: Food",
+    "start": 49,
+    "end": 113,
+    "summary": "Simple culinary advice: fresh ingredients beat complexity, taste hygienically with a clean spoon, and keep extra basics on hand for guests.",
+    "points": [
+     "Good hygiene and quality ingredients are the foundation of cooking.",
+     "Prepare slightly more than needed when hosting."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Chapter 4: Working",
+    "start": 114,
+    "end": 139,
+    "summary": "Practical career principles on leading through service, taking responsibility, and protecting work-life balance.",
+    "points": [
+     "Support your team when needed without encouraging unhealthy burnout.",
+     "Be dependable and leave politics aside."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Chapter 5: Travel",
+    "start": 140,
+    "end": 166,
+    "summary": "Straightforward travel habits: plan ahead, pack efficiently, stay polite under delays, and respect local culture.",
+    "points": [
+     "Preparation removes half of travel stress.",
+     "Treat service staff everywhere with respect."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Chapter 6: Style",
+    "start": 167,
+    "end": 188,
+    "summary": "Easy-to-follow clothing advice centered on clean fit, timeless basics, and dressing appropriately for the people you are meeting.",
+    "points": [
+     "Proper fit beats flashy trends every time.",
+     "Keep essentials clean and well maintained."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Chapter 7: Communication",
+    "start": 189,
+    "end": 223,
+    "summary": "Explains how to speak clearly, listen without judging by appearances, and handle disagreements respectfully.",
+    "points": [
+     "Get to know individuals instead of judging by names or looks.",
+     "Be direct, respectful, and attentive."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Chapter 8: Leisure",
+    "start": 224,
+    "end": 235,
+    "summary": "Reminds you to make genuine time for hobbies, sports, reading, and friendships.",
+    "points": [
+     "Rest and personal hobbies keep work sustainable.",
+     "Be present when spending time with friends."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Chapter 9: Grooming",
+    "start": 236,
+    "end": 249,
+    "summary": "Covers daily personal care basics simply and practically.",
+    "points": [
+     "Good daily hygiene builds quiet confidence.",
+     "Keep grooming simple and consistent."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Chapter 10: Health, Fitness & Aging",
+    "start": 250,
+    "end": 260,
+    "summary": "Focuses on steady movement, good sleep, and caring for long-term health.",
+    "points": [
+     "Consistency in sleep and movement beats short-lived extremes.",
+     "Take care of health before problems grow."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Chapter 11: Domestic Life & Family",
+    "start": 261,
+    "end": 277,
+    "summary": "Closes with clear reminders for home life: put your phone away with family and practice small, daily acts of care.",
+    "points": [
+     "Give children and loved ones your undivided attention.",
+     "Being a good partner or parent comes from daily small kindnesses."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK006",
+  "folder": "The 48 Laws of Power",
+  "pdf_file": "The 48 Laws of Power.pdf",
+  "pdf_url": "books-files/The 48 Laws of Power/The 48 Laws of Power.pdf",
+  "summary_html_url": "books-files/The 48 Laws of Power/Summary.html",
+  "summary_md_url": "books-files/The 48 Laws of Power/Summary.md",
+  "cover_url": "pages/BK006.jpg",
+  "title": "The 48 Laws of Power",
+  "author": "Robert Greene",
+  "lang": "English",
+  "pages": 476,
+  "size_mb": 29.62,
+  "cats": [
+   "books",
+   "books-mindset"
+  ],
+  "overview": "Robert Greene's complete 48-law study of strategic power, perception, timing, and leverage—presented law-by-law with clear explanations and real-world examples so you can recognize power plays in work and negotiation.",
+  "chapters": [
+   {
+    "num": 0,
+    "title": "Preface — Understanding the Game of Power",
+    "start": 17,
+    "end": 23,
+    "summary": "Robert Greene introduces power as an unavoidable social force. Whether you seek power or try to avoid it, everyone around you plays power games in workplaces, politics, and negotiations. The goal of this book is to help you read those moves clearly so you are not blindsided.",
+    "points": [
+     "Read human behavior objectively instead of assuming everyone shares your goodwill.",
+     "Master emotional self-control—anger and ego always weaken your position.",
+     "Use these 48 laws primarily as defensive radar in competitive or political environments."
+    ]
+   },
+   {
+    "num": 1,
+    "title": "Law 1: Never Outshine the Master",
+    "start": 24,
+    "end": 30,
+    "summary": "When you make someone above you look mediocre in front of others, you create insecurity, not gratitude. People in power protect their position first and reward talent second.",
+    "points": [
+     "Real-life example: A junior developer publicly fixes the senior architect's bug live in a client call. The architect looks incompetent in front of the client. The junior gets quietly excluded from the next big project, despite being technically right.",
+     "Core rule: Apply 'Never Outshine the Master' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Law 2: Never Put Too Much Trust in Friends, Use Enemies",
+    "start": 31,
+    "end": 38,
+    "summary": "Friends often hide weaknesses to protect the friendship and can turn resentful with power imbalance. A former rival, hired for a role, has something to prove and no history of favors owed.",
+    "points": [
+     "Real-life example: A startup founder hires his best friend as co-founder out of loyalty; the friend under-delivers because there's no real accountability. A hired ex-competitor in the same role outworks him — she has nothing to fall back on except performance.",
+     "Core rule: Apply 'Never Put Too Much Trust in Friends, Use Enemies' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Law 3: Conceal Your Intentions",
+    "start": 39,
+    "end": 53,
+    "summary": "If people know your real plan, they can block it, copy it, or prepare a defense before you move. Ambiguity keeps your options open.",
+    "points": [
+     "Real-life example: A company planning to enter a new city market doesn't announce it. By the time competitors notice the trucks and hoardings, the new branch is already operational and taking customers.",
+     "Core rule: Apply 'Conceal Your Intentions' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Law 4: Always Say Less Than Necessary",
+    "start": 54,
+    "end": 59,
+    "summary": "Over-explaining looks like you're trying too hard to convince someone, which reads as weakness. A short, confident statement carries more authority and leaves less for the other side to pick apart.",
+    "points": [
+     "Real-life example: In a salary negotiation, saying \"I'll need to think about this\" and staying quiet works better than a 10-minute justification of why you deserve more. The silence puts the pressure back on the other side. 4",
+     "Core rule: Apply 'Always Say Less Than Necessary' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Law 5: Guard Your Reputation With Your Life",
+    "start": 60,
+    "end": 66,
+    "summary": "Reputation acts as leverage before you even speak — people treat you based on what they've heard. Once it's damaged, everyone feels safe attacking you, even people who never dealt with you directly.",
+    "points": [
+     "Real-life example: One unresolved bad review about food poisoning can cost a restaurant customers who never even ordered from there — they just saw the review and decided not to risk it.",
+     "Core rule: Apply 'Guard Your Reputation With Your Life' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Law 6: Court Attention at All Costs",
+    "start": 67,
+    "end": 78,
+    "summary": "Competence that stays invisible gets passed over for competence that gets seen. Visibility, not just quality of work, decides who gets remembered for promotions and opportunities.",
+    "points": [
+     "Real-life example: An employee who quietly does great work but never presents it in meetings gets overlooked for a raise that goes to a louder, less effective colleague who reports progress every week.",
+     "Core rule: Apply 'Court Attention at All Costs' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Law 7: Get Others to Do the Work, Take the Credit",
+    "start": 79,
+    "end": 84,
+    "summary": "Position yourself as the person who assembles and directs effort, not just the one who executes it. Credit tends to flow to whoever is seen orchestrating the outcome.",
+    "points": [
+     "Real-life example: A founder who builds a strong engineering team and presents the product to investors is remembered as \"the visionary\" — even though the actual code was written by five other people.",
+     "Core rule: Apply 'Get Others to Do the Work, Take the Credit' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Law 8: Make Other People Come to You",
+    "start": 85,
+    "end": 91,
+    "summary": "Whoever chases is at a disadvantage; whoever is chased sets the terms. Creating demand, rather than begging for attention, flips the power dynamic.",
+    "points": [
+     "Real-life example: Instead of cold-emailing every potential customer, a small agency builds a portfolio and a waitlist. Clients start reaching out first, and now the agency can pick which projects to take.",
+     "Core rule: Apply 'Make Other People Come to You' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Law 9: Win Through Actions, Never Through Argument",
+    "start": 92,
+    "end": 98,
+    "summary": "A demonstrated result ends debates that words never could. Arguing invites more argument; results speak for themselves and are hard to dispute.",
+    "points": [
+     "Real-life example: Instead of arguing in a meeting that a new process would save time, an employee just quietly runs it on his own team for two weeks and shows the numbers. The debate ends immediately. 5",
+     "Core rule: Apply 'Win Through Actions, Never Through Argument' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Law 10: Infection: Avoid the Unhappy and Unlucky",
+    "start": 99,
+    "end": 104,
+    "summary": "Negative attitudes and chronic bad luck spread socially — people around consistently unlucky or bitter individuals start absorbing the same patterns.",
+    "points": [
+     "Real-life example: A student drops a study group that spends more time complaining about the syllabus than studying it. Grades noticeably improve after joining a more focused group.",
+     "Core rule: Apply 'Infection: Avoid the Unhappy and Unlucky' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Law 11: Learn to Keep People Dependent on You",
+    "start": 105,
+    "end": 111,
+    "summary": "Being indispensable protects your position better than being merely liked. If people need your specific knowledge or skill, they can't easily remove you.",
+    "points": [
+     "Real-life example: An engineer who's the only one who understands a company's old but critical legacy system stays employed through layoffs that hit others with more \"replaceable\" skill sets.",
+     "Core rule: Apply 'Learn to Keep People Dependent on You' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "Law 12: Use Selective Honesty and Generosity to Disarm",
+    "start": 112,
+    "end": 117,
+    "summary": "One well-timed act of genuine generosity lowers a person's guard for everything that follows, because it feels sincere.",
+    "points": [
+     "Real-life example: A salesperson who gives a genuinely useful, no-strings-attached free consultation earns enough trust that the client barely negotiates on the actual paid contract.",
+     "Core rule: Apply 'Use Selective Honesty and Generosity to Disarm' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "Law 13: Appeal to Self-Interest, Not Mercy or Gratitude",
+    "start": 118,
+    "end": 123,
+    "summary": "People act on what benefits them, not on sympathy for your situation. Framing a request around the other person's gain gets a faster yes.",
+    "points": [
+     "Real-life example: \"This partnership will double your reach in six months\" gets a meeting booked. \"I really need this deal to hit my target\" usually doesn't.",
+     "Core rule: Apply 'Appeal to Self-Interest, Not Mercy or Gratitude' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "Law 14: Pose as a Friend, Work as a Spy",
+    "start": 124,
+    "end": 129,
+    "summary": "Genuine-seeming rapport gets people to reveal information they'd never hand over to someone acting obviously interrogative.",
+    "points": [
+     "Real-life example: At an industry meetup, casually asking a competitor's employee about their team's hiring plans over coffee reveals more than any formal competitive research report would. 6",
+     "Core rule: Apply 'Pose as a Friend, Work as a Spy' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "Law 15: Crush Your Enemy Totally",
+    "start": 130,
+    "end": 137,
+    "summary": "A threat that's only half-defeated often returns angrier and better prepared. Leaving a rival wounded but alive invites revenge.",
+    "points": [
+     "Real-life example: When a toxic co-founder has to be removed, the remaining founders buy out his shares completely instead of leaving him a small stake — a small stake would give him a permanent reason to undermine the company.",
+     "Core rule: Apply 'Crush Your Enemy Totally' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "Law 16: Use Absence to Increase Respect and Honor",
+    "start": 138,
+    "end": 145,
+    "summary": "Constant availability breeds familiarity, and familiarity breeds a drop in perceived value. Scarcity of your presence makes people value it more.",
+    "points": [
+     "Real-life example: A freelance consultant who's always instantly available gets treated like a commodity and haggled on price. One who's visibly booked out weeks in advance gets treated as premium — and paid like it.",
+     "Core rule: Apply 'Use Absence to Increase Respect and Honor' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 17,
+    "title": "Law 17: Keep Others in Suspended Terror: Cultivate Unpredictability",
+    "start": 146,
+    "end": 152,
+    "summary": "When your reactions are too predictable, people learn to plan around you and manipulate you safely. A degree of unpredictability keeps them cautious.",
+    "points": [
+     "Real-life example: A manager who doesn't always respond to missed deadlines the same way keeps the team from calculating exactly how much slack they can get away with.",
+     "Core rule: Apply 'Keep Others in Suspended Terror: Cultivate Unpredictability' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 18,
+    "title": "Law 18: Don't Build Fortresses — Isolation Is Dangerous",
+    "start": 153,
+    "end": 159,
+    "summary": "Cutting yourself off to feel \"safe\" actually removes your access to information, allies, and warning signs. Isolation looks like protection but is usually a liability.",
+    "points": [
+     "Real-life example: A founder who never leaves the office and only talks to his own team loses touch with what customers actually want, and gets blindsided by a competitor who was closer to the market.",
+     "Core rule: Apply 'Don't Build Fortresses — Isolation Is Dangerous' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 19,
+    "title": "Law 19: Know Who You're Dealing With",
+    "start": 160,
+    "end": 167,
+    "summary": "The exact same tactic that works on one person will backfire badly on another. Reading who you're up against matters more than having one fixed playbook.",
+    "points": [
+     "Real-life example: Hard-negotiating aggressively with a supplier who has ten other buyers is reasonable. Doing the same with your only supplier, who has no competition, can get you cut off entirely. 7",
+     "Core rule: Apply 'Know Who You're Dealing With' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 20,
+    "title": "Law 20: Do Not Commit to Anyone",
+    "start": 168,
+    "end": 178,
+    "summary": "Staying neutral in conflicts you don't need to be part of keeps your options and relationships open on all sides.",
+    "points": [
+     "Real-life example: When two VPs are quietly feuding over budget, a smart manager stays useful to both instead of publicly siding with either — and ends up trusted by whichever one wins.",
+     "Core rule: Apply 'Do Not Commit to Anyone' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 21,
+    "title": "Law 21: Play a Sucker to Catch a Sucker",
+    "start": 179,
+    "end": 185,
+    "summary": "Being underestimated gets people to lower their guard around you, revealing information or intentions they'd hide from someone they saw as sharp.",
+    "points": [
+     "Real-life example: An investor plays intentionally naive during due-diligence questions to see how aggressively the founder oversells the numbers when they think no one's checking closely.",
+     "Core rule: Apply 'Play a Sucker to Catch a Sucker' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 22,
+    "title": "Law 22: Use the Surrender Tactic: Weakness Into Power",
+    "start": 186,
+    "end": 193,
+    "summary": "Conceding early on a small point can stop a bigger loss and buy real goodwill, turning an apparent weakness into a strategic move.",
+    "points": [
+     "Real-life example: A vendor who admits a minor billing mistake immediately and fixes it fast earns enough trust that the client doesn't scrutinize the much larger invoice a month later.",
+     "Core rule: Apply 'Use the Surrender Tactic: Weakness Into Power' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 23,
+    "title": "Law 23: Concentrate Your Forces",
+    "start": 194,
+    "end": 200,
+    "summary": "One deep, well-resourced push in a single area outperforms the same effort spread thin across many. Focus beats breadth when resources are limited.",
+    "points": [
+     "Real-life example: A small D2C brand that dominates delivery and reviews in one city consistently beats a competitor that launched weak, half-supported operations in five cities at once.",
+     "Core rule: Apply 'Concentrate Your Forces' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 24,
+    "title": "Law 24: Play the Perfect Courtier",
+    "start": 201,
+    "end": 213,
+    "summary": "Every environment — an office, an investor meeting, a classroom — has unwritten rules of behavior. Knowing them before acting prevents unnecessary damage.",
+    "points": [
+     "Real-life example: Knowing which topics are politically sensitive with a particular investor before the pitch meeting avoids an accidental deal-breaker mid-conversation. 8",
+     "Core rule: Apply 'Play the Perfect Courtier' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 25,
+    "title": "Law 25: Re-Create Yourself",
+    "start": 214,
+    "end": 222,
+    "summary": "People's old impression of you can box you in permanently if you let it. Deliberately shaping a new image resets how you're perceived.",
+    "points": [
+     "Real-life example: A student known in college as \"the guy who never submits on time\" starts actively sharing finished side-projects online before job interviews, replacing the old reputation with a new one.",
+     "Core rule: Apply 'Re-Create Yourself' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 26,
+    "title": "Law 26: Keep Your Hands Clean",
+    "start": 223,
+    "end": 237,
+    "summary": "Being visibly associated with unpleasant necessary actions costs you goodwill, even when the action was justified. Letting a proxy handle the ugly part protects your standing.",
+    "points": [
+     "Real-life example: A manager who has HR formally deliver a termination, rather than doing it personally in a confrontational way, avoids being the villain in the team's memory of the event.",
+     "Core rule: Apply 'Keep Your Hands Clean' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 27,
+    "title": "Law 27: Play on People's Need to Believe",
+    "start": 238,
+    "end": 249,
+    "summary": "A compelling vision or mission moves people further than a logical pitch ever could, because belonging and belief are emotional needs, not just rational calculations.",
+    "points": [
+     "Real-life example: An early-stage startup that frames itself around a mission attracts strong engineers willing to take a pay cut — something a purely \"competitive salary\" pitch couldn't have done.",
+     "Core rule: Apply 'Play on People's Need to Believe' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 28,
+    "title": "Law 28: Enter Action With Boldness",
+    "start": 250,
+    "end": 258,
+    "summary": "Hesitation after committing to a decision signals weakness and invites second-guessing from everyone watching. Full commitment, even to an imperfect plan, projects strength.",
+    "points": [
+     "Real-life example: Once a product has launched, publicly hedging on whether it'll succeed undermines the very customers you're trying to convince. Committing to the message, doubts and all, works better internally.",
+     "Core rule: Apply 'Enter Action With Boldness' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 29,
+    "title": "Law 29: Plan All the Way to the End",
+    "start": 259,
+    "end": 267,
+    "summary": "Focusing only on the next move without thinking through the final outcome leads to decisions that look smart short- term and disastrous long-term.",
+    "points": [
+     "Real-life example: A founder who thinks through exit terms and investor control clauses before raising money avoids being pushed out of her own company two funding rounds later. 9",
+     "Core rule: Apply 'Plan All the Way to the End' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 30,
+    "title": "Law 30: Make Your Accomplishments Seem Effortless",
+    "start": 268,
+    "end": 276,
+    "summary": "Visible struggle undercuts how impressive a result looks, even though the struggle is real. Polish in the final presentation matters more than people admit.",
+    "points": [
+     "Real-life example: Presenting a finished report calmly and confidently lands better than narrating every all-nighter and near-miss it took to finish it — even though both took the same effort.",
+     "Core rule: Apply 'Make Your Accomplishments Seem Effortless' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 31,
+    "title": "Law 31: Control the Options: Deal the Cards",
+    "start": 277,
+    "end": 285,
+    "summary": "Offering people a choice between two options you're comfortable with feels like freedom to them, while actually keeping control with you.",
+    "points": [
+     "Real-life example: \"Would Tuesday or Wednesday work for the call?\" gets a faster, easier yes than \"When are you free?\" — and both options were fine for you anyway.",
+     "Core rule: Apply 'Control the Options: Deal the Cards' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 32,
+    "title": "Law 32: Play to People's Fantasies",
+    "start": 286,
+    "end": 293,
+    "summary": "People act on how something makes them feel and imagine, not on cold facts. Selling the feeling usually outperforms selling the specifications.",
+    "points": [
+     "Real-life example: Real estate listings sell \"your future weekend mornings on this balcony,\" not square footage — and it consistently converts better than a pure numbers-and-features pitch.",
+     "Core rule: Apply 'Play to People's Fantasies' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 33,
+    "title": "Law 33: Discover Each Man's Thumbscrew",
+    "start": 294,
+    "end": 304,
+    "summary": "Every person has one specific thing that motivates them most — recognition, money, security, fear of missing out. Using the wrong lever on the wrong person fails, even with good intentions.",
+    "points": [
+     "Real-life example: One team member is driven by public recognition and thrives on being named in updates; another is only motivated by a bonus. Praising the second one in a meeting does nothing for their output — the reward has to match the person.",
+     "Core rule: Apply 'Discover Each Man's Thumbscrew' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 34,
+    "title": "Law 34: Be Royal in Your Own Fashion",
+    "start": 305,
+    "end": 313,
+    "summary": "How you carry yourself sets the baseline for how others calibrate their treatment of you. Acting like you deserve respect, within reason, tends to produce it.",
+    "points": [
+     "Real-life example: A newly promoted manager who makes decisions calmly and directly from day one gets deferred to faster than one who's visibly unsure and apologetic about giving instructions. 10",
+     "Core rule: Apply 'Be Royal in Your Own Fashion' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 35,
+    "title": "Law 35: Master the Art of Timing",
+    "start": 314,
+    "end": 322,
+    "summary": "The exact same move can succeed or fail purely based on when it's made — timing changes outcomes as much as the content of the move itself.",
+    "points": [
+     "Real-life example: Asking for a raise right after closing a major deal lands very differently than asking during a company hiring freeze, even if the request itself is identical.",
+     "Core rule: Apply 'Master the Art of Timing' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 36,
+    "title": "Law 36: Disdain Things You Cannot Have",
+    "start": 323,
+    "end": 331,
+    "summary": "Publicly chasing something you clearly can't get makes you look weak and desperate. Ignoring it entirely preserves your image better than visible longing.",
+    "points": [
+     "Real-life example: After a promotion goes to someone else, continuing to campaign for it publicly damages your standing more than the original loss did. Moving on visibly and quickly preserves respect.",
+     "Core rule: Apply 'Disdain Things You Cannot Have' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 37,
+    "title": "Law 37: Create Compelling Spectacles",
+    "start": 332,
+    "end": 339,
+    "summary": "A striking, memorable moment sticks in people's minds far longer than a well-reasoned explanation. Symbolic gestures often outperform logic in what people actually remember.",
+    "points": [
+     "Real-life example: A dramatic, well-produced product launch event gets remembered and shared; a detailed press release explaining the same features, sent quietly by email, gets ignored.",
+     "Core rule: Apply 'Create Compelling Spectacles' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 38,
+    "title": "Law 38: Think as You Like, Behave Like Others",
+    "start": 340,
+    "end": 347,
+    "summary": "Publicly displaying unconventional opinions through your behavior invites unnecessary conflict, even when you're right. Private conviction, public conformity, avoids wasted battles.",
+    "points": [
+     "Real-life example: Keeping a genuinely radical business strategy in your private notes while presenting a more conventional version to a conservative investor avoids losing the funding entirely over a philosophical disagreement.",
+     "Core rule: Apply 'Think as You Like, Behave Like Others' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 39,
+    "title": "Law 39: Stir Up Waters to Catch Fish",
+    "start": 348,
+    "end": 355,
+    "summary": "Deliberately provoking an emotional reaction in someone reveals their real position — people show their true priorities when rattled, not when calm and guarded.",
+    "points": [
+     "Real-life example: A tough, slightly provocative question in a negotiation forces the other side to reveal their actual walk-away point, something they'd never state directly if asked politely. 11",
+     "Core rule: Apply 'Stir Up Waters to Catch Fish' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 40,
+    "title": "Law 40: Despise the Free Lunch",
+    "start": 356,
+    "end": 369,
+    "summary": "Free offers usually come with a hidden cost or expectation attached — nothing genuinely free tends to be as valuable as something you've paid appropriately for.",
+    "points": [
+     "Real-life example: A \"free\" consulting session is often really a structured sales pitch. Going in aware of that changes how much weight you give the advice offered.",
+     "Core rule: Apply 'Despise the Free Lunch' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 41,
+    "title": "Law 41: Avoid Stepping Into a Great Man's Shoes",
+    "start": 370,
+    "end": 380,
+    "summary": "Directly replacing someone legendary invites constant comparison you're likely to lose. Redefining the role instead of copying the predecessor works better.",
+    "points": [
+     "Real-life example: A new CEO replacing a beloved, charismatic founder does better by carving out a distinct leadership style than by trying to imitate the founder's exact manner.",
+     "Core rule: Apply 'Avoid Stepping Into a Great Man's Shoes' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 42,
+    "title": "Law 42: Strike the Shepherd and the Sheep Will Scatter",
+    "start": 381,
+    "end": 389,
+    "summary": "Problems often have one root source that's driving a wider group's bad behavior. Addressing that one source is more effective than managing every individual symptom.",
+    "points": [
+     "Real-life example: A team's constant daily arguments trace back to one disruptive member. Managing that one relationship directly resolves far more than mediating each individual argument separately.",
+     "Core rule: Apply 'Strike the Shepherd and the Sheep Will Scatter' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 43,
+    "title": "Law 43: Work on the Hearts and Minds of Others",
+    "start": 390,
+    "end": 398,
+    "summary": "People rarely act against someone they genuinely like, regardless of the logic presented to them. Building real rapport before the ask increases the odds of a yes.",
+    "points": [
+     "Real-life example: A salesperson who spends the first meeting genuinely getting to know a client, with no pitch at all, gets a warmer reception to the price increase discussion a month later.",
+     "Core rule: Apply 'Work on the Hearts and Minds of Others' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 44,
+    "title": "Law 44: Disarm and Infuriate With the Mirror Effect",
+    "start": 399,
+    "end": 414,
+    "summary": "Calmly reflecting someone's own aggressive behavior back at them, without escalating, exposes how it looks from the outside and often stops it.",
+    "points": [
+     "Real-life example: Calmly repeating an aggressive colleague's own harsh words back to them, word for word, in a meeting often makes them realize how they sounded — more effectively than confronting them directly. 12",
+     "Core rule: Apply 'Disarm and Infuriate With the Mirror Effect' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 45,
+    "title": "Law 45: Preach Change, Deliver It Gradually",
+    "start": 415,
+    "end": 422,
+    "summary": "Announcing a big vision for change while actually rolling it out in small, manageable doses reduces resistance. Sudden, sweeping change triggers pushback even when it's genuinely needed.",
+    "points": [
+     "Real-life example: A new process gets piloted with one team first, worked out, and only then extended company-wide — instead of forcing the whole org to switch overnight and dealing with the resulting chaos.",
+     "Core rule: Apply 'Preach Change, Deliver It Gradually' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 46,
+    "title": "Law 46: Never Appear Too Perfect",
+    "start": 423,
+    "end": 432,
+    "summary": "Flawless presentation breeds quiet envy and suspicion. A visible, minor, honest flaw actually makes people trust and like you more.",
+    "points": [
+     "Real-life example: A leader who openly admits one real mistake in a public update earns more trust from the team than one who presents an unbroken record of success.",
+     "Core rule: Apply 'Never Appear Too Perfect' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 47,
+    "title": "Law 47: Do Not Go Past the Mark You Aimed For",
+    "start": 433,
+    "end": 441,
+    "summary": "Pushing a win too far — humiliating a defeated rival, over-negotiating a already-good deal — turns a manageable opponent into a determined enemy.",
+    "points": [
+     "Real-life example: Winning a tough negotiation and then also publicly gloating about it turns a business partner who'd have worked with you again into someone actively looking for a way to get even.",
+     "Core rule: Apply 'Do Not Go Past the Mark You Aimed For' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   },
+   {
+    "num": 48,
+    "title": "Law 48: Assume Formlessness",
+    "start": 442,
+    "end": 476,
+    "summary": "A rigid, fixed strategy is easy for opponents to study and out-maneuver over time. Staying adaptable and willing to change approach keeps you harder to predict and defeat.",
+    "points": [
+     "Real-life example: A business that can pivot its entire model when the market shifts — like a restaurant chain moving fast into delivery- only formats — survives disruptions that kill competitors locked into one fixed way of operating. 13",
+     "Core rule: Apply 'Assume Formlessness' thoughtfully in negotiations and strategy, never carelessly with close family."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK007",
+  "folder": "Can't Hurt Me",
+  "pdf_file": "Can't Hurt Me.pdf",
+  "pdf_url": "books-files/Can't Hurt Me/Can't Hurt Me.pdf",
+  "summary_html_url": "books-files/Can't Hurt Me/Summary.html",
+  "summary_md_url": "books-files/Can't Hurt Me/Summary.md",
+  "cover_url": "pages/BK007.jpg",
+  "title": "Can't Hurt Me",
+  "author": "David Goggins",
+  "lang": "English",
+  "pages": 271,
+  "size_mb": 1.43,
+  "cats": [
+   "books",
+   "books-mindset"
+  ],
+  "overview": "David Goggins' 11-chapter transformation from an abused, overweight young man into a Navy SEAL and ultra-endurance athlete—with concrete mental toughness challenges in every chapter.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "Chapter 1: I Should Have Been a Statistic",
+    "start": 1,
+    "end": 24,
+    "summary": "Goggins recounts his brutal childhood under an abusive father in Buffalo—working nights at age six and absorbing trauma that left him fearful and falling behind in school.",
+    "points": [
+     "Early adversity explains your starting point, not your final ceiling.",
+     "Challenge 1: List every past excuse and obstacle that still holds you back."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Chapter 2: Truth Hurts",
+    "start": 25,
+    "end": 48,
+    "summary": "After escaping his father into poverty and facing racism in Indiana, Goggins reaches nearly 300 pounds working pest control—until he faces himself in the Accountability Mirror.",
+    "points": [
+     "Stop lying to yourself; write the brutal truth and concrete daily goals on Post-its.",
+     "Challenge 2: Use an Accountability Mirror to hold yourself to daily standards."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Chapter 3: The Impossible Task",
+    "start": 49,
+    "end": 69,
+    "summary": "Determined to become a Navy SEAL, Goggins has to lose over 100 pounds in less than three months while retaking the ASVAB exam—proving voluntary suffering builds discipline.",
+    "points": [
+     "Do something uncomfortable every day to callous your mind.",
+     "Challenge 3: Step outside your comfort zone daily so hardship loses its shock."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Chapter 4: Taking Souls",
+    "start": 70,
+    "end": 91,
+    "summary": "Inside Navy SEAL Hell Week, Goggins turns the instructors' torture on its head—smiling through pain and outworking standards until he breaks his opponents' expectations.",
+    "points": [
+     "Outwork expectations so thoroughly that doubts vanish.",
+     "Challenge 4: Pick a tough opponent or challenge and earn their respect through relentless effort."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Chapter 5: Armored Mind",
+    "start": 92,
+    "end": 118,
+    "summary": "After failing BUD/S twice due to injury and pneumonia, Goggins returns a third time with taped broken shins—showing how visualization and mental armor defeat physical pain.",
+    "points": [
+     "Visualize obstacles before they happen so panic never takes over.",
+     "Challenge 5: Armor your mind through deliberate preparation and mental rehearsal."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Chapter 6: It's Not About a Trophy",
+    "start": 119,
+    "end": 140,
+    "summary": "Entering his first 100-mile ultra-marathon with zero marathon prep to raise charity money, Goggins hits complete physical breakdown at mile 70—and survives using his Cookie Jar.",
+    "points": [
+     "Build a mental Cookie Jar of past victories you overcame when things looked impossible.",
+     "Challenge 6: Inventory past hardships you survived and draw strength from them mid-struggle."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Chapter 7: The Most Powerful Weapon",
+    "start": 141,
+    "end": 171,
+    "summary": "Conquering the brutal Badwater 135 race, Goggins explains the 40% Rule: your brain hits the panic brake when you have only used roughly 40% of your true capacity.",
+    "points": [
+     "Push slightly past the point where your mind begs you to stop.",
+     "Challenge 7: Remove the mental governor in 5–10% increments each week."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Chapter 8: Talent Not Required",
+    "start": 172,
+    "end": 197,
+    "summary": "Competing in the Ultraman triathlon, Goggins demonstrates that obsessive time-boxing and eliminating wasted hours beat natural talent every time.",
+    "points": [
+     "Audit your 24 hours—cut dead time and schedule focused blocks like a mission.",
+     "Challenge 8: Track and tighten your daily schedule for one full week."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Chapter 9: Uncommon Amongst Uncommon",
+    "start": 198,
+    "end": 222,
+    "summary": "Going through Army Ranger School and special ops leadership, Goggins warns against getting comfortable after success—stay hungry among elite performers.",
+    "points": [
+     "Never rest on past achievements; keep raising your own standards.",
+     "Challenge 9: Push to be uncommon even among already driven peers."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Chapter 10: The Empowerment of Failure",
+    "start": 223,
+    "end": 247,
+    "summary": "Failing his first public Guinness pull-up record attempt live on TV, Goggins dissects what went wrong, adjusts training and grip, and comes back to break the record at 4,030 pull-ups.",
+    "points": [
+     "Write an honest After-Action Report after every failure instead of quitting.",
+     "Challenge 10: Revisit a past failure, extract every lesson, and prepare a second run."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Chapter 11: What If?",
+    "start": 248,
+    "end": 271,
+    "summary": "Facing severe health collapse and overcoming it through disciplined stretching and recovery, Goggins leaves the reader with one challenge: ask 'What if I actually gave everything?'",
+    "points": [
+     "Do not reach the end of life wondering what you were capable of.",
+     "Live with relentless curiosity about your own limits."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK008",
+  "folder": "Eat That Frog",
+  "pdf_file": "Eat That Frog.pdf",
+  "pdf_url": "books-files/Eat That Frog/Eat That Frog.pdf",
+  "summary_html_url": "books-files/Eat That Frog/Summary.html",
+  "summary_md_url": "books-files/Eat That Frog/Summary.md",
+  "cover_url": "pages/BK008.jpg",
+  "title": "Eat That Frog!",
+  "author": "Brian Tracy",
+  "lang": "English",
+  "pages": 113,
+  "size_mb": 0.32,
+  "cats": [
+   "books",
+   "books-emotions"
+  ],
+  "overview": "Brian Tracy's 21 practical rules to stop procrastinating and finish your highest-value work first thing every day.",
+  "chapters": [
+   {
+    "num": 0,
+    "title": "Preface & Introduction — The Art of Eating Your Frog",
+    "start": 4,
+    "end": 16,
+    "summary": "You will never finish everything on your list. High performers do not try to do everything—they choose the single biggest, most impactful task ('their frog') and do it first.",
+    "points": [
+     "Develop the daily habit of tackling your hardest important task before anything else.",
+     "Action and clarity cure procrastination faster than waiting for free time."
+    ]
+   },
+   {
+    "num": 1,
+    "title": "Chapter 1: Set the Table",
+    "start": 17,
+    "end": 22,
+    "summary": "Clarity is the #1 driver of productivity. Decide exactly what you want, write down your goals, set deadlines, and build an action plan.",
+    "points": [
+     "Write goals on paper—unwritten goals remain vague wishes.",
+     "Turn each goal into a prioritized daily checklist."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Chapter 2: Plan Every Day in Advance",
+    "start": 23,
+    "end": 28,
+    "summary": "Make tomorrow's list the night before so your subconscious works on problems overnight and you start the morning without friction.",
+    "points": [
+     "Every minute spent planning saves up to ten minutes in execution.",
+     "Use Master, Monthly, Weekly, and Daily lists."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Chapter 3: Apply the 80/20 Rule to Everything",
+    "start": 29,
+    "end": 33,
+    "summary": "20% of your tasks create 80% of your real results. Always resist clearing easy small items just to feel busy.",
+    "points": [
+     "Identify the top 1–2 items on a 10-item list that matter more than the other 8 combined.",
+     "Say no to low-value busywork."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Chapter 4: Consider the Consequences",
+    "start": 34,
+    "end": 38,
+    "summary": "The true importance of any task is measured by its long-term impact if done—or skipped.",
+    "points": [
+     "Long-term thinking improves short-term decisions.",
+     "Prioritize tasks with the biggest positive future consequences."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Chapter 5: Practice the ABCDE Method Continually",
+    "start": 39,
+    "end": 42,
+    "summary": "Label every item before starting: A (serious consequences), B (mild consequences), C (nice to do), D (delegate), E (eliminate).",
+    "points": [
+     "Never touch a B task while an A-1 task remains unfinished.",
+     "Ruthlessly eliminate E tasks."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Chapter 6: Focus on Key Result Areas",
+    "start": 43,
+    "end": 48,
+    "summary": "Identify the 5–7 core areas you are actually responsible for in your job or studies—your weakest key area caps your overall success.",
+    "points": [
+     "Ask: 'What single skill, if done brilliantly, would boost my career most?'",
+     "Concentrate effort on your true Key Result Areas."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Chapter 7: Obey the Law of Forced Efficiency",
+    "start": 49,
+    "end": 53,
+    "summary": "There is never enough time for everything, but there is always enough time for the most important thing.",
+    "points": [
+     "Ask regularly: 'What is the most valuable use of my time right now?'",
+     "Drop non-essentials to protect your main priority."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Chapter 8: Prepare Thoroughly Before You Begin",
+    "start": 54,
+    "end": 57,
+    "summary": "Clear your desk and gather every file, tool, and note before sitting down so starting feels effortless.",
+    "points": [
+     "A clean, ready workspace removes mental friction.",
+     "Create a comfortable environment built for deep work."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Chapter 9: Do Your Homework",
+    "start": 58,
+    "end": 61,
+    "summary": "Procrastination often hides behind skill insecurity—upgrade the specific skill your biggest task requires.",
+    "points": [
+     "Continuous learning directly speeds up output.",
+     "Invest 30–60 minutes daily in mastering your core craft."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Chapter 10: Leverage Your Special Talents",
+    "start": 62,
+    "end": 64,
+    "summary": "Notice what comes unusually easily to you while feeling hard for others—double down on those strengths.",
+    "points": [
+     "Do more of the high-impact work you are naturally strong at.",
+     "Outsource or minimize time on low-leverage tasks."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Chapter 11: Identify Your Key Constraints",
+    "start": 65,
+    "end": 69,
+    "summary": "Every goal has one main bottleneck (internal skill/habit or external factor) limiting your speed—find and fix that constraint first.",
+    "points": [
+     "Ask: 'What is holding me back right now from reaching my goal?'",
+     "Alleviate the biggest bottleneck before optimizing minor details."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "Chapter 12: Take It One Oil Barrel at a Time",
+    "start": 70,
+    "end": 72,
+    "summary": "Even massive projects become manageable when you focus solely on the next single visible step in front of you.",
+    "points": [
+     "Stop staring at the whole mountain—take one deliberate step.",
+     "Small consistent steps complete huge goals."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "Chapter 13: Put the Pressure on Yourself",
+    "start": 73,
+    "end": 75,
+    "summary": "Nobody is coming to rescue your schedule—create artificial deadlines and raise your own standards.",
+    "points": [
+     "Imagine you must leave town tomorrow and finish your key task today.",
+     "Hold yourself accountable without waiting for a boss."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "Chapter 14: Maximize Your Personal Powers",
+    "start": 76,
+    "end": 80,
+    "summary": "Energy is the fuel of productivity: protect sleep, nutrition, and rest, and schedule hard tasks during your peak mental hours.",
+    "points": [
+     "Know your daily peak energy window and guard it for A-1 work.",
+     "Never trade sleep for sloppy overtime."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "Chapter 15: Motivate Yourself into Action",
+    "start": 81,
+    "end": 84,
+    "summary": "Your internal self-talk drives 95% of your emotions. Become your own coach and look for solutions rather than complaints.",
+    "points": [
+     "Focus on what you can control and move forward optimistically.",
+     "Speak to yourself with confidence and action."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "Chapter 16: Practice Creative Procrastination",
+    "start": 85,
+    "end": 88,
+    "summary": "Since you cannot do everything, consciously choose what low-value tasks to postpone forever so your important work gets done.",
+    "points": [
+     "Procrastinate deliberately on trivial tasks, emails, and distractions.",
+     "Say 'no' to new low-value commitments."
+    ]
+   },
+   {
+    "num": 17,
+    "title": "Chapter 17: Do the Most Difficult Task First",
+    "start": 89,
+    "end": 92,
+    "summary": "Tackling the hardest task right away gives you a huge dopamine boost and makes the rest of the day feel light.",
+    "points": [
+     "Start every workday with your biggest frog before checking messages.",
+     "Resist warming up on easy chores."
+    ]
+   },
+   {
+    "num": 18,
+    "title": "Chapter 18: Slice and Dice the Task",
+    "start": 93,
+    "end": 96,
+    "summary": "Use the 'Salami Slice' or 'Swiss Cheese' method—cut an intimidating task into tiny 10-minute pieces and knock out one hole today.",
+    "points": [
+     "Just starting for 10 minutes breaks procrastination inertia.",
+     "Momentum grows once the first slice is done."
+    ]
+   },
+   {
+    "num": 19,
+    "title": "Chapter 19: Create Large Chunks of Time",
+    "start": 97,
+    "end": 100,
+    "summary": "Block uninterrupted 60–90 minute calendar segments for serious work instead of trying to work between constant notifications.",
+    "points": [
+     "Schedule focus blocks like important appointments.",
+     "Batch emails and routine chores together."
+    ]
+   },
+   {
+    "num": 20,
+    "title": "Chapter 20: Develop a Sense of Urgency",
+    "start": 101,
+    "end": 105,
+    "summary": "Build an action bias—move swiftly into flow state ('Do it now!') instead of waiting for conditions to feel perfect.",
+    "points": [
+     "Fast, steady execution builds career momentum.",
+     "Start with whatever tools you have right now."
+    ]
+   },
+   {
+    "num": 21,
+    "title": "Chapter 21: Single Handle Every Task",
+    "start": 106,
+    "end": 109,
+    "summary": "Once you pick your top task, stay with it without multitasking until it is 100% finished—switching kills up to 50% of your efficiency.",
+    "points": [
+     "Work straight through on one priority instead of starting and stopping 5 things.",
+     "Completion creates massive clarity and energy."
+    ]
+   },
+   {
+    "num": 22,
+    "title": "Putting It All Together",
+    "start": 110,
+    "end": 113,
+    "summary": "Recaps all 21 habits into one daily system: decide your #1 priority tonight, prepare your desk, and execute single-mindedly first thing tomorrow.",
+    "points": [
+     "Review the 21 principles whenever procrastination creeps back.",
+     "Master one new habit a week until eating your frog is automatic."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK009",
+  "folder": "Master Your Emotions - Thibaut Meurisse",
+  "pdf_file": "Master Your Emotions - Thibaut Meurisse.pdf",
+  "pdf_url": "books-files/Master Your Emotions - Thibaut Meurisse/Master Your Emotions - Thibaut Meurisse.pdf",
+  "summary_html_url": "books-files/Master Your Emotions - Thibaut Meurisse/Summary.html",
+  "summary_md_url": "books-files/Master Your Emotions - Thibaut Meurisse/Summary.md",
+  "cover_url": "pages/BK009.jpg",
+  "title": "Master Your Emotions",
+  "author": "Thibaut Meurisse",
+  "lang": "English",
+  "pages": 175,
+  "size_mb": 2.55,
+  "cats": [
+   "books",
+   "books-emotions"
+  ],
+  "overview": "Thibaut Meurisse's 29-chapter practical manual explaining how emotions are created, how body and thoughts influence feelings, and how to handle specific emotions like stress, procrastination, fear, and envy.",
+  "chapters": [
+   {
+    "num": 0,
+    "title": "Why This Book & Introduction",
+    "start": 5,
+    "end": 10,
+    "summary": "Explains why emotional mastery determines life quality: most people remain trapped in emotional loops because nobody taught them how emotions actually work.",
+    "points": [
+     "Emotions are temporary signals, not permanent identity.",
+     "Pick exercises that fit your current struggles and practice them."
+    ]
+   },
+   {
+    "num": 1,
+    "title": "1. How Your Survival Mechanism Affects Your Emotions",
+    "start": 12,
+    "end": 17,
+    "summary": "Your brain evolved to detect danger and survive, not to make you happy—creating a built-in negativity bias even in safe modern life.",
+    "points": [
+     "Expecting danger is an ancient survival habit, not proof something is wrong.",
+     "Notice negativity bias before believing fearful thoughts."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. What Is the Ego",
+    "start": 18,
+    "end": 25,
+    "summary": "The ego is your constructed self-image that craves validation, compares endlessly, and gets hurt when your identity feels threatened.",
+    "points": [
+     "Separating your ego from feedback reduces defensiveness.",
+     "Letting go of the need to always be right brings immediate peace."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. The Nature of Emotions",
+    "start": 26,
+    "end": 38,
+    "summary": "Emotions naturally rise and fade like waves unless you keep feeding them by replaying stories in your mind.",
+    "points": [
+     "Do not expect constant happiness; aim for emotional awareness.",
+     "Stop replaying upsetting scenes to let feelings pass naturally."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. The Impact of Sleep on Your Mood",
+    "start": 40,
+    "end": 42,
+    "summary": "Lack of sleep magnifies anxiety, irritability, and poor decisions—sleep is the foundation of emotional stability.",
+    "points": [
+     "Fix sleep duration and consistency before diagnosing deep emotional crises.",
+     "Never make major emotional decisions while exhausted."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Using Your Body to Influence Your Emotions",
+    "start": 43,
+    "end": 46,
+    "summary": "Posture, movement, and facial expressions send direct chemical signals to the brain—upright open posture lowers cortisol.",
+    "points": [
+     "Change physical posture and move your body to shift mood fast.",
+     "Exercise regularly as emotional maintenance."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. Using Your Thoughts to Influence Your Emotions",
+    "start": 47,
+    "end": 48,
+    "summary": "What you focus on consistently shapes how you feel—redirecting attention toward desired outcomes lowers anxiety.",
+    "points": [
+     "Observe thoughts instead of treating every thought as fact.",
+     "Use brief daily meditation to spot recurring thought loops."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. Using Your Words to Influence Your Emotions",
+    "start": 49,
+    "end": 51,
+    "summary": "Weak, hesitant words ('I'll try', 'I wish') reinforce helplessness, while clear, committed language boosts confidence.",
+    "points": [
+     "Replace soft victim language with intentional statements.",
+     "Notice how you describe setbacks to yourself."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "8. How Your Breathing Affects Your Emotions",
+    "start": 52,
+    "end": 53,
+    "summary": "Shallow chest breathing keeps the nervous system in fight-or-flight; slow, deep breathing restores calm within minutes.",
+    "points": [
+     "Practice slow deep belly breathing during acute stress.",
+     "Oxygenation boosts energy and emotional resilience."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "9. How Your Environment Affects Your Emotions",
+    "start": 54,
+    "end": 54,
+    "summary": "Cluttered spaces, toxic media, and negative people drain mood quietly; tidying your desk and curating inputs boosts clarity.",
+    "points": [
+     "Clean your physical workspace when feeling stuck or unmotivated.",
+     "Audit what media and people dominate your daily environment."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "10. How Music Affects Your Emotions",
+    "start": 55,
+    "end": 57,
+    "summary": "Music rapidly shifts emotional state—use uplifting or calming playlists deliberately to reset focus and energy.",
+    "points": [
+     "Build specific playlists for deep focus, workouts, and winding down.",
+     "Avoid marinating in sad music when trying to move on."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "11. How Emotions Are Formed",
+    "start": 60,
+    "end": 65,
+    "summary": "Emotions follow a formula: Interpretation + Identification + Repetition = Strong Emotion.",
+    "points": [
+     "Breaking any one of those three links weakens an unhelpful emotion.",
+     "Notice the instant you start identifying with a temporary feeling."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "12. Changing Your Interpretation",
+    "start": 66,
+    "end": 70,
+    "summary": "Events are neutral until you assign meaning. Asking 'What else could this mean?' unlocks calmer, empowering reactions.",
+    "points": [
+     "Reframe setbacks as feedback or training rather than personal failure.",
+     "Challenge exaggerated worst-case stories."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "13. Letting Go of Your Emotions",
+    "start": 71,
+    "end": 76,
+    "summary": "Suppressing feelings builds pressure; acknowledging a feeling fully and consciously letting it pass releases trapped energy.",
+    "points": [
+     "Sit quietly with an emotion for 2 minutes without resisting or judging it.",
+     "Remind yourself: emotions are energy in motion, not permanent facts."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "14. Conditioning Your Mind for Positive Emotions",
+    "start": 77,
+    "end": 86,
+    "summary": "Daily gratitude, visualization, and intentional celebration train your brain to notice positive opportunities automatically.",
+    "points": [
+     "Write 3 specific things you appreciate daily.",
+     "Condition optimism through deliberate repetition."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "15. Changing Emotions by Changing Behavior",
+    "start": 87,
+    "end": 89,
+    "summary": "Do not wait to feel confident before acting—taking small purposeful action generates the confidence and momentum afterward.",
+    "points": [
+     "Ask: 'What concrete action can I take right now?'",
+     "Behavior and emotion reinforce each other both ways."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "16. Changing Emotions by Changing Environment",
+    "start": 90,
+    "end": 92,
+    "summary": "Remove recurring triggers instead of relying on endless willpower to endure bad situations.",
+    "points": [
+     "Step out of toxic environments or habits that repeatedly drain peace.",
+     "Design rooms and routines that make calm habits automatic."
+    ]
+   },
+   {
+    "num": 17,
+    "title": "17. Short-Term & Long-Term Solutions",
+    "start": 93,
+    "end": 98,
+    "summary": "Distinguishes fast state-changers (breathing, walking, distraction) from deep long-term fixes (habits, beliefs, environment redesign).",
+    "points": [
+     "Use short-term resets in acute moments, then fix root causes long-term.",
+     "Stop numbing emotions with junk distractions."
+    ]
+   },
+   {
+    "num": 18,
+    "title": "18. How Emotions Guide You",
+    "start": 101,
+    "end": 104,
+    "summary": "Persistent negative emotions act like dashboard warning lights telling you a boundary, habit, or career path needs change.",
+    "points": [
+     "Listen early when a quiet gut feeling repeats.",
+     "Ignore signals long enough and they turn into burnout."
+    ]
+   },
+   {
+    "num": 19,
+    "title": "19. Recording Your Emotions",
+    "start": 105,
+    "end": 108,
+    "summary": "Track your daily emotional patterns for 7 days to spot hidden triggers, energy dips, and recurring thoughts.",
+    "points": [
+     "Journaling feelings reduces their intensity immediately.",
+     "Data reveals patterns you miss in the moment."
+    ]
+   },
+   {
+    "num": 20,
+    "title": "20. Not Being Good Enough",
+    "start": 109,
+    "end": 118,
+    "summary": "Even top achievers feel impostor syndrome; feeling 'not enough' stems from comparing your behind-the-scenes to others' highlight reels.",
+    "points": [
+     "Accept imperfection while continuing to grow.",
+     "Measure progress against your own past, not everyone else."
+    ]
+   },
+   {
+    "num": 21,
+    "title": "21. Being Defensive",
+    "start": 119,
+    "end": 121,
+    "summary": "Defensiveness protects a fragile ego terrified of being wrong—staying curious about criticism turns attacks into free coaching.",
+    "points": [
+     "Pause before justifying yourself.",
+     "Separate useful truth from delivery tone."
+    ]
+   },
+   {
+    "num": 22,
+    "title": "22. Stress and Worry",
+    "start": 122,
+    "end": 128,
+    "summary": "Situations themselves are not stressful—your interpretation that you cannot handle them creates stress. Focus only on actions inside your control.",
+    "points": [
+     "Write down your worst worry, then list concrete actions you can take today.",
+     "Drop hypothetical worries you cannot act on."
+    ]
+   },
+   {
+    "num": 23,
+    "title": "23. Caring What People Think",
+    "start": 129,
+    "end": 134,
+    "summary": "People spend far less time judging you than you imagine—most are absorbed in their own insecurities.",
+    "points": [
+     "Live by your values rather than seeking universal approval.",
+     "Another person's opinion cannot harm you unless you adopt it."
+    ]
+   },
+   {
+    "num": 24,
+    "title": "24. Resentment",
+    "start": 135,
+    "end": 141,
+    "summary": "Holding resentment punishes you while the other person moves on. Forgiveness frees your own energy, even without reconciliation.",
+    "points": [
+     "Drop unrealistic expectations that others owed you different behavior.",
+     "Focus on your peace rather than replaying old injustices."
+    ]
+   },
+   {
+    "num": 25,
+    "title": "25. Jealousy",
+    "start": 142,
+    "end": 146,
+    "summary": "Jealousy signals what you secretly desire—turn envy into inspiration by studying how others achieved what you want.",
+    "points": [
+     "Replace scarcity thinking with curiosity and learning.",
+     "Appreciate your own unique strengths and timeline."
+    ]
+   },
+   {
+    "num": 26,
+    "title": "26. Depression (Non-Clinical Slumps)",
+    "start": 147,
+    "end": 152,
+    "summary": "Addresses hopeless slumps caused by feeling stuck: reconnect with small daily wins, movement, sunlight, and hopeful direction.",
+    "points": [
+     "Rebuild momentum through tiny achievable daily commitments.",
+     "Seek professional support whenever symptoms are severe or persistent."
+    ]
+   },
+   {
+    "num": 27,
+    "title": "27. Fear / Discomfort",
+    "start": 153,
+    "end": 156,
+    "summary": "Growth always lies slightly outside comfort—your brain flags anything unfamiliar as risk, even positive change.",
+    "points": [
+     "Take small daily steps outside your comfort zone.",
+     "Fear shrinks as soon as you begin acting."
+    ]
+   },
+   {
+    "num": 28,
+    "title": "28. Procrastination",
+    "start": 157,
+    "end": 166,
+    "summary": "Procrastination is an emotion-regulation problem, not laziness—we delay tasks that feel boring, overwhelming, or threatening to ego.",
+    "points": [
+     "Shrink the first step down to 5 minutes to bypass emotional resistance.",
+     "Identify which feeling (fear of failure vs boredom) is blocking you."
+    ]
+   },
+   {
+    "num": 29,
+    "title": "29. Lack of Motivation",
+    "start": 167,
+    "end": 172,
+    "summary": "Low motivation usually means you lack a compelling vision or clear next step—action creates motivation more reliably than waiting.",
+    "points": [
+     "Reconnect daily tasks to a meaningful personal goal.",
+     "Take one tiny action first and let motivation catch up."
+    ]
+   },
+   {
+    "num": 30,
+    "title": "Conclusion",
+    "start": 173,
+    "end": 175,
+    "summary": "Summarizes emotional mastery as a lifelong skill: negative emotions will still visit, but you can shorten their stay and learn from every wave.",
+    "points": [
+     "Apply one tool per week instead of trying everything at once.",
+     "The quality of your emotions defines the quality of your life."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK010",
+  "folder": "Master Your Emotions - Eric Robertson",
+  "pdf_file": "Master Your Emotions - Eric Robertson.pdf",
+  "pdf_url": "books-files/Master Your Emotions - Eric Robertson/Master Your Emotions - Eric Robertson.pdf",
+  "summary_html_url": "books-files/Master Your Emotions - Eric Robertson/Summary.html",
+  "summary_md_url": "books-files/Master Your Emotions - Eric Robertson/Summary.md",
+  "cover_url": "pages/BK010.jpg",
+  "title": "Master Your Emotions (Emotional Intelligence)",
+  "author": "Eric Robertson",
+  "lang": "English",
+  "pages": 112,
+  "size_mb": 0.49,
+  "cats": [
+   "books",
+   "books-emotions"
+  ],
+  "overview": "Eric Robertson's 10-part emotional intelligence guide breaking down how core emotions (happiness, sadness, fear, disgust, anger, trust, regret, surprise) shape decisions and how to regulate them.",
+  "chapters": [
+   {
+    "num": 0,
+    "title": "Introduction — Emotions Do Not Have to Run Your Life",
+    "start": 4,
+    "end": 6,
+    "summary": "Introduces emotional intelligence through 5 pillars (self-awareness, self-regulation, motivation, empathy, social skills) and links emotions back to two roots: love and fear.",
+    "points": [
+     "Understand emotions before trying to suppress or control them.",
+     "Practice and patience build emotional mastery over time."
+    ]
+   },
+   {
+    "num": 1,
+    "title": "Chapter 1: Emotional Map",
+    "start": 7,
+    "end": 21,
+    "summary": "Maps everyday emotional states, distinguishing intense overwhelming triggers from manageable feelings and explaining how emotional awareness works in real time.",
+    "points": [
+     "Identify what you feel in the moment before reacting impulsively.",
+     "Separate primary emotions from secondary reactions."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "Chapter 2: The Dangers of Wild Emotions",
+    "start": 22,
+    "end": 32,
+    "summary": "Warns what happens when emotions run unchecked—impulsive outbursts, addiction/numbing, chronic stress, and damaged relationships.",
+    "points": [
+     "Ignoring emotional triggers allows small frustrations to spiral.",
+     "Emotional intelligence means staying aware—not robotic."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "Chapter 3: Happiness",
+    "start": 33,
+    "end": 43,
+    "summary": "Examines happiness as a subjective internal state shaped by gratitude, perspective, and meaningful connections rather than external perfection.",
+    "points": [
+     "Notice small daily wins instead of tying happiness to distant milestones.",
+     "Guard positive habits that restore joy."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "Chapter 4: Sadness",
+    "start": 44,
+    "end": 53,
+    "summary": "Explains why sadness is not purely negative—allowing yourself to process grief and disappointment honestly helps you heal and move forward.",
+    "points": [
+     "Acknowledging sadness prevents suppressed burnout.",
+     "Use quiet reflection during sad phases to recalibrate priorities."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "Chapter 5: Fear",
+    "start": 54,
+    "end": 65,
+    "summary": "Separates biochemical fight-or-flight fear from psychological fear, showing how stepping into new experiences turns fear into curiosity and learning.",
+    "points": [
+     "Distinguish real physical danger from imagined social anxiety.",
+     "Facing unfamiliar tasks rewires the brain toward confidence."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "Chapter 6: Disgust",
+    "start": 66,
+    "end": 73,
+    "summary": "Explores physical and moral disgust—how strong aversion shapes boundaries, values, and snap judgments about people or situations.",
+    "points": [
+     "Notice when disgust protects healthy boundaries vs. fuels unfair bias.",
+     "Check facts before acting on strong aversion."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "Chapter 7: Anger",
+    "start": 74,
+    "end": 83,
+    "summary": "Shows why venting anger explosively often feeds more anger instead of resolving it, and teaches calm cooling strategies before responding.",
+    "points": [
+     "Pause before replying when anger spikes.",
+     "Translate anger into clear boundary-setting rather than aggression."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "Chapter 8: Trust",
+    "start": 84,
+    "end": 98,
+    "summary": "Positions trust—both self-trust and trust in relationships—as the foundation of healthy teams, families, and personal confidence.",
+    "points": [
+     "Keep small promises to yourself to build unshakable self-trust.",
+     "Rebuild broken trust through consistent actions, not words."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "Chapter 9: Regret",
+    "start": 99,
+    "end": 104,
+    "summary": "Reframes regret from endless self-punishment into useful feedback for wiser choices next time.",
+    "points": [
+     "Extract the lesson from past mistakes, then release repetitive guilt.",
+     "Use anticipated regret to make better decisions today."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "Bonus Chapter: Surprise & Shock",
+    "start": 105,
+    "end": 110,
+    "summary": "Discusses sudden unexpected events that knock you off balance—and how grounding yourself buys time to respond thoughtfully.",
+    "points": [
+     "Slow down when hit by unexpected news before making commitments.",
+     "Flexibility reduces shock recovery time."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "Final Words",
+    "start": 111,
+    "end": 112,
+    "summary": "Closes by reminding readers that emotional mastery is ongoing practice—understanding your signals lets you choose who you become.",
+    "points": [
+     "No one handles every emotion perfectly; focus on steady improvement.",
+     "Keep practicing awareness across all core feelings."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK011",
+  "folder": "Build, Don't Talk (Penguin Full Book)",
+  "pdf_file": "Build, Don't Talk (Penguin Full Book).pdf",
+  "pdf_url": "books-files/Build, Don't Talk (Penguin Full Book)/Build, Don't Talk (Penguin Full Book).pdf",
+  "summary_html_url": "books-files/Build, Don't Talk (Penguin Full Book)/Summary.html",
+  "summary_md_url": "books-files/Build, Don't Talk (Penguin Full Book)/Summary.md",
+  "cover_url": "pages/BK011.jpg",
+  "title": "Build, Don't Talk (Penguin Full Book)",
+  "author": "Raj Shamani",
+  "lang": "English",
+  "pages": 167,
+  "size_mb": 0.72,
+  "cats": [
+   "books",
+   "books-mindset",
+   "books-comm"
+  ],
+  "overview": "Full Penguin edition of Raj Shamani's 39-chapter practical playbook covering mindset, sales, negotiation, social media growth, public speaking, wealth creation, and life skills school missed.",
+  "chapters": [
+   {
+    "num": 0,
+    "title": "Preface: Little Accomplishments",
+    "start": 8,
+    "end": 9,
+    "summary": "Raj Shamani shares how small early wins—starting from a modest background in Indore—built his confidence to take bigger risks, proving you do not need to wait for massive success to start.",
+    "points": [
+     "Small wins compound into self-belief.",
+     "Focus on action instead of waiting for ideal conditions."
+    ]
+   },
+   {
+    "num": 1,
+    "title": "1. Our Education System Sucks!",
+    "start": 10,
+    "end": 15,
+    "summary": "Traditional schooling rewards rote memorization and test scores while ignoring real-world skills like communication, sales, negotiation, and emotional intelligence.",
+    "points": [
+     "Discover your learning style (visual, auditory, or hands-on).",
+     "Real learning happens through trial, error, and curiosity—not memorizing textbooks."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. You Suck—Admit It!",
+    "start": 16,
+    "end": 18,
+    "summary": "Growth starts only when you honestly admit what you are bad at instead of making excuses. Self-awareness lets you double down on strengths and fix or delegate weak spots.",
+    "points": [
+     "List your real weaknesses without ego.",
+     "Either deliberately practice a vital skill or partner with someone strong at it."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. Jack of All Trades, Master of None",
+    "start": 19,
+    "end": 21,
+    "summary": "Trying many things early helps you explore, but long-term success comes from narrowing down and building deep mastery in one valuable skill.",
+    "points": [
+     "Experiment widely early on, then pick one core craft to go deep on.",
+     "Specialists earn far more trust and higher pay than scattered generalists."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. Like for Raj, Comment for Dubai",
+    "start": 22,
+    "end": 23,
+    "summary": "Social validation and shallow vanity metrics distract young people from building real skills. Stop chasing cheap attention and focus on substance.",
+    "points": [
+     "Do not confuse online likes with real-world progress.",
+     "Build value that works even when nobody is clapping."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Useless Kid with BIG Dreams",
+    "start": 24,
+    "end": 25,
+    "summary": "People around you will doubt big ambitions when you have not proven yourself yet. Use that doubt as fuel and let consistent work answer for you.",
+    "points": [
+     "Keep big goals private and let finished projects speak.",
+     "Surround yourself with people who are also building."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. How to Become Rich",
+    "start": 26,
+    "end": 29,
+    "summary": "Wealth is built by solving valuable problems at scale, not by trading hours blindly for a fixed paycheck. Focus on earning power, equity, and leverage.",
+    "points": [
+     "Increase your value per hour by learning high-leverage business skills.",
+     "Build assets or scalable products alongside your active income."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. Begging: The Ultimate Student Power",
+    "start": 30,
+    "end": 31,
+    "summary": "As a student or beginner, you have nothing to lose—asking shamelessly for internships, feedback, mentorship, and work opportunities opens doors others never knock on.",
+    "points": [
+     "Send polite, direct pitches offering to work or help for free to learn fast.",
+     "Rejection costs nothing; one 'yes' can change your entire path."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "8. Be Ready to Look Stupid",
+    "start": 32,
+    "end": 34,
+    "summary": "Fear of embarrassment stops most people before they start. Every expert looked clumsy at the beginning—accept looking foolish while learning.",
+    "points": [
+     "Ask basic questions when you do not know something.",
+     "Publish or launch v1 early and improve through real feedback."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "9. Don't Focus on Your Goals",
+    "start": 35,
+    "end": 37,
+    "summary": "Obsessing over distant end-goals creates anxiety and procrastination; focusing on daily habits and execution systems moves you forward automatically.",
+    "points": [
+     "Replace vague yearly goals with daily non-negotiable actions.",
+     "Track daily inputs you control rather than outcomes you cannot force."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "10. Just Stop Overthinking",
+    "start": 38,
+    "end": 40,
+    "summary": "Overanalyzing every risk tricks your brain into feeling productive while accomplishing nothing. Imperfect action beats endless planning.",
+    "points": [
+     "Give yourself a short deadline to decide and start.",
+     "You learn 10x faster from one real attempt than 100 mental scenarios."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "11. Stop Innovating, Start Copying",
+    "start": 41,
+    "end": 43,
+    "summary": "Originality is overrated for beginners—most successful companies and creators modeled proven winners first and added their own flavor later.",
+    "points": [
+     "Study the top 3 players in your field and reverse-engineer what works.",
+     "Copy the mechanics, learn the fundamentals, then add your personal twist."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "12. The 'vs' Game",
+    "start": 44,
+    "end": 46,
+    "summary": "Stop pitting things like passion vs. money or college vs. skills against each other. You can combine practical stability with creative ambition.",
+    "points": [
+     "Avoid black-and-white excuses.",
+     "Balance short-term income needs with long-term skill building."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "13. How to Be Successful",
+    "start": 47,
+    "end": 51,
+    "summary": "Success comes from consistent daily execution, reliable character, and showing up long after others quit out of boredom.",
+    "points": [
+     "Define what success actually means for you, not social media.",
+     "Build consistency over 2–3 years instead of chasing 30-day hacks."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "14. How to Come Up with a Business Idea",
+    "start": 52,
+    "end": 56,
+    "summary": "Great business ideas come from noticing everyday frustrations, inefficiencies, or gaps in existing markets—not waiting for a lightning bolt.",
+    "points": [
+     "Keep a list of daily problems people complain about or pay to fix.",
+     "Start with small validation before spending big money."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "15. How to Price Your Product",
+    "start": 57,
+    "end": 59,
+    "summary": "Underpricing hurts both your profit and perceived value. Price based on the outcome and demand you create, and raise prices as client interest grows.",
+    "points": [
+     "Never compete only on being the cheapest option.",
+     "Adjust pricing upward as your quality and demand increase."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "16. The Number One Rule of Selling",
+    "start": 60,
+    "end": 61,
+    "summary": "People do not buy features—they buy trust and a solution to their pain. Listen first to understand what the buyer truly needs.",
+    "points": [
+     "Focus 80% on understanding the customer's problem and 20% on pitching.",
+     "Build genuine credibility before asking for the sale."
+    ]
+   },
+   {
+    "num": 17,
+    "title": "17. How to Sell a Product",
+    "start": 62,
+    "end": 65,
+    "summary": "Selling is storytelling plus clarity: show what life looks like before and after using your product, handle objections calmly, and ask clearly for the order.",
+    "points": [
+     "Keep your pitch simple enough for a 12-year-old to understand.",
+     "Follow up politely—most sales happen after the first 'maybe'."
+    ]
+   },
+   {
+    "num": 18,
+    "title": "18. How to Negotiate",
+    "start": 66,
+    "end": 69,
+    "summary": "Good negotiation is not about crushing the other side—it is about knowing your walk-away point, asking clear questions, and finding a win-win deal.",
+    "points": [
+     "Never accept the very first offer blindly; stay calm and listen.",
+     "Frame terms around mutual value, not desperation."
+    ]
+   },
+   {
+    "num": 19,
+    "title": "19. The Three Kinds of Observers",
+    "start": 70,
+    "end": 75,
+    "summary": "Whenever you build or create publicly, you face critics, silent watchers, and supporters. Focus only on the people you are genuinely trying to help.",
+    "points": [
+     "Ignore cynical commenters who build nothing themselves.",
+     "Use constructive feedback from real users to improve."
+    ]
+   },
+   {
+    "num": 20,
+    "title": "20. How I Decide My Content",
+    "start": 76,
+    "end": 78,
+    "summary": "Pick content topics by intersecting what you are genuinely curious about with what actually solves problems for your audience.",
+    "points": [
+     "Prioritize depth and usefulness over chasing every viral trend.",
+     "Stay authentic to your own voice and regional context."
+    ]
+   },
+   {
+    "num": 21,
+    "title": "21. How to Grow on Social Media",
+    "start": 79,
+    "end": 82,
+    "summary": "Growth on social platforms requires a clear hook in the first 3 seconds, consistent posting, and packaging your ideas so viewers feel rewarded for their time.",
+    "points": [
+     "Study audience retention and repeat formats that hold attention.",
+     "Show up on a predictable schedule for at least 6–12 months."
+    ]
+   },
+   {
+    "num": 22,
+    "title": "22. The FAQs of Starting a YouTube Channel",
+    "start": 83,
+    "end": 86,
+    "summary": "Video length depends on topic value, not arbitrary rules. Start with whatever phone or mic you have—clarity of thought beats expensive cameras.",
+    "points": [
+     "Focus on audio clarity and pacing first.",
+     "Be consistent and treat every early video as practice."
+    ]
+   },
+   {
+    "num": 23,
+    "title": "23. How to Get Over Failure",
+    "start": 87,
+    "end": 89,
+    "summary": "Failure only becomes permanent when you stop trying. Separate your self-worth from a failed project, extract the lesson, and move on quickly.",
+    "points": [
+     "Do a calm post-mortem: what broke, what worked, what changes next time.",
+     "Keep moving—speed of recovery matters more than never falling."
+    ]
+   },
+   {
+    "num": 24,
+    "title": "24. The Best Advice I Can Give You",
+    "start": 90,
+    "end": 91,
+    "summary": "Value every genuine human connection and give value to others before expecting anything back. Your network often becomes your biggest safety net and launchpad.",
+    "points": [
+     "Approach at least one new person regularly by offering help or insight.",
+     "Maintain relationships when you do not need a favor."
+    ]
+   },
+   {
+    "num": 25,
+    "title": "25. How to Talk to Anyone",
+    "start": 92,
+    "end": 97,
+    "summary": "Great conversationalists are genuinely curious listeners. Ask thoughtful follow-up questions, remember small details, and make the other person feel heard.",
+    "points": [
+     "Drop rehearsed lines and ask open-ended questions about their work or story.",
+     "Match energy respectfully and stay present."
+    ]
+   },
+   {
+    "num": 26,
+    "title": "26. How a Useless Kid Got to Give a TEDx Talk",
+    "start": 98,
+    "end": 101,
+    "summary": "Big opportunities come from relentlessly knocking on doors, pitching clearly, and building proof of work—even when you have zero pedigree.",
+    "points": [
+     "Pitch organizers with a clear, relevant topic instead of waiting to be discovered.",
+     "Prepare obsessively once an opportunity lands."
+    ]
+   },
+   {
+    "num": 27,
+    "title": "27. How to Become a Great Public Speaker",
+    "start": 102,
+    "end": 108,
+    "summary": "Great speaking is clear storytelling plus emotional honesty—not memorizing fancy English words. Speak to serve the audience, not to show off.",
+    "points": [
+     "Open with a relatable story or sharp question.",
+     "Practice out loud and focus on pacing, pauses, and eye contact."
+    ]
+   },
+   {
+    "num": 28,
+    "title": "28. Vision, Mission and the Thirty-Second Rule",
+    "start": 109,
+    "end": 110,
+    "summary": "You should be able to explain who you are, what you do, and why it matters in 30 seconds clearly. Clarity attracts partners, investors, and clients.",
+    "points": [
+     "Write and refine a crisp 30-second introduction for yourself.",
+     "Align daily work with a clear long-term mission."
+    ]
+   },
+   {
+    "num": 29,
+    "title": "29. How to Create Wealth",
+    "start": 111,
+    "end": 112,
+    "summary": "Real wealth happens while you sleep—through equity, businesses, intellectual property, and investments—not just monthly salary.",
+    "points": [
+     "Save a steady portion of active income to fund asset creation.",
+     "Think in decades rather than chasing overnight windfalls."
+    ]
+   },
+   {
+    "num": 30,
+    "title": "30. The Art of Investment",
+    "start": 113,
+    "end": 115,
+    "summary": "Investing is not gambling on hot tips; it is understanding risk, compounding, and patience over long time horizons.",
+    "points": [
+     "Invest in what you actually understand.",
+     "Never put money you need short-term into volatile bets."
+    ]
+   },
+   {
+    "num": 31,
+    "title": "31. How to Invest, for Those Who Don't",
+    "start": 116,
+    "end": 120,
+    "summary": "Even beginners can start simple with index funds, SIPs, emergency reserves, and basic financial literacy—the biggest mistake is waiting until you feel rich.",
+    "points": [
+     "Build a 6-month emergency fund first.",
+     "Automate small monthly investments early so compounding works for you."
+    ]
+   },
+   {
+    "num": 32,
+    "title": "32. Seven Ways I Make Money",
+    "start": 121,
+    "end": 127,
+    "summary": "Diversify your income across core business/salary, consulting, content, brand deals, speaking, equity, and investments so no single setback breaks you.",
+    "points": [
+     "Master one primary income engine first, then stack complementary streams.",
+     "Turn core expertise into multiple formats (services, content, equity)."
+    ]
+   },
+   {
+    "num": 33,
+    "title": "33. Creating a Personal Brand",
+    "start": 128,
+    "end": 130,
+    "summary": "Your personal brand is what people say about you when you are not in the room. Document your work honestly and stand for clear values.",
+    "points": [
+     "Share lessons from real projects instead of pretending to be a guru.",
+     "Consistency and integrity build lasting reputation."
+    ]
+   },
+   {
+    "num": 34,
+    "title": "34. Creativity and Growth",
+    "start": 131,
+    "end": 132,
+    "summary": "Creativity grows when you consume diverse ideas, ask 'what if?', and connect dots from unrelated fields.",
+    "points": [
+     "Read broadly, talk to people outside your bubble, and keep an idea notebook.",
+     "Combine execution discipline with playful experimentation."
+    ]
+   },
+   {
+    "num": 35,
+    "title": "35. Growth",
+    "start": 133,
+    "end": 134,
+    "summary": "True personal growth demands leaving comfortable circles, upgrading your habits, and taking on harder challenges each year.",
+    "points": [
+     "Audit your habits and close circle every few months.",
+     "Measure yourself against where you were 6 months ago."
+    ]
+   },
+   {
+    "num": 36,
+    "title": "36. Why I'm Unbeatable",
+    "start": 135,
+    "end": 137,
+    "summary": "When you genuinely enjoy the process, stay humble enough to learn daily, and refuse to quit, competitors who only chase quick money cannot outlast you.",
+    "points": [
+     "Fall in love with the daily craft, not just the trophy.",
+     "Keep an unmatched work ethic paired with curiosity."
+    ]
+   },
+   {
+    "num": 37,
+    "title": "37. Stand Out from the Competition",
+    "start": 138,
+    "end": 140,
+    "summary": "You stand out by being unmistakably yourself—combining your unique background, honesty, and niche expertise rather than imitating everyone else.",
+    "points": [
+     "Own your authentic story and accent/background.",
+     "Deliver slightly more value and care than clients expect."
+    ]
+   },
+   {
+    "num": 38,
+    "title": "38. Short-Term or Long-Term?",
+    "start": 141,
+    "end": 143,
+    "summary": "Play long-term games with long-term people. Short-term shortcuts destroy trust, while patient compounding builds unshakable careers.",
+    "points": [
+     "Never trade long-term reputation for a quick short-term buck.",
+     "Optimize decisions for where they put you in 5 years."
+    ]
+   },
+   {
+    "num": 39,
+    "title": "39. Things I Wish I Was Taught in School",
+    "start": 144,
+    "end": 167,
+    "summary": "Life rewards practical financial literacy, mental health awareness, negotiation, resilience, and execution—keep learning these real-world skills for life.",
+    "points": [
+     "Take full ownership of your self-education after school.",
+     "Apply one real-world skill every month instead of only reading theory."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK012",
+  "folder": "Build, Don't Talk (OceanofPDF Edition)",
+  "pdf_file": "Build, Don't Talk (OceanofPDF Edition).pdf",
+  "pdf_url": "books-files/Build, Don't Talk (OceanofPDF Edition)/Build, Don't Talk (OceanofPDF Edition).pdf",
+  "summary_html_url": "books-files/Build, Don't Talk (OceanofPDF Edition)/Summary.html",
+  "summary_md_url": "books-files/Build, Don't Talk (OceanofPDF Edition)/Summary.md",
+  "cover_url": "pages/BK012.jpg",
+  "title": "Build, Don't Talk (OceanofPDF Edition)",
+  "author": "Raj Shamani",
+  "lang": "English",
+  "pages": 178,
+  "size_mb": 1.07,
+  "cats": [
+   "books",
+   "books-mindset",
+   "books-comm"
+  ],
+  "overview": "Clean 178-page full text edition of Raj Shamani's Build, Don't Talk with chapter-by-chapter breakdowns and end-of-chapter takeaways.",
+  "chapters": [
+   {
+    "num": 0,
+    "title": "Preface: Little Accomplishments",
+    "start": 8,
+    "end": 9,
+    "summary": "Raj Shamani shares how small early wins—starting from a modest background in Indore—built his confidence to take bigger risks, proving you do not need to wait for massive success to start.",
+    "points": [
+     "Small wins compound into self-belief.",
+     "Focus on action instead of waiting for ideal conditions."
+    ]
+   },
+   {
+    "num": 1,
+    "title": "1. Our Education System Sucks!",
+    "start": 10,
+    "end": 15,
+    "summary": "Traditional schooling rewards rote memorization and test scores while ignoring real-world skills like communication, sales, negotiation, and emotional intelligence.",
+    "points": [
+     "Discover your learning style (visual, auditory, or hands-on).",
+     "Real learning happens through trial, error, and curiosity—not memorizing textbooks."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. You Suck—Admit It!",
+    "start": 16,
+    "end": 19,
+    "summary": "Growth starts only when you honestly admit what you are bad at instead of making excuses. Self-awareness lets you double down on strengths and fix or delegate weak spots.",
+    "points": [
+     "List your real weaknesses without ego.",
+     "Either deliberately practice a vital skill or partner with someone strong at it."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. Jack of All Trades, Master of None",
+    "start": 20,
+    "end": 22,
+    "summary": "Trying many things early helps you explore, but long-term success comes from narrowing down and building deep mastery in one valuable skill.",
+    "points": [
+     "Experiment widely early on, then pick one core craft to go deep on.",
+     "Specialists earn far more trust and higher pay than scattered generalists."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. Like for Raj, Comment for Dubai",
+    "start": 23,
+    "end": 24,
+    "summary": "Social validation and shallow vanity metrics distract young people from building real skills. Stop chasing cheap attention and focus on substance.",
+    "points": [
+     "Do not confuse online likes with real-world progress.",
+     "Build value that works even when nobody is clapping."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Useless Kid with BIG Dreams",
+    "start": 25,
+    "end": 26,
+    "summary": "People around you will doubt big ambitions when you have not proven yourself yet. Use that doubt as fuel and let consistent work answer for you.",
+    "points": [
+     "Keep big goals private and let finished projects speak.",
+     "Surround yourself with people who are also building."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. How to Become Rich",
+    "start": 27,
+    "end": 30,
+    "summary": "Wealth is built by solving valuable problems at scale, not by trading hours blindly for a fixed paycheck. Focus on earning power, equity, and leverage.",
+    "points": [
+     "Increase your value per hour by learning high-leverage business skills.",
+     "Build assets or scalable products alongside your active income."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. Begging: The Ultimate Student Power",
+    "start": 31,
+    "end": 33,
+    "summary": "As a student or beginner, you have nothing to lose—asking shamelessly for internships, feedback, mentorship, and work opportunities opens doors others never knock on.",
+    "points": [
+     "Send polite, direct pitches offering to work or help for free to learn fast.",
+     "Rejection costs nothing; one 'yes' can change your entire path."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "8. Be Ready to Look Stupid",
+    "start": 34,
+    "end": 36,
+    "summary": "Fear of embarrassment stops most people before they start. Every expert looked clumsy at the beginning—accept looking foolish while learning.",
+    "points": [
+     "Ask basic questions when you do not know something.",
+     "Publish or launch v1 early and improve through real feedback."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "9. Don't Focus on Your Goals",
+    "start": 37,
+    "end": 39,
+    "summary": "Obsessing over distant end-goals creates anxiety and procrastination; focusing on daily habits and execution systems moves you forward automatically.",
+    "points": [
+     "Replace vague yearly goals with daily non-negotiable actions.",
+     "Track daily inputs you control rather than outcomes you cannot force."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "10. Just Stop Overthinking",
+    "start": 40,
+    "end": 43,
+    "summary": "Overanalyzing every risk tricks your brain into feeling productive while accomplishing nothing. Imperfect action beats endless planning.",
+    "points": [
+     "Give yourself a short deadline to decide and start.",
+     "You learn 10x faster from one real attempt than 100 mental scenarios."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "11. Stop Innovating, Start Copying",
+    "start": 44,
+    "end": 47,
+    "summary": "Originality is overrated for beginners—most successful companies and creators modeled proven winners first and added their own flavor later.",
+    "points": [
+     "Study the top 3 players in your field and reverse-engineer what works.",
+     "Copy the mechanics, learn the fundamentals, then add your personal twist."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "12. The 'vs' Game",
+    "start": 48,
+    "end": 50,
+    "summary": "Stop pitting things like passion vs. money or college vs. skills against each other. You can combine practical stability with creative ambition.",
+    "points": [
+     "Avoid black-and-white excuses.",
+     "Balance short-term income needs with long-term skill building."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "13. How to Be Successful",
+    "start": 51,
+    "end": 55,
+    "summary": "Success comes from consistent daily execution, reliable character, and showing up long after others quit out of boredom.",
+    "points": [
+     "Define what success actually means for you, not social media.",
+     "Build consistency over 2–3 years instead of chasing 30-day hacks."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "14. How to Come Up with a Business Idea",
+    "start": 56,
+    "end": 60,
+    "summary": "Great business ideas come from noticing everyday frustrations, inefficiencies, or gaps in existing markets—not waiting for a lightning bolt.",
+    "points": [
+     "Keep a list of daily problems people complain about or pay to fix.",
+     "Start with small validation before spending big money."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "15. How to Price Your Product",
+    "start": 61,
+    "end": 63,
+    "summary": "Underpricing hurts both your profit and perceived value. Price based on the outcome and demand you create, and raise prices as client interest grows.",
+    "points": [
+     "Never compete only on being the cheapest option.",
+     "Adjust pricing upward as your quality and demand increase."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "16. The Number One Rule of Selling",
+    "start": 64,
+    "end": 65,
+    "summary": "People do not buy features—they buy trust and a solution to their pain. Listen first to understand what the buyer truly needs.",
+    "points": [
+     "Focus 80% on understanding the customer's problem and 20% on pitching.",
+     "Build genuine credibility before asking for the sale."
+    ]
+   },
+   {
+    "num": 17,
+    "title": "17. How to Sell a Product",
+    "start": 66,
+    "end": 69,
+    "summary": "Selling is storytelling plus clarity: show what life looks like before and after using your product, handle objections calmly, and ask clearly for the order.",
+    "points": [
+     "Keep your pitch simple enough for a 12-year-old to understand.",
+     "Follow up politely—most sales happen after the first 'maybe'."
+    ]
+   },
+   {
+    "num": 18,
+    "title": "18. How to Negotiate",
+    "start": 70,
+    "end": 73,
+    "summary": "Good negotiation is not about crushing the other side—it is about knowing your walk-away point, asking clear questions, and finding a win-win deal.",
+    "points": [
+     "Never accept the very first offer blindly; stay calm and listen.",
+     "Frame terms around mutual value, not desperation."
+    ]
+   },
+   {
+    "num": 19,
+    "title": "19. The Three Kinds of Observers",
+    "start": 74,
+    "end": 79,
+    "summary": "Whenever you build or create publicly, you face critics, silent watchers, and supporters. Focus only on the people you are genuinely trying to help.",
+    "points": [
+     "Ignore cynical commenters who build nothing themselves.",
+     "Use constructive feedback from real users to improve."
+    ]
+   },
+   {
+    "num": 20,
+    "title": "20. How I Decide My Content",
+    "start": 80,
+    "end": 82,
+    "summary": "Pick content topics by intersecting what you are genuinely curious about with what actually solves problems for your audience.",
+    "points": [
+     "Prioritize depth and usefulness over chasing every viral trend.",
+     "Stay authentic to your own voice and regional context."
+    ]
+   },
+   {
+    "num": 21,
+    "title": "21. How to Grow on Social Media",
+    "start": 83,
+    "end": 86,
+    "summary": "Growth on social platforms requires a clear hook in the first 3 seconds, consistent posting, and packaging your ideas so viewers feel rewarded for their time.",
+    "points": [
+     "Study audience retention and repeat formats that hold attention.",
+     "Show up on a predictable schedule for at least 6–12 months."
+    ]
+   },
+   {
+    "num": 22,
+    "title": "22. The FAQs of Starting a YouTube Channel",
+    "start": 87,
+    "end": 90,
+    "summary": "Video length depends on topic value, not arbitrary rules. Start with whatever phone or mic you have—clarity of thought beats expensive cameras.",
+    "points": [
+     "Focus on audio clarity and pacing first.",
+     "Be consistent and treat every early video as practice."
+    ]
+   },
+   {
+    "num": 23,
+    "title": "23. How to Get Over Failure",
+    "start": 91,
+    "end": 93,
+    "summary": "Failure only becomes permanent when you stop trying. Separate your self-worth from a failed project, extract the lesson, and move on quickly.",
+    "points": [
+     "Do a calm post-mortem: what broke, what worked, what changes next time.",
+     "Keep moving—speed of recovery matters more than never falling."
+    ]
+   },
+   {
+    "num": 24,
+    "title": "24. The Best Advice I Can Give You",
+    "start": 94,
+    "end": 95,
+    "summary": "Value every genuine human connection and give value to others before expecting anything back. Your network often becomes your biggest safety net and launchpad.",
+    "points": [
+     "Approach at least one new person regularly by offering help or insight.",
+     "Maintain relationships when you do not need a favor."
+    ]
+   },
+   {
+    "num": 25,
+    "title": "25. How to Talk to Anyone",
+    "start": 96,
+    "end": 101,
+    "summary": "Great conversationalists are genuinely curious listeners. Ask thoughtful follow-up questions, remember small details, and make the other person feel heard.",
+    "points": [
+     "Drop rehearsed lines and ask open-ended questions about their work or story.",
+     "Match energy respectfully and stay present."
+    ]
+   },
+   {
+    "num": 26,
+    "title": "26. How a Useless Kid Got to Give a TEDx Talk",
+    "start": 102,
+    "end": 105,
+    "summary": "Big opportunities come from relentlessly knocking on doors, pitching clearly, and building proof of work—even when you have zero pedigree.",
+    "points": [
+     "Pitch organizers with a clear, relevant topic instead of waiting to be discovered.",
+     "Prepare obsessively once an opportunity lands."
+    ]
+   },
+   {
+    "num": 27,
+    "title": "27. How to Become a Great Public Speaker",
+    "start": 106,
+    "end": 113,
+    "summary": "Great speaking is clear storytelling plus emotional honesty—not memorizing fancy English words. Speak to serve the audience, not to show off.",
+    "points": [
+     "Open with a relatable story or sharp question.",
+     "Practice out loud and focus on pacing, pauses, and eye contact."
+    ]
+   },
+   {
+    "num": 28,
+    "title": "28. Vision, Mission and the Thirty-Second Rule",
+    "start": 114,
+    "end": 116,
+    "summary": "You should be able to explain who you are, what you do, and why it matters in 30 seconds clearly. Clarity attracts partners, investors, and clients.",
+    "points": [
+     "Write and refine a crisp 30-second introduction for yourself.",
+     "Align daily work with a clear long-term mission."
+    ]
+   },
+   {
+    "num": 29,
+    "title": "29. How to Create Wealth",
+    "start": 117,
+    "end": 118,
+    "summary": "Real wealth happens while you sleep—through equity, businesses, intellectual property, and investments—not just monthly salary.",
+    "points": [
+     "Save a steady portion of active income to fund asset creation.",
+     "Think in decades rather than chasing overnight windfalls."
+    ]
+   },
+   {
+    "num": 30,
+    "title": "30. The Art of Investment",
+    "start": 119,
+    "end": 121,
+    "summary": "Investing is not gambling on hot tips; it is understanding risk, compounding, and patience over long time horizons.",
+    "points": [
+     "Invest in what you actually understand.",
+     "Never put money you need short-term into volatile bets."
+    ]
+   },
+   {
+    "num": 31,
+    "title": "31. How to Invest, for Those Who Don't",
+    "start": 122,
+    "end": 126,
+    "summary": "Even beginners can start simple with index funds, SIPs, emergency reserves, and basic financial literacy—the biggest mistake is waiting until you feel rich.",
+    "points": [
+     "Build a 6-month emergency fund first.",
+     "Automate small monthly investments early so compounding works for you."
+    ]
+   },
+   {
+    "num": 32,
+    "title": "32. Seven Ways I Make Money",
+    "start": 127,
+    "end": 134,
+    "summary": "Diversify your income across core business/salary, consulting, content, brand deals, speaking, equity, and investments so no single setback breaks you.",
+    "points": [
+     "Master one primary income engine first, then stack complementary streams.",
+     "Turn core expertise into multiple formats (services, content, equity)."
+    ]
+   },
+   {
+    "num": 33,
+    "title": "33. Creating a Personal Brand",
+    "start": 135,
+    "end": 137,
+    "summary": "Your personal brand is what people say about you when you are not in the room. Document your work honestly and stand for clear values.",
+    "points": [
+     "Share lessons from real projects instead of pretending to be a guru.",
+     "Consistency and integrity build lasting reputation."
+    ]
+   },
+   {
+    "num": 34,
+    "title": "34. Creativity and Growth",
+    "start": 138,
+    "end": 139,
+    "summary": "Creativity grows when you consume diverse ideas, ask 'what if?', and connect dots from unrelated fields.",
+    "points": [
+     "Read broadly, talk to people outside your bubble, and keep an idea notebook.",
+     "Combine execution discipline with playful experimentation."
+    ]
+   },
+   {
+    "num": 35,
+    "title": "35. Growth",
+    "start": 140,
+    "end": 142,
+    "summary": "True personal growth demands leaving comfortable circles, upgrading your habits, and taking on harder challenges each year.",
+    "points": [
+     "Audit your habits and close circle every few months.",
+     "Measure yourself against where you were 6 months ago."
+    ]
+   },
+   {
+    "num": 36,
+    "title": "36. Why I'm Unbeatable",
+    "start": 143,
+    "end": 146,
+    "summary": "When you genuinely enjoy the process, stay humble enough to learn daily, and refuse to quit, competitors who only chase quick money cannot outlast you.",
+    "points": [
+     "Fall in love with the daily craft, not just the trophy.",
+     "Keep an unmatched work ethic paired with curiosity."
+    ]
+   },
+   {
+    "num": 37,
+    "title": "37. Stand Out from the Competition",
+    "start": 147,
+    "end": 149,
+    "summary": "You stand out by being unmistakably yourself—combining your unique background, honesty, and niche expertise rather than imitating everyone else.",
+    "points": [
+     "Own your authentic story and accent/background.",
+     "Deliver slightly more value and care than clients expect."
+    ]
+   },
+   {
+    "num": 38,
+    "title": "38. Short-Term or Long-Term?",
+    "start": 150,
+    "end": 152,
+    "summary": "Play long-term games with long-term people. Short-term shortcuts destroy trust, while patient compounding builds unshakable careers.",
+    "points": [
+     "Never trade long-term reputation for a quick short-term buck.",
+     "Optimize decisions for where they put you in 5 years."
+    ]
+   },
+   {
+    "num": 39,
+    "title": "39. Things I Wish I Was Taught in School",
+    "start": 153,
+    "end": 178,
+    "summary": "Life rewards practical financial literacy, mental health awareness, negotiation, resilience, and execution—keep learning these real-world skills for life.",
+    "points": [
+     "Take full ownership of your self-education after school.",
+     "Apply one real-world skill every month instead of only reading theory."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK013",
+  "folder": "Build, Don't Talk (Summary & Quiz Edition)",
+  "pdf_file": "Build, Don't Talk (Summary & Quiz Edition).pdf",
+  "pdf_url": "books-files/Build, Don't Talk (Summary & Quiz Edition)/Build, Don't Talk (Summary & Quiz Edition).pdf",
+  "summary_html_url": "books-files/Build, Don't Talk (Summary & Quiz Edition)/Summary.html",
+  "summary_md_url": "books-files/Build, Don't Talk (Summary & Quiz Edition)/Summary.md",
+  "cover_url": "pages/BK013.jpg",
+  "title": "Build, Don't Talk (Summary & Quiz Edition)",
+  "author": "Raj Shamani (Bookey Study Guide)",
+  "lang": "English",
+  "pages": 370,
+  "size_mb": 3.17,
+  "cats": [
+   "books",
+   "books-mindset",
+   "books-comm"
+  ],
+  "overview": "370-page Bookey structured study guide for Build, Don't Talk featuring section tables, key takeaways, and chapter Q&A quizzes for every one of the 39 chapters.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. Our Education System Sucks!",
+    "start": 9,
+    "end": 14,
+    "summary": "Traditional schooling rewards rote memorization and test scores while ignoring real-world skills like communication, sales, negotiation, and emotional intelligence.",
+    "points": [
+     "Discover your learning style (visual, auditory, or hands-on).",
+     "Real learning happens through trial, error, and curiosity—not memorizing textbooks."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. You Suck—Admit It!",
+    "start": 15,
+    "end": 19,
+    "summary": "Growth starts only when you honestly admit what you are bad at instead of making excuses. Self-awareness lets you double down on strengths and fix or delegate weak spots.",
+    "points": [
+     "List your real weaknesses without ego.",
+     "Either deliberately practice a vital skill or partner with someone strong at it."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. Jack of All Trades, Master of None",
+    "start": 20,
+    "end": 21,
+    "summary": "Trying many things early helps you explore, but long-term success comes from narrowing down and building deep mastery in one valuable skill.",
+    "points": [
+     "Experiment widely early on, then pick one core craft to go deep on.",
+     "Specialists earn far more trust and higher pay than scattered generalists."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. Like for Raj, Comment for Dubai",
+    "start": 22,
+    "end": 25,
+    "summary": "Social validation and shallow vanity metrics distract young people from building real skills. Stop chasing cheap attention and focus on substance.",
+    "points": [
+     "Do not confuse online likes with real-world progress.",
+     "Build value that works even when nobody is clapping."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Useless Kid with BIG Dreams",
+    "start": 26,
+    "end": 29,
+    "summary": "People around you will doubt big ambitions when you have not proven yourself yet. Use that doubt as fuel and let consistent work answer for you.",
+    "points": [
+     "Keep big goals private and let finished projects speak.",
+     "Surround yourself with people who are also building."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. How to Become Rich",
+    "start": 30,
+    "end": 32,
+    "summary": "Wealth is built by solving valuable problems at scale, not by trading hours blindly for a fixed paycheck. Focus on earning power, equity, and leverage.",
+    "points": [
+     "Increase your value per hour by learning high-leverage business skills.",
+     "Build assets or scalable products alongside your active income."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. Begging: The Ultimate Student Power",
+    "start": 33,
+    "end": 34,
+    "summary": "As a student or beginner, you have nothing to lose—asking shamelessly for internships, feedback, mentorship, and work opportunities opens doors others never knock on.",
+    "points": [
+     "Send polite, direct pitches offering to work or help for free to learn fast.",
+     "Rejection costs nothing; one 'yes' can change your entire path."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "8. Be Ready to Look Stupid",
+    "start": 35,
+    "end": 37,
+    "summary": "Fear of embarrassment stops most people before they start. Every expert looked clumsy at the beginning—accept looking foolish while learning.",
+    "points": [
+     "Ask basic questions when you do not know something.",
+     "Publish or launch v1 early and improve through real feedback."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "9. Don't Focus on Your Goals",
+    "start": 38,
+    "end": 40,
+    "summary": "Obsessing over distant end-goals creates anxiety and procrastination; focusing on daily habits and execution systems moves you forward automatically.",
+    "points": [
+     "Replace vague yearly goals with daily non-negotiable actions.",
+     "Track daily inputs you control rather than outcomes you cannot force."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "10. Just Stop Overthinking",
+    "start": 41,
+    "end": 43,
+    "summary": "Overanalyzing every risk tricks your brain into feeling productive while accomplishing nothing. Imperfect action beats endless planning.",
+    "points": [
+     "Give yourself a short deadline to decide and start.",
+     "You learn 10x faster from one real attempt than 100 mental scenarios."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "11. Stop Innovating, Start Copying",
+    "start": 44,
+    "end": 46,
+    "summary": "Originality is overrated for beginners—most successful companies and creators modeled proven winners first and added their own flavor later.",
+    "points": [
+     "Study the top 3 players in your field and reverse-engineer what works.",
+     "Copy the mechanics, learn the fundamentals, then add your personal twist."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "12. The 'vs' Game",
+    "start": 47,
+    "end": 49,
+    "summary": "Stop pitting things like passion vs. money or college vs. skills against each other. You can combine practical stability with creative ambition.",
+    "points": [
+     "Avoid black-and-white excuses.",
+     "Balance short-term income needs with long-term skill building."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "13. How to Be Successful",
+    "start": 50,
+    "end": 52,
+    "summary": "Success comes from consistent daily execution, reliable character, and showing up long after others quit out of boredom.",
+    "points": [
+     "Define what success actually means for you, not social media.",
+     "Build consistency over 2–3 years instead of chasing 30-day hacks."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "14. How to Come Up with a Business Idea",
+    "start": 53,
+    "end": 55,
+    "summary": "Great business ideas come from noticing everyday frustrations, inefficiencies, or gaps in existing markets—not waiting for a lightning bolt.",
+    "points": [
+     "Keep a list of daily problems people complain about or pay to fix.",
+     "Start with small validation before spending big money."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "15. How to Price Your Product",
+    "start": 56,
+    "end": 58,
+    "summary": "Underpricing hurts both your profit and perceived value. Price based on the outcome and demand you create, and raise prices as client interest grows.",
+    "points": [
+     "Never compete only on being the cheapest option.",
+     "Adjust pricing upward as your quality and demand increase."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "16. The Number One Rule of Selling",
+    "start": 59,
+    "end": 61,
+    "summary": "People do not buy features—they buy trust and a solution to their pain. Listen first to understand what the buyer truly needs.",
+    "points": [
+     "Focus 80% on understanding the customer's problem and 20% on pitching.",
+     "Build genuine credibility before asking for the sale."
+    ]
+   },
+   {
+    "num": 17,
+    "title": "17. How to Sell a Product",
+    "start": 62,
+    "end": 65,
+    "summary": "Selling is storytelling plus clarity: show what life looks like before and after using your product, handle objections calmly, and ask clearly for the order.",
+    "points": [
+     "Keep your pitch simple enough for a 12-year-old to understand.",
+     "Follow up politely—most sales happen after the first 'maybe'."
+    ]
+   },
+   {
+    "num": 18,
+    "title": "18. How to Negotiate",
+    "start": 66,
+    "end": 68,
+    "summary": "Good negotiation is not about crushing the other side—it is about knowing your walk-away point, asking clear questions, and finding a win-win deal.",
+    "points": [
+     "Never accept the very first offer blindly; stay calm and listen.",
+     "Frame terms around mutual value, not desperation."
+    ]
+   },
+   {
+    "num": 19,
+    "title": "19. The Three Kinds of Observers",
+    "start": 69,
+    "end": 71,
+    "summary": "Whenever you build or create publicly, you face critics, silent watchers, and supporters. Focus only on the people you are genuinely trying to help.",
+    "points": [
+     "Ignore cynical commenters who build nothing themselves.",
+     "Use constructive feedback from real users to improve."
+    ]
+   },
+   {
+    "num": 20,
+    "title": "20. How I Decide My Content",
+    "start": 72,
+    "end": 74,
+    "summary": "Pick content topics by intersecting what you are genuinely curious about with what actually solves problems for your audience.",
+    "points": [
+     "Prioritize depth and usefulness over chasing every viral trend.",
+     "Stay authentic to your own voice and regional context."
+    ]
+   },
+   {
+    "num": 21,
+    "title": "21. How to Grow on Social Media",
+    "start": 75,
+    "end": 77,
+    "summary": "Growth on social platforms requires a clear hook in the first 3 seconds, consistent posting, and packaging your ideas so viewers feel rewarded for their time.",
+    "points": [
+     "Study audience retention and repeat formats that hold attention.",
+     "Show up on a predictable schedule for at least 6–12 months."
+    ]
+   },
+   {
+    "num": 22,
+    "title": "22. The FAQs of Starting a YouTube Channel",
+    "start": 78,
+    "end": 81,
+    "summary": "Video length depends on topic value, not arbitrary rules. Start with whatever phone or mic you have—clarity of thought beats expensive cameras.",
+    "points": [
+     "Focus on audio clarity and pacing first.",
+     "Be consistent and treat every early video as practice."
+    ]
+   },
+   {
+    "num": 23,
+    "title": "23. How to Get Over Failure",
+    "start": 82,
+    "end": 84,
+    "summary": "Failure only becomes permanent when you stop trying. Separate your self-worth from a failed project, extract the lesson, and move on quickly.",
+    "points": [
+     "Do a calm post-mortem: what broke, what worked, what changes next time.",
+     "Keep moving—speed of recovery matters more than never falling."
+    ]
+   },
+   {
+    "num": 24,
+    "title": "24. The Best Advice I Can Give You",
+    "start": 85,
+    "end": 86,
+    "summary": "Value every genuine human connection and give value to others before expecting anything back. Your network often becomes your biggest safety net and launchpad.",
+    "points": [
+     "Approach at least one new person regularly by offering help or insight.",
+     "Maintain relationships when you do not need a favor."
+    ]
+   },
+   {
+    "num": 25,
+    "title": "25. How to Talk to Anyone",
+    "start": 87,
+    "end": 91,
+    "summary": "Great conversationalists are genuinely curious listeners. Ask thoughtful follow-up questions, remember small details, and make the other person feel heard.",
+    "points": [
+     "Drop rehearsed lines and ask open-ended questions about their work or story.",
+     "Match energy respectfully and stay present."
+    ]
+   },
+   {
+    "num": 26,
+    "title": "26. How a Useless Kid Got to Give a TEDx Talk",
+    "start": 92,
+    "end": 93,
+    "summary": "Big opportunities come from relentlessly knocking on doors, pitching clearly, and building proof of work—even when you have zero pedigree.",
+    "points": [
+     "Pitch organizers with a clear, relevant topic instead of waiting to be discovered.",
+     "Prepare obsessively once an opportunity lands."
+    ]
+   },
+   {
+    "num": 27,
+    "title": "27. How to Become a Great Public Speaker",
+    "start": 94,
+    "end": 96,
+    "summary": "Great speaking is clear storytelling plus emotional honesty—not memorizing fancy English words. Speak to serve the audience, not to show off.",
+    "points": [
+     "Open with a relatable story or sharp question.",
+     "Practice out loud and focus on pacing, pauses, and eye contact."
+    ]
+   },
+   {
+    "num": 28,
+    "title": "28. Vision, Mission and the Thirty-Second Rule",
+    "start": 97,
+    "end": 98,
+    "summary": "You should be able to explain who you are, what you do, and why it matters in 30 seconds clearly. Clarity attracts partners, investors, and clients.",
+    "points": [
+     "Write and refine a crisp 30-second introduction for yourself.",
+     "Align daily work with a clear long-term mission."
+    ]
+   },
+   {
+    "num": 29,
+    "title": "29. How to Create Wealth",
+    "start": 99,
+    "end": 101,
+    "summary": "Real wealth happens while you sleep—through equity, businesses, intellectual property, and investments—not just monthly salary.",
+    "points": [
+     "Save a steady portion of active income to fund asset creation.",
+     "Think in decades rather than chasing overnight windfalls."
+    ]
+   },
+   {
+    "num": 30,
+    "title": "30. The Art of Investment",
+    "start": 102,
+    "end": 104,
+    "summary": "Investing is not gambling on hot tips; it is understanding risk, compounding, and patience over long time horizons.",
+    "points": [
+     "Invest in what you actually understand.",
+     "Never put money you need short-term into volatile bets."
+    ]
+   },
+   {
+    "num": 31,
+    "title": "31. How to Invest, for Those Who Don't",
+    "start": 105,
+    "end": 107,
+    "summary": "Even beginners can start simple with index funds, SIPs, emergency reserves, and basic financial literacy—the biggest mistake is waiting until you feel rich.",
+    "points": [
+     "Build a 6-month emergency fund first.",
+     "Automate small monthly investments early so compounding works for you."
+    ]
+   },
+   {
+    "num": 32,
+    "title": "32. Seven Ways I Make Money",
+    "start": 108,
+    "end": 111,
+    "summary": "Diversify your income across core business/salary, consulting, content, brand deals, speaking, equity, and investments so no single setback breaks you.",
+    "points": [
+     "Master one primary income engine first, then stack complementary streams.",
+     "Turn core expertise into multiple formats (services, content, equity)."
+    ]
+   },
+   {
+    "num": 33,
+    "title": "33. Creating a Personal Brand",
+    "start": 112,
+    "end": 116,
+    "summary": "Your personal brand is what people say about you when you are not in the room. Document your work honestly and stand for clear values.",
+    "points": [
+     "Share lessons from real projects instead of pretending to be a guru.",
+     "Consistency and integrity build lasting reputation."
+    ]
+   },
+   {
+    "num": 34,
+    "title": "34. Creativity and Growth",
+    "start": 117,
+    "end": 118,
+    "summary": "Creativity grows when you consume diverse ideas, ask 'what if?', and connect dots from unrelated fields.",
+    "points": [
+     "Read broadly, talk to people outside your bubble, and keep an idea notebook.",
+     "Combine execution discipline with playful experimentation."
+    ]
+   },
+   {
+    "num": 35,
+    "title": "35. Growth",
+    "start": 119,
+    "end": 120,
+    "summary": "True personal growth demands leaving comfortable circles, upgrading your habits, and taking on harder challenges each year.",
+    "points": [
+     "Audit your habits and close circle every few months.",
+     "Measure yourself against where you were 6 months ago."
+    ]
+   },
+   {
+    "num": 36,
+    "title": "36. Why I'm Unbeatable",
+    "start": 121,
+    "end": 124,
+    "summary": "When you genuinely enjoy the process, stay humble enough to learn daily, and refuse to quit, competitors who only chase quick money cannot outlast you.",
+    "points": [
+     "Fall in love with the daily craft, not just the trophy.",
+     "Keep an unmatched work ethic paired with curiosity."
+    ]
+   },
+   {
+    "num": 37,
+    "title": "37. Stand Out from the Competition",
+    "start": 125,
+    "end": 126,
+    "summary": "You stand out by being unmistakably yourself—combining your unique background, honesty, and niche expertise rather than imitating everyone else.",
+    "points": [
+     "Own your authentic story and accent/background.",
+     "Deliver slightly more value and care than clients expect."
+    ]
+   },
+   {
+    "num": 38,
+    "title": "38. Short-Term or Long-Term?",
+    "start": 127,
+    "end": 128,
+    "summary": "Play long-term games with long-term people. Short-term shortcuts destroy trust, while patient compounding builds unshakable careers.",
+    "points": [
+     "Never trade long-term reputation for a quick short-term buck.",
+     "Optimize decisions for where they put you in 5 years."
+    ]
+   },
+   {
+    "num": 39,
+    "title": "39. Things I Wish I Was Taught in School",
+    "start": 129,
+    "end": 370,
+    "summary": "Life rewards practical financial literacy, mental health awareness, negotiation, resilience, and execution—keep learning these real-world skills for life.",
+    "points": [
+     "Take full ownership of your self-education after school.",
+     "Apply one real-world skill every month instead of only reading theory."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK014",
+  "folder": "Don't Shut Up - How To Talk So The World Listens",
+  "pdf_file": "Don't Shut Up - How To Talk So The World Listens.pdf",
+  "pdf_url": "books-files/Don't Shut Up - How To Talk So The World Listens/Don't Shut Up - How To Talk So The World Listens.pdf",
+  "summary_html_url": "books-files/Don't Shut Up - How To Talk So The World Listens/Summary.html",
+  "summary_md_url": "books-files/Don't Shut Up - How To Talk So The World Listens/Summary.md",
+  "cover_url": "pages/BK014.jpg",
+  "title": "Don't Shut Up: How To Talk So The World Listens",
+  "author": "Prakhar Gupta & Mudit Yadav",
+  "lang": "English",
+  "pages": 219,
+  "size_mb": 2.48,
+  "cats": [
+   "books",
+   "books-comm"
+  ],
+  "overview": "A 23-chapter real-world communication toolkit covering college friendships, dating, handling insults, talking to parents, saying No, workplace branding, interviews, cold emails, and critical conversations.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. How to Make Friends in College (and Keep Them)",
+    "start": 10,
+    "end": 27,
+    "summary": "Explains shared reality as the glue of friendships: show genuine interest, initiate shared experiences, and invest consistently in people you respect.",
+    "points": [
+     "People bond around shared experiences and honest vulnerability.",
+     "Take initiative to invite and follow up rather than waiting passively."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. How to Ask Someone Out on a Date",
+    "start": 28,
+    "end": 37,
+    "summary": "Keep your approach simple, direct, and respectful—clarity beats awkward over-rehearsed pickup lines.",
+    "points": [
+     "Be straightforward about your interest without pressure.",
+     "Accept 'no' gracefully and keep moving."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. What to Talk About on the First Date",
+    "start": 38,
+    "end": 44,
+    "summary": "Treat a first date as a blank canvas: ask curious open questions, share stories instead of interviewing, and keep the vibe playful.",
+    "points": [
+     "Avoid firing checklist questions like a job interview.",
+     "Explore feelings and stories behind hobbies and choices."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. How to Have Fun at Parties (Without Drinking)",
+    "start": 45,
+    "end": 49,
+    "summary": "Your energy determines your experience—be the person bringing curiosity and warmth to the room rather than waiting to be entertained.",
+    "points": [
+     "Take responsibility for your own mood ('Be the cause').",
+     "Introduce people to each other and move naturally between groups."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Striking Up a Conversation with a Complete Stranger",
+    "start": 50,
+    "end": 59,
+    "summary": "Breaks down both mindset and observation-based openers: comment naturally on your shared environment and pivot smoothly into real topics.",
+    "points": [
+     "Use situational observations instead of awkward canned lines.",
+     "Bridge quickly from small talk to genuine curiosity."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. How to Be Confident in Nervous Situations",
+    "start": 60,
+    "end": 69,
+    "summary": "Confidence is built through deliberate exposure and preparation, not pretending you never feel anxious.",
+    "points": [
+     "Slow down your speech and breathing when nerves spike.",
+     "Treat unfamiliar environments as skills you construct step by step."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. How to Turn Around Embarrassing Moments",
+    "start": 70,
+    "end": 78,
+    "summary": "Most communication fear comes from dreading mistakes. Owning a slip lightly with self-aware humor immediately disarms tension.",
+    "points": [
+     "Laugh lightly at minor blunders instead of freezing or hiding.",
+     "Confidence is shown in recovery, not perfection."
+    ]
+   },
+   {
+    "num": 8,
+    "title": "8. How to Respond to an Insult",
+    "start": 79,
+    "end": 93,
+    "summary": "Teaches you to diagnose the motive behind an insult—playful teasing, insecurity, or malice—and respond calmly without losing control.",
+    "points": [
+     "Never react impulsively from hurt ego.",
+     "Match playful banter lightly, or set firm calm boundaries against malice."
+    ]
+   },
+   {
+    "num": 9,
+    "title": "9. How to Have Tough Conversations with Parents",
+    "start": 94,
+    "end": 108,
+    "summary": "Addresses Indian family dynamics calmly: translate your choices into safety, responsibility, and respect rather than rebellious arguments.",
+    "points": [
+     "Understand parents' underlying fear before pitching your path.",
+     "Prove seriousness through consistent action, not loud debates."
+    ]
+   },
+   {
+    "num": 10,
+    "title": "10. How to Say No",
+    "start": 109,
+    "end": 117,
+    "summary": "'No' defines your personal identity and boundaries. Saying no clearly without long guilty excuses earns far more respect.",
+    "points": [
+     "A clear polite 'no' beats a flaky 'maybe' every time.",
+     "Boundaries protect your time and true self."
+    ]
+   },
+   {
+    "num": 11,
+    "title": "11. How to Apologise",
+    "start": 118,
+    "end": 123,
+    "summary": "Real apologies acknowledge the other person's hurt cleanly without sneaking in 'but' excuses or shifting blame.",
+    "points": [
+     "Own your mistake plainly and state how you will fix it.",
+     "Drop defensiveness when repairing trust."
+    ]
+   },
+   {
+    "num": 12,
+    "title": "12. How to Break Up",
+    "start": 124,
+    "end": 127,
+    "summary": "How to end mismatched relationships honestly, kindly, and decisively without dragging out false hope.",
+    "points": [
+     "Be honest and compassionate without leaving mixed signals.",
+     "Allow clear closure so both people can rebuild."
+    ]
+   },
+   {
+    "num": 13,
+    "title": "13. How to Convey Disagreement",
+    "start": 128,
+    "end": 140,
+    "summary": "Most disagreements are clashes of values or preferences, not simple right vs wrong. Disagree without attacking the other person's character.",
+    "points": [
+     "Separate the person from the idea.",
+     "Acknowledge the valid part of their view before offering yours."
+    ]
+   },
+   {
+    "num": 14,
+    "title": "14. How to Build Your Personal Brand at the Workplace",
+    "start": 142,
+    "end": 152,
+    "summary": "Like a bamboo tree, consistent effort slightly above the bare minimum compounds invisibly until your workplace reputation speaks for itself.",
+    "points": [
+     "Deliver reliable quality and communicate progress clearly.",
+     "Be known for solving problems rather than complaining."
+    ]
+   },
+   {
+    "num": 15,
+    "title": "15. How to Talk to Powerful People",
+    "start": 153,
+    "end": 158,
+    "summary": "Senior leaders respect brevity, preparation, and usefulness—do not grovel or ramble; respect their time and bring clear insight.",
+    "points": [
+     "Come prepared with concise points and respect their attention.",
+     "Treat powerful people like thoughtful humans, not idols."
+    ]
+   },
+   {
+    "num": 16,
+    "title": "16. How to Present an Argument",
+    "start": 159,
+    "end": 163,
+    "summary": "Do not confuse people to 'win' an argument—structure claims with clear logic, evidence, and shared goals so you persuade without alienating.",
+    "points": [
+     "Make your point simple and structured.",
+     "Aim for mutual clarity rather than ego victory."
+    ]
+   },
+   {
+    "num": 17,
+    "title": "17. How to Nail That Interview",
+    "start": 164,
+    "end": 171,
+    "summary": "Reframes interviews from nerve-wracking exams into structured two-way conversations where proof, stories, and clarity win.",
+    "points": [
+     "Back every claimed skill with a concrete story and outcome.",
+     "Ask sharp questions at the end to show real thinking."
+    ]
+   },
+   {
+    "num": 18,
+    "title": "18. How to Write an Impactful Cold Email",
+    "start": 172,
+    "end": 177,
+    "summary": "Keep cold emails short, specific, personalized, and focused on how you help the reader—not your entire life story.",
+    "points": [
+     "Hook with relevance, prove credibility in 1–2 lines, and make one easy ask.",
+     "Respect the recipient's 30-second scan."
+    ]
+   },
+   {
+    "num": 19,
+    "title": "19. How to Network at Networking Events",
+    "start": 178,
+    "end": 183,
+    "summary": "Treat events intentionally: focus on making 2–3 real conversations memorable rather than collecting 30 forgettable business cards.",
+    "points": [
+     "Ask curious questions and follow up within 24 hours.",
+     "Offer value or intros before asking for favors."
+    ]
+   },
+   {
+    "num": 20,
+    "title": "20. How to Lead Better Meetings",
+    "start": 184,
+    "end": 190,
+    "summary": "Great meetings have a tight agenda, invite quiet voices, stay on point, and end with clear owners and deadlines.",
+    "points": [
+     "Cancel meetings that could be a 3-line message.",
+     "Summarize decisions and next owners before wrapping up."
+    ]
+   },
+   {
+    "num": 21,
+    "title": "21. How to Tell Better Stories",
+    "start": 191,
+    "end": 197,
+    "summary": "Human brains process stories far better than dry data—use tension, vivid specifics, and a clear takeaway.",
+    "points": [
+     "Start in the action, show the conflict, and land the lesson cleanly.",
+     "Cut unnecessary setup details."
+    ]
+   },
+   {
+    "num": 22,
+    "title": "22. How to Deliver a Compelling Speech",
+    "start": 198,
+    "end": 208,
+    "summary": "Covers stage presence, opening hooks, vocal variety, and focusing on serving the audience instead of worrying about yourself.",
+    "points": [
+     "Design your opening 30 seconds and closing line carefully.",
+     "Pause deliberately after key ideas."
+    ]
+   },
+   {
+    "num": 23,
+    "title": "23. How to Have a Critical Conversation",
+    "start": 209,
+    "end": 219,
+    "summary": "When stakes are high and scripts clash, zoom out ('virtual drone') to surface the bigger shared context and reframe questions constructively.",
+    "points": [
+     "Step out of looping details to address the shared goal.",
+     "Listen to the other person's unstated script."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK015",
+  "folder": "Rules & Principles From 7 Books (English)",
+  "pdf_file": "Rules & Principles From 7 Books (English).pdf",
+  "pdf_url": "books-files/Rules & Principles From 7 Books (English)/Rules & Principles From 7 Books (English).pdf",
+  "summary_html_url": "books-files/Rules & Principles From 7 Books (English)/Summary.html",
+  "summary_md_url": "books-files/Rules & Principles From 7 Books (English)/Summary.md",
+  "cover_url": "pages/BK015.jpg",
+  "title": "Rules & Principles From 7 Books (English)",
+  "author": "Personal Development Reference",
+  "lang": "English",
+  "pages": 36,
+  "size_mb": 0.27,
+  "cats": [
+   "books",
+   "books-mindset",
+   "books-emotions"
+  ],
+  "overview": "138 distilled rules and real-life workplace/life examples organized across 7 major personal development and finance books.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. The 48 Laws of Power (48 Rules)",
+    "start": 4,
+    "end": 13,
+    "summary": "Concise breakdown of all 48 Laws by Robert Greene with real-world examples—framed as a defensive manual for reading politics, negotiations, and rivalry.",
+    "points": [
+     "Never outshine superiors; guard your reputation; say less than necessary.",
+     "Control options ('Tuesday or Wednesday?') and appeal to self-interest."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. The Laws of Human Nature (18 Rules)",
+    "start": 14,
+    "end": 17,
+    "summary": "18 core psychological principles for understanding irrationality, narcissism, role-playing, envy, and generational shifts in people around you.",
+    "points": [
+     "Pause before reacting emotionally; read actions instead of words.",
+     "Spot passive aggression early and adapt messaging to your era."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. Eat That Frog (21 Rules)",
+    "start": 18,
+    "end": 22,
+    "summary": "Brian Tracy's 21 rules for beating procrastination: clarity, 80/20 focus, ABCDE ranking, creative procrastination, and single-handling.",
+    "points": [
+     "Do your hardest A-1 task first before checking messages.",
+     "Break massive goals into single manageable slices."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. The Power of Self-Discipline (12 Rules)",
+    "start": 23,
+    "end": 25,
+    "summary": "12 foundational habits of self-control, consistent effort, delayed gratification, and keeping commitments when motivation fades.",
+    "points": [
+     "Discipline bridges the gap between goals and daily execution.",
+     "Build small non-negotiable routines."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Master Your Emotions (10 Rules)",
+    "start": 26,
+    "end": 28,
+    "summary": "10 core lessons on negativity bias, reframing interpretations, physical state shifts, and letting temporary emotions pass.",
+    "points": [
+     "Change posture, breathing, or interpretation to reset mood.",
+     "Use negative emotions as signals rather than commands."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. The Psychology of Money (20 Rules)",
+    "start": 29,
+    "end": 33,
+    "summary": "Morgan Housel's 20 timeless money principles: behavior beats brilliance, saving buys freedom, compounding needs time, and margin of safety protects everything.",
+    "points": [
+     "Control lifestyle inflation ('enough') so savings grow steadily.",
+     "Stay invested long-term without panicking during downturns."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. Rich Dad Poor Dad (9 Rules)",
+    "start": 34,
+    "end": 36,
+    "summary": "Robert Kiyosaki's 9 financial lessons: distinguish assets from liabilities, work for transferable skills early, and build assets alongside a job.",
+    "points": [
+     "Buy income-producing assets instead of confusing liabilities with wealth.",
+     "Acquire sales, finance, and communication skills early."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK016",
+  "folder": "7 किताबों के नियम और सिद्धांत (Hindi)",
+  "pdf_file": "7 किताबों के नियम और सिद्धांत (Hindi).pdf",
+  "pdf_url": "books-files/7 किताबों के नियम और सिद्धांत (Hindi)/7 किताबों के नियम और सिद्धांत (Hindi).pdf",
+  "summary_html_url": "books-files/7 किताबों के नियम और सिद्धांत (Hindi)/Summary.html",
+  "summary_md_url": "books-files/7 किताबों के नियम और सिद्धांत (Hindi)/Summary.md",
+  "cover_url": "pages/BK016.jpg",
+  "title": "7 किताबों के नियम और सिद्धांत (Hindi Reference)",
+  "author": "Personal Development Reference (Hindi)",
+  "lang": "Hindi",
+  "pages": 39,
+  "size_mb": 0.33,
+  "cats": [
+   "books",
+   "books-regional",
+   "books-mindset"
+  ],
+  "overview": "7 प्रमुख पर्सनल डेवलपमेंट और फाइनेंस किताबों के 138 नियमों व सिद्धांतों का स्पष्ट हिंदी संकलन—प्रत्येक नियम के साथ एक वास्तविक जीवन उदाहरण।",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. The 48 Laws of Power (48 नियम)",
+    "start": 4,
+    "end": 15,
+    "summary": "रॉबर्ट ग्रीन के 48 नियमों की सरल हिंदी व्याख्या—कार्यस्थल राजनीति, प्रतिष्ठा की सुरक्षा और नेगोशिएशन में खेल पहचानने के लिए व्यावहारिक गाइड।",
+    "points": [
+     "बॉस से आगे न दिखें, ज़रूरत से कम बोलें और अपनी रेप्युटेशन बचाएं।",
+     "दोस्तों-परिवार पर नहीं, केवल प्रतिस्पर्धी परिस्थितियों को समझने में उपयोग करें।"
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. The Laws of Human Nature (18 नियम)",
+    "start": 16,
+    "end": 20,
+    "summary": "मानव स्वभाव के 18 मनोवैज्ञानिक नियम: भावनात्मक प्रतिक्रिया रोकना, अहंकार व ईर्ष्या समझना और लोगों के असली इरादे पढ़ना।",
+    "points": [
+     "लोगों के शब्दों से अधिक उनके लगातार कर्मों पर ध्यान दें।",
+     "छिपी दुश्मनी को समय रहते शांत करें।"
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. Eat That Frog (21 नियम)",
+    "start": 21,
+    "end": 25,
+    "summary": "टालमटोल खत्म करने के 21 सूत्र: 80/20 नियम, ABCDE प्राथमिकता, सबसे कठिन काम सुबह सबसे पहले करना और ध्यान भटकने से बचना।",
+    "points": [
+     "सबसे महत्वपूर्ण A-1 काम दिन की शुरुआत में पूरा करें।",
+     "बड़े प्रोजेक्ट को छोटे हिस्सों में बांटें।"
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. आत्म-अनुशासन की शक्ति (12 नियम)",
+    "start": 26,
+    "end": 28,
+    "summary": "लक्ष्य और परिणाम के बीच का पुल है आत्म-अनुशासन—बिना मूड के इंतज़ार किए रोज़ सही आदतें दोहराने के 12 नियम।",
+    "points": [
+     "छोटे दैनिक वादे पूरे करके आत्मविश्वास बढ़ाएं।",
+     "अल्पकालिक आराम के बजाय दीर्घकालिक लक्ष्य चुनें।"
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Master Your Emotions (10 नियम)",
+    "start": 29,
+    "end": 31,
+    "summary": "नकारात्मक भावनाओं के चक्र को तोड़ने, अपनी व्याख्या बदलने और शरीर-साँस से मूड संभालने के 10 मुख्य सबक।",
+    "points": [
+     "भावनाएं अस्थायी हैं—उन्हें मन में बार-बार न दोहराएं।",
+     "तनाव होने पर ठोस छोटे कदम उठाएं।"
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. The Psychology of Money (20 नियम)",
+    "start": 32,
+    "end": 36,
+    "summary": "पैसे से जुड़े 20 व्यावहारिक नियम: बचत से मिलने वाली आज़ादी, कंपाउंडिंग का धैर्य, मार्जिन ऑफ सेफ्टी और लालच पर नियंत्रण।",
+    "points": [
+     "अमीर दिखने के बजाय असली बचत और निवेश पर ध्यान दें।",
+     "लंबे समय तक निवेशित रहकर धैर्य रखें।"
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. Rich Dad Poor Dad (9 नियम)",
+    "start": 37,
+    "end": 39,
+    "summary": "एसेट्स और लायबिलिटीज़ का अंतर, मुख्य जॉब के साथ साइड इनकम/एसेट्स बनाना और शुरुआत में सिर्फ सैलरी के बजाय स्किल सीखना।",
+    "points": [
+     "ऐसी चीज़ें बनाएं या खरीदें जो जेब में पैसा डालें (Assets)।",
+     "शुरुआती करियर में सेल्स और फाइनेंस जैसी स्किल्स सीखें।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK017",
+  "folder": "પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati)",
+  "pdf_file": "પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati).pdf",
+  "pdf_url": "books-files/પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati)/પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati).pdf",
+  "summary_html_url": "books-files/પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati)/Summary.html",
+  "summary_md_url": "books-files/પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati)/Summary.md",
+  "cover_url": "pages/BK017.jpg",
+  "title": "પર્સનલ ડેવલપમેન્ટ રેફરન્સ (7 પુસ્તકો - Gujarati)",
+  "author": "Personal Development Reference (Gujarati)",
+  "lang": "Gujarati",
+  "pages": 25,
+  "size_mb": 29.12,
+  "cats": [
+   "books",
+   "books-regional",
+   "books-mindset"
+  ],
+  "overview": "7 મુખ્ય પર્સનલ ડેવલપમેન્ટ અને ફાઇનાન્સ પુસ્તકોના 138 સિદ્ધાંતોની સ્પષ્ટ ગુજરાતી માર્ગદર્શિકા — દરેક વિભાગ મુજબ સરળ સમજૂતી સાથે.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. પાવરના 48 નિયમો (The 48 Laws of Power)",
+    "start": 4,
+    "end": 10,
+    "summary": "રોબર્ટ ગ્રીનના 48 નિયમોનો ગુજરાતી સાર — કાર્યસ્થળની રાજનીતિ, પ્રતિષ્ઠાની રક્ષા અને વાટાઘાટોની વ્યૂહરચના સમજવા માટે.",
+    "points": [
+     "બોસથી આગળ દેખાવાનું ટાળો, જરૂર કરતાં ઓછું બોલો અને પ્રતિષ્ઠા સાચવો.",
+     "આ નિયમોનો ઉપયોગ પરિસ્થિતિ સમજવા માટે કરો, નજીકના સંબંધો બગાડવા નહીં."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. માનવ સ્વભાવના નિયમો (The Laws of Human Nature)",
+    "start": 11,
+    "end": 13,
+    "summary": "માનવીના વર્તન, અહંકાર, ઈર્ષ્યા અને ભાવનાત્મક પ્રતિક્રિયાઓને સમજવાના 18 મુખ્ય નિયમો.",
+    "points": [
+     "શબ્દોને બદલે લોકોના વર્તન અને ક્રિયાઓ પર ધ્યાન આપો.",
+     "ગુસ્સાને બદલે શાંતિ અને સમજદારીથી પ્રતિસાદ આપો."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. ઈટ ધેટ ફ્રોગ (Eat That Frog)",
+    "start": 14,
+    "end": 16,
+    "summary": "બ્રાયન ટ્રેસીના 21 નિયમો — 80/20 સિદ્ધાંત, ABCDE પદ્ધતિ અને દિવસનું સૌથી અગત્યનું કામ સવારે સૌથી પહેલા પૂરું કરવું.",
+    "points": [
+     "રોજનું સૌથી મોટું અને મહત્વનું કામ પહેલા કરો.",
+     "નાના અને બિનજરૂરી કામોને ટાળી મહત્વના કામ પર ધ્યાન કેન્દ્રિત કરો."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. સેલ્ફ-ડિસિપ્લિનની શક્તિ (Power of Self-Discipline)",
+    "start": 17,
+    "end": 18,
+    "summary": "મૂડની રાહ જોયા વિના નિયમિત મહેનત અને સ્વ-શિસ્તથી લાંબા ગાળાના લક્ષ્યો હાંસલ કરવાના 12 સિદ્ધાંતો.",
+    "points": [
+     "નાની સારી આદતો રોજ નિભાવવાથી આત્મવિશ્વાસ વધે છે.",
+     "તાત્કાલિક આરામ કરતાં લાંબા ગાળાની સફળતા પસંદ કરો."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. તમારી લાગણીઓ પર કાબૂ મેળવો (Master Your Emotions)",
+    "start": 19,
+    "end": 20,
+    "summary": "નકારાત્મક લાગણીઓને સમજવા, વિચારવાની રીત બદલવા અને માનસિક સંતુલન જાળવવાના 10 મુખ્ય પાઠ.",
+    "points": [
+     "લાગણીઓ કાયમી નથી — તેને વારંવાર મનમાં દોહરાવશો નહીં.",
+     "શરીર, શ્વાસ અને પર્યાવરણ દ્વારા મૂડ સુધારી શકાય છે."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. પૈસાનું મનોવિજ્ઞાન (The Psychology of Money)",
+    "start": 21,
+    "end": 23,
+    "summary": "મોર્ગન હાઉસેલના 20 નિયમો — બચત, કમ્પાઉન્ડિંગ, ધીરજ અને જોખમ વ્યવસ્થાપન દ્વારા નાણાકીય સ્વતંત્રતા.",
+    "points": [
+     "દેખાડા કરતાં સાચી બચત અને સમયની શક્તિ પર ભરોસો રાખો.",
+     "મુશ્કેલ સમય માટે સલામતી માર્જિન (Margin of Safety) રાખો."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. રિચ ડેડ પુઅર ડેડ (Rich Dad Poor Dad)",
+    "start": 24,
+    "end": 25,
+    "summary": "રોબર્ટ કિયોસાકીના 9 પાઠ — એસેટ્સ અને લાયાબિલિટી વચ્ચેનો તફાવત, નોકરી સાથે એસેટ્સ બનાવવી અને કૌશલ્ય માટે કામ કરવું.",
+    "points": [
+     "એવી સંપત્તિ બનાવો જે આવક લાવે, માત્ર ખર્ચ વધારે નહીં.",
+     "કારકિર્દીની શરૂઆતમાં સેલ્સ અને ફાઇનાન્સ જેવી કુશળતા શીખો."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK018",
+  "folder": "The Ultimate Beginner's Freelancing Guide (2026 Edition)",
+  "pdf_file": "The Ultimate Beginner's Freelancing Guide (2026 Edition).pdf",
+  "pdf_url": "books-files/The Ultimate Beginner's Freelancing Guide (2026 Edition)/The Ultimate Beginner's Freelancing Guide (2026 Edition).pdf",
+  "summary_html_url": "books-files/The Ultimate Beginner's Freelancing Guide (2026 Edition)/Summary.html",
+  "summary_md_url": "books-files/The Ultimate Beginner's Freelancing Guide (2026 Edition)/Summary.md",
+  "cover_url": "pages/BK018.jpg",
+  "title": "The Ultimate Beginner's Freelancing Guide (2026)",
+  "author": "Freelancing Playbook",
+  "lang": "English",
+  "pages": 21,
+  "size_mb": 0.31,
+  "cats": [
+   "books",
+   "books-career"
+  ],
+  "overview": "21-page practical roadmap for starting freelancing in 2026—from choosing one skill and leveraging AI to getting your first client, pricing, and scaling over 1–5 years.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. Introduction & Curated Learning Resources",
+    "start": 1,
+    "end": 2,
+    "summary": "Sets the scope of the 5-year freelancing blueprint and lists starter YouTube tutorials, platform guides, and high-paying skill articles.",
+    "points": [
+     "Designed for students, side-hustlers, and career switchers.",
+     "Use curated tutorials to get moving fast without overwhelm."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. Why Freelancing Is Exploding & How AI Changes It",
+    "start": 3,
+    "end": 5,
+    "summary": "Companies increasingly hire flexible freelancers, and AI is replacing only low-skill commodity workers—while multiplying income for strategic creators.",
+    "points": [
+     "Combine creativity + client strategy + AI tools to deliver faster and charge more.",
+     "Never compete purely on cheap manual edits."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. The Reality Check (Honest Timeline)",
+    "start": 5,
+    "end": 6,
+    "summary": "Rejects fake 'get rich in 7 days' hype and lays out a realistic 12–24 month progression from learning to consistent income.",
+    "points": [
+     "Months 1–2: skills + samples; Months 3–6: first small clients; Months 6–12: steady income.",
+     "Consistency beats almost every inconsistent competitor."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. Step 1 & 2 — Pick One Skill & Find Real Demand",
+    "start": 7,
+    "end": 9,
+    "summary": "Test options briefly, then commit to ONE skill and look for local/offline businesses first where competition is much lower than global boards.",
+    "points": [
+     "Focus on 1 core service rather than juggling 5 half-learned skills.",
+     "Local businesses often offer the fastest path to your first paid testimonial."
+    ]
+   },
+   {
+    "num": 5,
+    "title": "5. Step 3 & 4 — Portfolio Website & Pricing Strategy",
+    "start": 10,
+    "end": 12,
+    "summary": "Shows how to build a clean portfolio (with 2–3 before/after samples and contact info) and price by value delivered rather than pennies per hour.",
+    "points": [
+     "Show clear proof of work and problem-solving outcomes.",
+     "Raise rates gradually after every 2–3 happy clients."
+    ]
+   },
+   {
+    "num": 6,
+    "title": "6. Step 5 & 6 — Getting Clients & Personal Brand",
+    "start": 13,
+    "end": 15,
+    "summary": "Walks through outreach, proposal framing, and sharing your work publicly so inbound leads start coming to you.",
+    "points": [
+     "Personalize every pitch around the client's specific problem.",
+     "Document case studies publicly to build credibility."
+    ]
+   },
+   {
+    "num": 7,
+    "title": "7. 30-Day Blueprint, Systems, Retainers & 5-Year Roadmap",
+    "start": 16,
+    "end": 21,
+    "summary": "Breaks down your exact first 30 days, transitioning one-off clients into monthly retainers, building systems, and scaling into an agency.",
+    "points": [
+     "Monthly retainers create predictable income stability.",
+     "Start with one real sample today—reading without action earns zero."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK019",
+  "folder": "Freelancing Resources - Saumya Singh",
+  "pdf_file": "Freelancing Resources - Saumya Singh.pdf",
+  "pdf_url": "books-files/Freelancing Resources - Saumya Singh/Freelancing Resources - Saumya Singh.pdf",
+  "summary_html_url": "books-files/Freelancing Resources - Saumya Singh/Summary.html",
+  "summary_md_url": "books-files/Freelancing Resources - Saumya Singh/Summary.md",
+  "cover_url": "pages/BK019.jpg",
+  "title": "Freelancing Resources & 5-Step Roadmap",
+  "author": "Saumya Singh & Team",
+  "lang": "English",
+  "pages": 4,
+  "size_mb": 0.07,
+  "cats": [
+   "books",
+   "books-career"
+  ],
+  "overview": "4-page crisp beginner reference covering 2026 skill tiers, best platforms, top 5 mistakes, and a 5-step launch checklist.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. High-Demand Freelancing Skills for 2026",
+    "start": 1,
+    "end": 1,
+    "summary": "Categorizes skills into Beginner (video editing, graphic design, content writing, social media), Medium (WordPress/Webflow, SEO, performance marketing, VA), and High-Paying (full-stack dev, AI automation).",
+    "points": [
+     "Pick one skill matching your interest and long-term goals.",
+     "Pair core skills with AI workflows to increase output."
+    ]
+   },
+   {
+    "num": 2,
+    "title": "2. Best Freelancing Platforms & Practice Resources",
+    "start": 2,
+    "end": 2,
+    "summary": "Compares Osdire, Upwork, Fiverr, and LinkedIn alongside free learning paths (YouTube, official docs, practice projects).",
+    "points": [
+     "Use LinkedIn for long-term direct clients alongside Upwork/Fiverr.",
+     "Learn tools deeply through official docs and real practice projects."
+    ]
+   },
+   {
+    "num": 3,
+    "title": "3. Biggest Freelancing Mistakes (2026 Edition)",
+    "start": 2,
+    "end": 3,
+    "summary": "Highlights 5 traps that stall beginners: learning everything at once, pitching without a portfolio, charging too low, relying on 1 platform, and quitting in 30–60 days.",
+    "points": [
+     "Build 2–3 sample projects before chasing clients.",
+     "Diversify across multiple platforms plus direct outreach."
+    ]
+   },
+   {
+    "num": 4,
+    "title": "4. 5-Step Beginner Freelancing Roadmap",
+    "start": 3,
+    "end": 4,
+    "summary": "Clear 5-step sequence: Choose 1 skill -> Learn fundamentals (30–45 days) -> Build 2–3 portfolio projects -> Frame profiles around problems solved -> Apply consistently.",
+    "points": [
+     "Consistency beats raw talent.",
+     "Explain what business problem you solve, not just what tool you know."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "BK020",
+  "folder": "Ultimate Habit Tracker",
+  "pdf_file": "Ultimate Habit Tracker.pdf",
+  "pdf_url": "books-files/Ultimate Habit Tracker/Ultimate Habit Tracker.pdf",
+  "summary_html_url": "books-files/Ultimate Habit Tracker/Summary.html",
+  "summary_md_url": "books-files/Ultimate Habit Tracker/Summary.md",
+  "cover_url": "pages/BK020.jpg",
+  "title": "Ultimate Habit Tracker (Daily Productivity Sheet)",
+  "author": "Productivity Template",
+  "lang": "English",
+  "pages": 1,
+  "size_mb": 0.11,
+  "cats": [
+   "books",
+   "books-emotions"
+  ],
+  "overview": "1-page printable daily productivity & habit matrix tracking 31 days of core habits across 4+ weeks with Done/Not Done percentages.",
+  "chapters": [
+   {
+    "num": 1,
+    "title": "1. Daily Habit Matrix & Progress Tracker",
+    "start": 1,
+    "end": 1,
+    "summary": "A single-page 31-day habit grid featuring daily Done/Not Done counters, completion percentage row, weekly grouping (Weeks 1–4 + Extra), and starter habits (Wake up at 5 AM, 10 Min walk, Read for 20 minutes).",
+    "points": [
+     "Keep your habit list small (3–5 keystone habits) so daily tracking takes under 1 minute.",
+     "Print and check off habits every night to build visible momentum."
+    ]
+   }
+  ]
+ }
+]

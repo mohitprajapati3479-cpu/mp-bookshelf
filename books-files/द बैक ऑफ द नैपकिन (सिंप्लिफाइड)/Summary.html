@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>द बैक ऑफ द नैपकिन (Hindi Simplified) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>द बैक ऑफ द नैपकिन (Hindi Simplified)</h1><div class="meta">MP Bookshelf · Dan Roam (Hindi Edition) · 481 pages · 8.61 MB · 16 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="द बैक ऑफ द नैपकिन (सिंप्लिफाइड).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (16)</h2><a href="#ch-1" onclick="jumpPdf(5)"><span class="cn">Chapter 1 — व्यवसाय को देखने का एक बिल्कुल नया तरीका</span><span class="cp">p.5</span></a>
+<a href="#ch-2" onclick="jumpPdf(19)"><span class="cn">Chapter 2 — कौन-सी समस्याएँ, कौन-सी Pictures, और &#x27;हम&#x27; कौन हैं?</span><span class="cp">p.19</span></a>
+<a href="#ch-3" onclick="jumpPdf(42)"><span class="cn">Chapter 3 — Visual Thinking के चार Steps</span><span class="cp">p.42</span></a>
+<a href="#ch-4" onclick="jumpPdf(67)"><span class="cn">Chapter 4 — No Thanks, Just Looking</span><span class="cp">p.67</span></a>
+<a href="#ch-5" onclick="jumpPdf(95)"><span class="cn">Chapter 5 — The Six Ways of Seeing (देखने के 6 तरीके)</span><span class="cp">p.95</span></a>
+<a href="#ch-6" onclick="jumpPdf(128)"><span class="cn">Chapter 6 — The SQVID मॉडल</span><span class="cp">p.128</span></a>
+<a href="#ch-7" onclick="jumpPdf(168)"><span class="cn">Chapter 7 — Frameworks for Showing</span><span class="cp">p.168</span></a>
+<a href="#ch-8" onclick="jumpPdf(200)"><span class="cn">Chapter 8 — Showing और Visual Thinking MBA</span><span class="cp">p.200</span></a>
+<a href="#ch-9" onclick="jumpPdf(222)"><span class="cn">Chapter 9 — Who Are Our Customers? (ग्राहकों को समझना)</span><span class="cp">p.222</span></a>
+<a href="#ch-10" onclick="jumpPdf(250)"><span class="cn">Chapter 10 — How Many Are Buying? (संख्या और मात्रा)</span><span class="cp">p.250</span></a>
+<a href="#ch-11" onclick="jumpPdf(281)"><span class="cn">Chapter 11 — Where Is Our Business? (स्थिति और बाज़ार)</span><span class="cp">p.281</span></a>
+<a href="#ch-12" onclick="jumpPdf(322)"><span class="cn">Chapter 12 — When Can We Fix Things? (समय और योजना)</span><span class="cp">p.322</span></a>
+<a href="#ch-13" onclick="jumpPdf(358)"><span class="cn">Chapter 13 — How Can We Improve Our Business? (प्रक्रिया सुधार)</span><span class="cp">p.358</span></a>
+<a href="#ch-14" onclick="jumpPdf(382)"><span class="cn">Chapter 14 — Why Should We Even Bother? (कारण और उद्देश्य)</span><span class="cp">p.382</span></a>
+<a href="#ch-15" onclick="jumpPdf(422)"><span class="cn">Chapter 15 — Show-and-Tell और प्रेजेंटेशन कला</span><span class="cp">p.422</span></a>
+<a href="#ch-16" onclick="jumpPdf(463)"><span class="cn">Chapter 16 — Drawing Conclusions (निष्कर्ष और अभ्यास)</span><span class="cp">p.463</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="द बैक ऑफ द नैपकिन (सिंप्लिफाइड).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>Dan Roam की प्रसिद्ध पुस्तक &#x27;The Back of the Napkin&#x27; का पूरा हिंदी सरल संस्करण—सरल चित्रों और 6×6 फ्रेमवर्क की मदद से व्यापार और जीवन की जटिल समस्याओं को देखने, समझने और समझाने की संपूर्ण मार्गदर्शिका।</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>Chapter 1 — व्यवसाय को देखने का एक बिल्कुल नया तरीका</h3><button class="jbtn" type="button" onclick="jumpPdf(5)">Pages 5–18 · Open in PDF →</button></div><p class="csum">व्यवसाय की असली नींव समस्याओं को हल करना है। सरल चित्र केवल दिखाने के लिए नहीं होते—वे खुद के विचारों को स्पष्ट करने और जटिल बातें जल्दी समझाने का सबसे असरदार माध्यम हैं।</p><ul class=pts><li>Visual Thinking के लिए अच्छा कलाकार होना ज़रूरी नहीं है।</li><li>शुरुआती सोच के लिए पेन और कागज़, अंतिम रूप देने के लिए कंप्यूटर का उपयोग करें।</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>Chapter 2 — कौन-सी समस्याएँ, कौन-सी Pictures, और &#x27;हम&#x27; कौन हैं?</h3><button class="jbtn" type="button" onclick="jumpPdf(19)">Pages 19–41 · Open in PDF →</button></div><p class="csum">संगठन में काम करने वाले लोगों की 3 सोच शैलियों (Black, Yellow, Red Pen) और यह समझाता है कि हर व्यक्ति अपनी भूमिका के अनुसार Visual Thinking अपना सकता है।</p><ul class=pts><li>समस्या के प्रकार के अनुसार सही चित्र चुनना ही असली कौशल है।</li><li>Engineers, Writers और Designers तीनों इसका अलग तरह से लाभ उठा सकते हैं।</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>Chapter 3 — Visual Thinking के चार Steps</h3><button class="jbtn" type="button" onclick="jumpPdf(42)">Pages 42–66 · Open in PDF →</button></div><p class="csum">Visual Thinking के 4 मुख्य चरण: Look (डेटा जुटाना), See (पैटर्न पहचानना), Imagine (नए विचार गढ़ना), और Show (दूसरों को दिखाना)।</p><ul class=pts><li>Look -&gt; See -&gt; Imagine -&gt; Show का क्रम अपनाने से कोई महत्वपूर्ण बिंदु नहीं छूटता।</li><li>बिना देखे (See) सीधे दिखाने (Show) की गलती से बचें।</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>Chapter 4 — No Thanks, Just Looking</h3><button class="jbtn" type="button" onclick="jumpPdf(67)">Pages 67–94 · Open in PDF →</button></div><p class="csum">Look चरण को विस्तार से समझाता है—सभी जानकारी को एक साथ अगल-बगल (side by side) रखकर देखने से छिपे हुए संबंध तुरंत दिखाई देते हैं।</p><ul class=pts><li>Collect -&gt; Lay out -&gt; Compare का नियम अपनाएं।</li><li>अलग-अलग फ़ाइलों में जानकारी बिखेरने के बजाय एक पेज पर तुलना करें।</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>Chapter 5 — The Six Ways of Seeing (देखने के 6 तरीके)</h3><button class="jbtn" type="button" onclick="jumpPdf(95)">Pages 95–127 · Open in PDF →</button></div><p class="csum">हर समस्या 6 बुनियादी सवालों में टूटती है: Who/What, How Much, Where, When, How, और Why—और हर सवाल के लिए एक तय चित्र (Portrait, Chart, Map, Timeline, Flowchart, Plot) होता है।</p><ul class=pts><li>Who/What -&gt; Portrait; How Much -&gt; Chart; Where -&gt; Map।</li><li>When -&gt; Timeline; How -&gt; Flowchart; Why -&gt; Multi-variable Plot।</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>Chapter 6 — The SQVID मॉडल</h3><button class="jbtn" type="button" onclick="jumpPdf(128)">Pages 128–167 · Open in PDF →</button></div><p class="csum">Imagine चरण के लिए SQVID के 5 प्रश्न: Simple बनाम Elaborate, Qualitative बनाम Quantitative, Vision बनाम Execution, Individual बनाम Comparison, और Change बनाम Status Quo।</p><ul class=pts><li>किसी भी आइडिया को दर्शकों के अनुसार सरल या विस्तृत रूप देने के लिए SQVID का उपयोग करें।</li><li>सही तुलना दिखाकर निर्णय लेना आसान बनाएं।</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>Chapter 7 — Frameworks for Showing</h3><button class="jbtn" type="button" onclick="jumpPdf(168)">Pages 168–199 · Open in PDF →</button></div><p class="csum">6 Ways of Seeing और SQVID को मिलाकर Visual Thinking Codex बनाता है, जिससे तुरंत पता चलता है कि किस स्थिति में कौन-सा डायग्राम बनाना है।</p><ul class=pts><li>Visual Thinking Codex आपकी समस्या और सही चित्र के बीच सीधा पुल बनाता है।</li><li>जल्दी और साफ़ स्केच से मीटिंग में खुली चर्चा संभव होती है।</li></ul></article>
+<article class="card" id="ch-8"><div class="chead"><h3>Chapter 8 — Showing और Visual Thinking MBA</h3><button class="jbtn" type="button" onclick="jumpPdf(200)">Pages 200–221 · Open in PDF →</button></div><p class="csum">व्यवसाय की बड़ी रणनीतियों और MBA स्तर की समस्याओं को एक पेज के सरल विज़ुअल मॉडल में बदलने का व्यावहारिक तरीका दिखाता है।</p><ul class=pts><li>बड़े निर्णय एक साफ चित्र पर जल्दी और सही लिए जा सकते हैं।</li><li>नोट्स या स्क्रिप्ट पर निर्भरता कम होती है।</li></ul></article>
+<article class="card" id="ch-9"><div class="chead"><h3>Chapter 9 — Who Are Our Customers? (ग्राहकों को समझना)</h3><button class="jbtn" type="button" onclick="jumpPdf(222)">Pages 222–249 · Open in PDF →</button></div><p class="csum">Portrait डायग्राम के ज़रिए ग्राहकों की वास्तविक पहचान, ज़रूरतें और व्यवहार को टीम के सामने स्पष्ट करने की विधि।</p><ul class=pts><li>Who/What -&gt; Portrait से ग्राहक का पूरा विज़ुअल रिकॉर्ड बनाएं।</li><li>अनुमान के बजाय देखे गए तथ्यों पर निर्णय लें।</li></ul></article>
+<article class="card" id="ch-10"><div class="chead"><h3>Chapter 10 — How Many Are Buying? (संख्या और मात्रा)</h3><button class="jbtn" type="button" onclick="jumpPdf(250)">Pages 250–280 · Open in PDF →</button></div><p class="csum">How Much और Chart के माध्यम से बिक्री, लागत और ग्राहकों की संख्या की तुलना करना सिखाता है।</p><ul class=pts><li>सही चार्ट से तुरंत पता चलता है कि कहाँ लाभ और कहाँ कमी है।</li><li>बड़े आँकड़ों को सरल दृश्य तुलना में बदलें।</li></ul></article>
+<article class="card" id="ch-11"><div class="chead"><h3>Chapter 11 — Where Is Our Business? (स्थिति और बाज़ार)</h3><button class="jbtn" type="button" onclick="jumpPdf(281)">Pages 281–321 · Open in PDF →</button></div><p class="csum">Map फ्रेमवर्क का उपयोग करके भौगोलिक बाज़ार, प्रतिस्पर्धियों और अवसरों की जगह पहचानना।</p><ul class=pts><li>Where -&gt; Map से बाज़ार में खाली अवसर (gaps) दिखाई देते हैं।</li><li>अपने और प्रतिस्पर्धी के स्थान की स्पष्ट तुलना करें।</li></ul></article>
+<article class="card" id="ch-12"><div class="chead"><h3>Chapter 12 — When Can We Fix Things? (समय और योजना)</h3><button class="jbtn" type="button" onclick="jumpPdf(322)">Pages 322–357 · Open in PDF →</button></div><p class="csum">Timeline के ज़रिए परियोजनाओं, समय-सीमाओं और चरणबद्ध सुधार की योजना बनाना।</p><ul class=pts><li>When -&gt; Timeline से कार्यों का सही क्रम तय होता है।</li><li>देरी के मुख्य कारण समय-रेखा पर साफ़ दिखते हैं।</li></ul></article>
+<article class="card" id="ch-13"><div class="chead"><h3>Chapter 13 — How Can We Improve Our Business? (प्रक्रिया सुधार)</h3><button class="jbtn" type="button" onclick="jumpPdf(358)">Pages 358–381 · Open in PDF →</button></div><p class="csum">Flowchart की मदद से काम करने के तरीकों, प्रक्रिया की रुकावटों और सुधार के रास्तों को दिखाना।</p><ul class=pts><li>How -&gt; Flowchart से प्रक्रिया की हर कड़ी स्पष्ट होती है।</li><li>व्यक्तियों को दोष देने के बजाय सिस्टम की कमी सुधारें।</li></ul></article>
+<article class="card" id="ch-14"><div class="chead"><h3>Chapter 14 — Why Should We Even Bother? (कारण और उद्देश्य)</h3><button class="jbtn" type="button" onclick="jumpPdf(382)">Pages 382–421 · Open in PDF →</button></div><p class="csum">Multi-Variable Plot द्वारा कई कारकों के आपसी संबंध और समस्या के मूल &#x27;क्यों&#x27; (Why) को समझना।</p><ul class=pts><li>Why -&gt; Plot से असली कारण और प्रभाव एक साथ दिखते हैं।</li><li>लक्ष्य और दैनिक काम के बीच सीधा संबंध स्थापित करें।</li></ul></article>
+<article class="card" id="ch-15"><div class="chead"><h3>Chapter 15 — Show-and-Tell और प्रेजेंटेशन कला</h3><button class="jbtn" type="button" onclick="jumpPdf(422)">Pages 422–462 · Open in PDF →</button></div><p class="csum">अच्छी प्रेजेंटेशन में जटिल स्लाइड्स नहीं बल्कि स्पष्ट कहानी और जीवंत स्केच होने चाहिए जो श्रोताओं को जोड़ सकें।</p><ul class=pts><li>श्रोताओं के साथ संवाद करते हुए मुख्य चित्र सामने बनाएं।</li><li>सरल चित्र याद रखना हमेशा आसान होता है।</li></ul></article>
+<article class="card" id="ch-16"><div class="chead"><h3>Chapter 16 — Drawing Conclusions (निष्कर्ष और अभ्यास)</h3><button class="jbtn" type="button" onclick="jumpPdf(463)">Pages 463–481 · Open in PDF →</button></div><p class="csum">पूरे 3 -&gt; 4 -&gt; 5 -&gt; 6 टूलकिट का सार और अभ्यास के लिए संक्षिप्त प्रश्न-उत्तर।</p><ul class=pts><li>3 टूल, 4 चरण, 5 SQVID प्रश्न और 6 देखने के तरीके एक साथ काम करते हैं।</li><li>अंत में दिए गए Short Questions से अपनी समझ पक्की करें।</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "\u0926 \u092c\u0948\u0915 \u0911\u092b \u0926 \u0928\u0948\u092a\u0915\u093f\u0928 (\u0938\u093f\u0902\u092a\u094d\u0932\u093f\u092b\u093e\u0907\u0921).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

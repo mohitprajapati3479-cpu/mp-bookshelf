@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master Your Emotions (Emotional Intelligence) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>Master Your Emotions (Emotional Intelligence)</h1><div class="meta">MP Bookshelf · Eric Robertson · 112 pages · 0.49 MB · 12 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="Master Your Emotions - Eric Robertson.pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (12)</h2><a href="#ch-1" onclick="jumpPdf(4)"><span class="cn">Introduction — Emotions Do Not Have to Run Your Life</span><span class="cp">p.4</span></a>
+<a href="#ch-2" onclick="jumpPdf(7)"><span class="cn">Chapter 1: Emotional Map</span><span class="cp">p.7</span></a>
+<a href="#ch-3" onclick="jumpPdf(22)"><span class="cn">Chapter 2: The Dangers of Wild Emotions</span><span class="cp">p.22</span></a>
+<a href="#ch-4" onclick="jumpPdf(33)"><span class="cn">Chapter 3: Happiness</span><span class="cp">p.33</span></a>
+<a href="#ch-5" onclick="jumpPdf(44)"><span class="cn">Chapter 4: Sadness</span><span class="cp">p.44</span></a>
+<a href="#ch-6" onclick="jumpPdf(54)"><span class="cn">Chapter 5: Fear</span><span class="cp">p.54</span></a>
+<a href="#ch-7" onclick="jumpPdf(66)"><span class="cn">Chapter 6: Disgust</span><span class="cp">p.66</span></a>
+<a href="#ch-8" onclick="jumpPdf(74)"><span class="cn">Chapter 7: Anger</span><span class="cp">p.74</span></a>
+<a href="#ch-9" onclick="jumpPdf(84)"><span class="cn">Chapter 8: Trust</span><span class="cp">p.84</span></a>
+<a href="#ch-10" onclick="jumpPdf(99)"><span class="cn">Chapter 9: Regret</span><span class="cp">p.99</span></a>
+<a href="#ch-11" onclick="jumpPdf(105)"><span class="cn">Bonus Chapter: Surprise &amp; Shock</span><span class="cp">p.105</span></a>
+<a href="#ch-12" onclick="jumpPdf(111)"><span class="cn">Final Words</span><span class="cp">p.111</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="Master Your Emotions - Eric Robertson.pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>Eric Robertson&#x27;s 10-part emotional intelligence guide breaking down how core emotions (happiness, sadness, fear, disgust, anger, trust, regret, surprise) shape decisions and how to regulate them.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>Introduction — Emotions Do Not Have to Run Your Life</h3><button class="jbtn" type="button" onclick="jumpPdf(4)">Pages 4–6 · Open in PDF →</button></div><p class="csum">Introduces emotional intelligence through 5 pillars (self-awareness, self-regulation, motivation, empathy, social skills) and links emotions back to two roots: love and fear.</p><ul class=pts><li>Understand emotions before trying to suppress or control them.</li><li>Practice and patience build emotional mastery over time.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>Chapter 1: Emotional Map</h3><button class="jbtn" type="button" onclick="jumpPdf(7)">Pages 7–21 · Open in PDF →</button></div><p class="csum">Maps everyday emotional states, distinguishing intense overwhelming triggers from manageable feelings and explaining how emotional awareness works in real time.</p><ul class=pts><li>Identify what you feel in the moment before reacting impulsively.</li><li>Separate primary emotions from secondary reactions.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>Chapter 2: The Dangers of Wild Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(22)">Pages 22–32 · Open in PDF →</button></div><p class="csum">Warns what happens when emotions run unchecked—impulsive outbursts, addiction/numbing, chronic stress, and damaged relationships.</p><ul class=pts><li>Ignoring emotional triggers allows small frustrations to spiral.</li><li>Emotional intelligence means staying aware—not robotic.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>Chapter 3: Happiness</h3><button class="jbtn" type="button" onclick="jumpPdf(33)">Pages 33–43 · Open in PDF →</button></div><p class="csum">Examines happiness as a subjective internal state shaped by gratitude, perspective, and meaningful connections rather than external perfection.</p><ul class=pts><li>Notice small daily wins instead of tying happiness to distant milestones.</li><li>Guard positive habits that restore joy.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>Chapter 4: Sadness</h3><button class="jbtn" type="button" onclick="jumpPdf(44)">Pages 44–53 · Open in PDF →</button></div><p class="csum">Explains why sadness is not purely negative—allowing yourself to process grief and disappointment honestly helps you heal and move forward.</p><ul class=pts><li>Acknowledging sadness prevents suppressed burnout.</li><li>Use quiet reflection during sad phases to recalibrate priorities.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>Chapter 5: Fear</h3><button class="jbtn" type="button" onclick="jumpPdf(54)">Pages 54–65 · Open in PDF →</button></div><p class="csum">Separates biochemical fight-or-flight fear from psychological fear, showing how stepping into new experiences turns fear into curiosity and learning.</p><ul class=pts><li>Distinguish real physical danger from imagined social anxiety.</li><li>Facing unfamiliar tasks rewires the brain toward confidence.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>Chapter 6: Disgust</h3><button class="jbtn" type="button" onclick="jumpPdf(66)">Pages 66–73 · Open in PDF →</button></div><p class="csum">Explores physical and moral disgust—how strong aversion shapes boundaries, values, and snap judgments about people or situations.</p><ul class=pts><li>Notice when disgust protects healthy boundaries vs. fuels unfair bias.</li><li>Check facts before acting on strong aversion.</li></ul></article>
+<article class="card" id="ch-8"><div class="chead"><h3>Chapter 7: Anger</h3><button class="jbtn" type="button" onclick="jumpPdf(74)">Pages 74–83 · Open in PDF →</button></div><p class="csum">Shows why venting anger explosively often feeds more anger instead of resolving it, and teaches calm cooling strategies before responding.</p><ul class=pts><li>Pause before replying when anger spikes.</li><li>Translate anger into clear boundary-setting rather than aggression.</li></ul></article>
+<article class="card" id="ch-9"><div class="chead"><h3>Chapter 8: Trust</h3><button class="jbtn" type="button" onclick="jumpPdf(84)">Pages 84–98 · Open in PDF →</button></div><p class="csum">Positions trust—both self-trust and trust in relationships—as the foundation of healthy teams, families, and personal confidence.</p><ul class=pts><li>Keep small promises to yourself to build unshakable self-trust.</li><li>Rebuild broken trust through consistent actions, not words.</li></ul></article>
+<article class="card" id="ch-10"><div class="chead"><h3>Chapter 9: Regret</h3><button class="jbtn" type="button" onclick="jumpPdf(99)">Pages 99–104 · Open in PDF →</button></div><p class="csum">Reframes regret from endless self-punishment into useful feedback for wiser choices next time.</p><ul class=pts><li>Extract the lesson from past mistakes, then release repetitive guilt.</li><li>Use anticipated regret to make better decisions today.</li></ul></article>
+<article class="card" id="ch-11"><div class="chead"><h3>Bonus Chapter: Surprise &amp; Shock</h3><button class="jbtn" type="button" onclick="jumpPdf(105)">Pages 105–110 · Open in PDF →</button></div><p class="csum">Discusses sudden unexpected events that knock you off balance—and how grounding yourself buys time to respond thoughtfully.</p><ul class=pts><li>Slow down when hit by unexpected news before making commitments.</li><li>Flexibility reduces shock recovery time.</li></ul></article>
+<article class="card" id="ch-12"><div class="chead"><h3>Final Words</h3><button class="jbtn" type="button" onclick="jumpPdf(111)">Pages 111–112 · Open in PDF →</button></div><p class="csum">Closes by reminding readers that emotional mastery is ongoing practice—understanding your signals lets you choose who you become.</p><ul class=pts><li>No one handles every emotion perfectly; focus on steady improvement.</li><li>Keep practicing awareness across all core feelings.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "Master Your Emotions - Eric Robertson.pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

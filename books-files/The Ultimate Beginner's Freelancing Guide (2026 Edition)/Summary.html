@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ultimate Beginner&#x27;s Freelancing Guide (2026) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>The Ultimate Beginner&#x27;s Freelancing Guide (2026)</h1><div class="meta">MP Bookshelf · Freelancing Playbook · 21 pages · 0.31 MB · 7 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="The Ultimate Beginner&#x27;s Freelancing Guide (2026 Edition).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (7)</h2><a href="#ch-1" onclick="jumpPdf(1)"><span class="cn">1. Introduction &amp; Curated Learning Resources</span><span class="cp">p.1</span></a>
+<a href="#ch-2" onclick="jumpPdf(3)"><span class="cn">2. Why Freelancing Is Exploding &amp; How AI Changes It</span><span class="cp">p.3</span></a>
+<a href="#ch-3" onclick="jumpPdf(5)"><span class="cn">3. The Reality Check (Honest Timeline)</span><span class="cp">p.5</span></a>
+<a href="#ch-4" onclick="jumpPdf(7)"><span class="cn">4. Step 1 &amp; 2 — Pick One Skill &amp; Find Real Demand</span><span class="cp">p.7</span></a>
+<a href="#ch-5" onclick="jumpPdf(10)"><span class="cn">5. Step 3 &amp; 4 — Portfolio Website &amp; Pricing Strategy</span><span class="cp">p.10</span></a>
+<a href="#ch-6" onclick="jumpPdf(13)"><span class="cn">6. Step 5 &amp; 6 — Getting Clients &amp; Personal Brand</span><span class="cp">p.13</span></a>
+<a href="#ch-7" onclick="jumpPdf(16)"><span class="cn">7. 30-Day Blueprint, Systems, Retainers &amp; 5-Year Roadmap</span><span class="cp">p.16</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="The Ultimate Beginner&#x27;s Freelancing Guide (2026 Edition).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>21-page practical roadmap for starting freelancing in 2026—from choosing one skill and leveraging AI to getting your first client, pricing, and scaling over 1–5 years.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>1. Introduction &amp; Curated Learning Resources</h3><button class="jbtn" type="button" onclick="jumpPdf(1)">Pages 1–2 · Open in PDF →</button></div><p class="csum">Sets the scope of the 5-year freelancing blueprint and lists starter YouTube tutorials, platform guides, and high-paying skill articles.</p><ul class=pts><li>Designed for students, side-hustlers, and career switchers.</li><li>Use curated tutorials to get moving fast without overwhelm.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>2. Why Freelancing Is Exploding &amp; How AI Changes It</h3><button class="jbtn" type="button" onclick="jumpPdf(3)">Pages 3–5 · Open in PDF →</button></div><p class="csum">Companies increasingly hire flexible freelancers, and AI is replacing only low-skill commodity workers—while multiplying income for strategic creators.</p><ul class=pts><li>Combine creativity + client strategy + AI tools to deliver faster and charge more.</li><li>Never compete purely on cheap manual edits.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>3. The Reality Check (Honest Timeline)</h3><button class="jbtn" type="button" onclick="jumpPdf(5)">Pages 5–6 · Open in PDF →</button></div><p class="csum">Rejects fake &#x27;get rich in 7 days&#x27; hype and lays out a realistic 12–24 month progression from learning to consistent income.</p><ul class=pts><li>Months 1–2: skills + samples; Months 3–6: first small clients; Months 6–12: steady income.</li><li>Consistency beats almost every inconsistent competitor.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>4. Step 1 &amp; 2 — Pick One Skill &amp; Find Real Demand</h3><button class="jbtn" type="button" onclick="jumpPdf(7)">Pages 7–9 · Open in PDF →</button></div><p class="csum">Test options briefly, then commit to ONE skill and look for local/offline businesses first where competition is much lower than global boards.</p><ul class=pts><li>Focus on 1 core service rather than juggling 5 half-learned skills.</li><li>Local businesses often offer the fastest path to your first paid testimonial.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>5. Step 3 &amp; 4 — Portfolio Website &amp; Pricing Strategy</h3><button class="jbtn" type="button" onclick="jumpPdf(10)">Pages 10–12 · Open in PDF →</button></div><p class="csum">Shows how to build a clean portfolio (with 2–3 before/after samples and contact info) and price by value delivered rather than pennies per hour.</p><ul class=pts><li>Show clear proof of work and problem-solving outcomes.</li><li>Raise rates gradually after every 2–3 happy clients.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>6. Step 5 &amp; 6 — Getting Clients &amp; Personal Brand</h3><button class="jbtn" type="button" onclick="jumpPdf(13)">Pages 13–15 · Open in PDF →</button></div><p class="csum">Walks through outreach, proposal framing, and sharing your work publicly so inbound leads start coming to you.</p><ul class=pts><li>Personalize every pitch around the client&#x27;s specific problem.</li><li>Document case studies publicly to build credibility.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>7. 30-Day Blueprint, Systems, Retainers &amp; 5-Year Roadmap</h3><button class="jbtn" type="button" onclick="jumpPdf(16)">Pages 16–21 · Open in PDF →</button></div><p class="csum">Breaks down your exact first 30 days, transitioning one-off clients into monthly retainers, building systems, and scaling into an agency.</p><ul class=pts><li>Monthly retainers create predictable income stability.</li><li>Start with one real sample today—reading without action earns zero.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "The Ultimate Beginner's Freelancing Guide (2026 Edition).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

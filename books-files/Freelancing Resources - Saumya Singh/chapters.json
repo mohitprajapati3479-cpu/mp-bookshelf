@@ -1,0 +1,65 @@
+{
+ "id": "BK019",
+ "folder": "Freelancing Resources - Saumya Singh",
+ "pdf_file": "Freelancing Resources - Saumya Singh.pdf",
+ "pdf_url": "books-files/Freelancing Resources - Saumya Singh/Freelancing Resources - Saumya Singh.pdf",
+ "summary_html_url": "books-files/Freelancing Resources - Saumya Singh/Summary.html",
+ "summary_md_url": "books-files/Freelancing Resources - Saumya Singh/Summary.md",
+ "cover_url": "pages/BK019.jpg",
+ "title": "Freelancing Resources & 5-Step Roadmap",
+ "author": "Saumya Singh & Team",
+ "lang": "English",
+ "pages": 4,
+ "size_mb": 0.07,
+ "cats": [
+  "books",
+  "books-career"
+ ],
+ "overview": "4-page crisp beginner reference covering 2026 skill tiers, best platforms, top 5 mistakes, and a 5-step launch checklist.",
+ "chapters": [
+  {
+   "num": 1,
+   "title": "1. High-Demand Freelancing Skills for 2026",
+   "start": 1,
+   "end": 1,
+   "summary": "Categorizes skills into Beginner (video editing, graphic design, content writing, social media), Medium (WordPress/Webflow, SEO, performance marketing, VA), and High-Paying (full-stack dev, AI automation).",
+   "points": [
+    "Pick one skill matching your interest and long-term goals.",
+    "Pair core skills with AI workflows to increase output."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "2. Best Freelancing Platforms & Practice Resources",
+   "start": 2,
+   "end": 2,
+   "summary": "Compares Osdire, Upwork, Fiverr, and LinkedIn alongside free learning paths (YouTube, official docs, practice projects).",
+   "points": [
+    "Use LinkedIn for long-term direct clients alongside Upwork/Fiverr.",
+    "Learn tools deeply through official docs and real practice projects."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "3. Biggest Freelancing Mistakes (2026 Edition)",
+   "start": 2,
+   "end": 3,
+   "summary": "Highlights 5 traps that stall beginners: learning everything at once, pitching without a portfolio, charging too low, relying on 1 platform, and quitting in 30–60 days.",
+   "points": [
+    "Build 2–3 sample projects before chasing clients.",
+    "Diversify across multiple platforms plus direct outreach."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "4. 5-Step Beginner Freelancing Roadmap",
+   "start": 3,
+   "end": 4,
+   "summary": "Clear 5-step sequence: Choose 1 skill -> Learn fundamentals (30–45 days) -> Build 2–3 portfolio projects -> Frame profiles around problems solved -> Apply consistently.",
+   "points": [
+    "Consistency beats raw talent.",
+    "Explain what business problem you solve, not just what tool you know."
+   ]
+  }
+ ]
+}

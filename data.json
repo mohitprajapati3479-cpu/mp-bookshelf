@@ -1,0 +1,2654 @@
+{
+ "categories": [
+  {
+   "id": "work",
+   "name": "Work",
+   "parent": null
+  },
+  {
+   "id": "projects",
+   "name": "Projects",
+   "parent": "work"
+  },
+  {
+   "id": "career",
+   "name": "Career moves",
+   "parent": "work"
+  },
+  {
+   "id": "health",
+   "name": "Health",
+   "parent": null
+  },
+  {
+   "id": "running",
+   "name": "Running",
+   "parent": "health"
+  },
+  {
+   "id": "sleep",
+   "name": "Sleep",
+   "parent": "health"
+  },
+  {
+   "id": "people",
+   "name": "People",
+   "parent": null
+  },
+  {
+   "id": "family",
+   "name": "Family",
+   "parent": "people"
+  },
+  {
+   "id": "friends",
+   "name": "Friends",
+   "parent": "people"
+  },
+  {
+   "id": "ideas",
+   "name": "Ideas",
+   "parent": null
+  },
+  {
+   "id": "travel",
+   "name": "Travel",
+   "parent": null
+  },
+  {
+   "id": "good-days",
+   "name": "Good days",
+   "parent": null
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "parent": null
+  },
+  {
+   "id": "books-mindset",
+   "name": "Mindset & Power",
+   "parent": "books"
+  },
+  {
+   "id": "books-emotions",
+   "name": "Emotions & Habits",
+   "parent": "books"
+  },
+  {
+   "id": "books-comm",
+   "name": "Visual & Communication",
+   "parent": "books"
+  },
+  {
+   "id": "books-career",
+   "name": "Freelancing & Career",
+   "parent": "books"
+  },
+  {
+   "id": "books-regional",
+   "name": "Hindi & Gujarati",
+   "parent": "books"
+  }
+ ],
+ "video": null,
+ "skipped": [],
+ "pages": [
+  {
+   "id": "D001",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2026-12-16",
+   "title": "Idea: morning pages app",
+   "text": "A notebook that reminds you what you wrote a year ago today. Probably exists already.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D001/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2026-12-16",
+   "dropped": false,
+   "date": "2026-12-16",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-12-16",
+    "2026-12-16"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2027-12-16",
+   "star": false,
+   "note": "",
+   "cats": [
+    "ideas"
+   ]
+  },
+  {
+   "id": "D002",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2026-12-16",
+   "title": "Snow day",
+   "text": "Office closed. Built a terrible snowman with the neighbour's kids.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2026-12-16",
+   "dropped": false,
+   "date": "2026-12-16",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-12-16",
+    "2026-12-16"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2027-12-16",
+   "star": false,
+   "note": "",
+   "cats": [
+    "good-days"
+   ]
+  },
+  {
+   "id": "D003",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2023-12-16",
+   "title": "Started pottery",
+   "text": "My bowl is a plate. The teacher says everyone's first bowl is a plate.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2023-12-16",
+   "dropped": false,
+   "date": "2023-12-16",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2023-12-16",
+    "2023-12-16"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2024-12-16",
+   "star": false,
+   "note": "",
+   "cats": [
+    "good-days"
+   ]
+  },
+  {
+   "id": "D004",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2022-12-16",
+   "title": "New flat",
+   "text": "Unpacked the books first, then everything else. The window gets sun all afternoon.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D004/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2022-12-16",
+   "dropped": false,
+   "date": "2022-12-16",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2022-12-16",
+    "2022-12-16"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2023-12-16",
+   "star": false,
+   "note": "",
+   "cats": [
+    "good-days"
+   ]
+  },
+  {
+   "id": "D005",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2024-12-16",
+   "title": "Pitched the redesign",
+   "text": "Nervous for an hour before, fine once I started. They want a second version by Friday.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2024-12-16",
+   "dropped": false,
+   "date": "2024-12-16",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2024-12-16",
+    "2024-12-16"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2025-12-16",
+   "star": true,
+   "note": "",
+   "cats": [
+    "projects"
+   ]
+  },
+  {
+   "id": "D006",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-11-02",
+   "title": "Lisbon, day two",
+   "text": "Got lost on purpose. Custard tarts for breakfast and lunch. The light here is unreal at six.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2025-11-02",
+   "dropped": false,
+   "date": "2025-11-02",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-11-02",
+    "2025-11-02"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-11-02",
+   "star": false,
+   "note": "",
+   "cats": [
+    "travel",
+    "good-days"
+   ]
+  },
+  {
+   "id": "D007",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-11-02",
+   "title": "Idea: a tool library",
+   "text": "What if our street shared one drill, one ladder, one pressure washer. Sign-out sheet on the door.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D007/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2021-11-02",
+   "dropped": false,
+   "date": "2021-11-02",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-11-02",
+    "2021-11-02"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-11-02",
+   "star": false,
+   "note": "",
+   "cats": [
+    "ideas"
+   ]
+  },
+  {
+   "id": "D008",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-06-19",
+   "title": "Friday dinner",
+   "text": "Six of us around a table built for four. Someone brought a guitar. Nobody could play.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2025-06-19",
+   "dropped": false,
+   "date": "2025-06-19",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-06-19",
+    "2025-06-19"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-06-19",
+   "star": false,
+   "note": "",
+   "cats": [
+    "friends",
+    "good-days"
+   ]
+  },
+  {
+   "id": "D009",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2022-06-19",
+   "title": "First 5k without stopping",
+   "text": "Slow, but I didn't walk once. Legs like jelly after. Going to sign up for the river run in spring.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2022-06-19",
+   "dropped": false,
+   "date": "2022-06-19",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2022-06-19",
+    "2022-06-19"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2023-06-19",
+   "star": false,
+   "note": "",
+   "cats": [
+    "running",
+    "good-days"
+   ]
+  },
+  {
+   "id": "D010",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2024-01-03",
+   "title": "Back pain",
+   "text": "Desk is too low. Ordered a stand, put books under the laptop for now.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D010/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2024-01-03",
+   "dropped": false,
+   "date": "2024-01-03",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2024-01-03",
+    "2024-01-03"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2025-01-03",
+   "star": true,
+   "note": "",
+   "cats": [
+    "health"
+   ]
+  },
+  {
+   "id": "D011",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-01-03",
+   "title": "Mentor lunch",
+   "text": "She said the work gets easier when you stop trying to be liked by it. Thinking about that.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2021-01-03",
+   "dropped": false,
+   "date": "2021-01-03",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-01-03",
+    "2021-01-03"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-01-03",
+   "star": false,
+   "note": "",
+   "cats": [
+    "career"
+   ]
+  },
+  {
+   "id": "D012",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2022-01-03",
+   "title": "Gym, week four",
+   "text": "Not a gym person, still not a gym person, but I keep going back.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2022-01-03",
+   "dropped": false,
+   "date": "2022-01-03",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2022-01-03",
+    "2022-01-03"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2023-01-03",
+   "star": false,
+   "note": "",
+   "cats": [
+    "health"
+   ]
+  },
+  {
+   "id": "D013",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-02-18",
+   "title": "Learning to cook dal",
+   "text": "Third try. Finally tastes like Nani's, or close enough that I'm calling it.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D013/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2021-02-18",
+   "dropped": false,
+   "date": "2021-02-18",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-02-18",
+    "2021-02-18"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-02-18",
+   "star": false,
+   "note": "",
+   "cats": [
+    "family"
+   ]
+  },
+  {
+   "id": "D014",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-02-18",
+   "title": "Dad's birthday",
+   "text": "Cooked his favourite, it was too salty, he ate two plates anyway.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2025-02-18",
+   "dropped": false,
+   "date": "2025-02-18",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-02-18",
+    "2025-02-18"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-02-18",
+   "star": false,
+   "note": "",
+   "cats": [
+    "family",
+    "good-days"
+   ]
+  },
+  {
+   "id": "D015",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2026-02-18",
+   "title": "Bad run",
+   "text": "Side stitch at 2k, turned back. Some days the body just says no. Rest tomorrow.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2026-02-18",
+   "dropped": false,
+   "date": "2026-02-18",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-02-18",
+    "2026-02-18"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2027-02-18",
+   "star": true,
+   "note": "",
+   "cats": [
+    "running"
+   ]
+  },
+  {
+   "id": "D016",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-04-21",
+   "title": "Work trip to Berlin",
+   "text": "Two days of meetings, one evening free. Walked until my feet hurt.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D016/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2025-04-21",
+   "dropped": false,
+   "date": "2025-04-21",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-04-21",
+    "2025-04-21"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-04-21",
+   "star": false,
+   "note": "",
+   "cats": [
+    "travel",
+    "work"
+   ]
+  },
+  {
+   "id": "D017",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2026-04-21",
+   "title": "Kyoto, last day",
+   "text": "Woke early for the temple before the crowds. Stood there for a long time.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2026-04-21",
+   "dropped": false,
+   "date": "2026-04-21",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-04-21",
+    "2026-04-21"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2027-04-21",
+   "star": false,
+   "note": "",
+   "cats": [
+    "travel"
+   ]
+  },
+  {
+   "id": "D018",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-07-02",
+   "title": "Rainy Sunday",
+   "text": "Made soup, read half a novel, called Mum. Nothing happened and it was perfect.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2021-07-02",
+   "dropped": false,
+   "date": "2021-07-02",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-07-02",
+    "2021-07-02"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-07-02",
+   "star": false,
+   "note": "",
+   "cats": [
+    "family",
+    "good-days"
+   ]
+  },
+  {
+   "id": "D019",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-07-02",
+   "title": "Side project launch",
+   "text": "Put the recipe app online. Eleven people signed up, four of them were my friends.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D019/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2025-07-02",
+   "dropped": false,
+   "date": "2025-07-02",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-07-02",
+    "2025-07-02"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-07-02",
+   "star": false,
+   "note": "",
+   "cats": [
+    "projects",
+    "ideas"
+   ]
+  },
+  {
+   "id": "D020",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2022-03-10",
+   "title": "New job, day one",
+   "text": "The studio is smaller than it looked online. Everyone is kind. I don't know where anything is yet.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2022-03-10",
+   "dropped": false,
+   "date": "2022-03-10",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2022-03-10",
+    "2022-03-10"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2023-03-10",
+   "star": true,
+   "note": "",
+   "cats": [
+    "career"
+   ]
+  },
+  {
+   "id": "D021",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-03-10",
+   "title": "Biscuit learnt to sit",
+   "text": "Took two weeks of treats. He now sits for everything, including when I just look at him.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2025-03-10",
+   "dropped": false,
+   "date": "2025-03-10",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-03-10",
+    "2025-03-10"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-03-10",
+   "star": false,
+   "note": "",
+   "cats": [
+    "good-days"
+   ]
+  },
+  {
+   "id": "D022",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-03-10",
+   "title": "Long walk with Sam",
+   "text": "Two hours by the canal, talked about everything. Old friends are a kind of home.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D022/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2021-03-10",
+   "dropped": false,
+   "date": "2021-03-10",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-03-10",
+    "2021-03-10"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-03-10",
+   "star": false,
+   "note": "",
+   "cats": [
+    "friends"
+   ]
+  },
+  {
+   "id": "D023",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-10-10",
+   "title": "Asked for a raise",
+   "text": "Practised in the mirror. They said they'd come back to me in two weeks. Proud I asked.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2021-10-10",
+   "dropped": false,
+   "date": "2021-10-10",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-10-10",
+    "2021-10-10"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-10-10",
+   "star": false,
+   "note": "",
+   "cats": [
+    "career"
+   ]
+  },
+  {
+   "id": "D024",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-10-10",
+   "title": "Couldn't sleep",
+   "text": "Up at 3 again, thinking about money. Wrote a list instead of scrolling. Felt better by 4.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2025-10-10",
+   "dropped": false,
+   "date": "2025-10-10",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-10-10",
+    "2025-10-10"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-10-10",
+   "star": false,
+   "note": "",
+   "cats": [
+    "sleep"
+   ]
+  },
+  {
+   "id": "D025",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2023-10-21",
+   "title": "Plan for next year",
+   "text": "Fewer projects, more finishing. Run a full marathon. See Grandma more often.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D025/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2023-10-21",
+   "dropped": false,
+   "date": "2023-10-21",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2023-10-21",
+    "2023-10-21"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2024-10-21",
+   "star": true,
+   "note": "",
+   "cats": [
+    "ideas"
+   ]
+  },
+  {
+   "id": "D026",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-10-21",
+   "title": "Half marathon",
+   "text": "2:14. Cried a little at the finish. Last year I couldn't run for a bus.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2021-10-21",
+   "dropped": false,
+   "date": "2021-10-21",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-10-21",
+    "2021-10-21"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-10-21",
+   "star": false,
+   "note": "",
+   "cats": [
+    "running",
+    "good-days"
+   ]
+  },
+  {
+   "id": "D027",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-09-15",
+   "title": "Hard conversation",
+   "text": "Told Priya I felt left out. She hadn't noticed. We're okay. Glad I said it out loud.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2021-09-15",
+   "dropped": false,
+   "date": "2021-09-15",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-09-15",
+    "2021-09-15"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-09-15",
+   "star": false,
+   "note": "",
+   "cats": [
+    "friends"
+   ]
+  },
+  {
+   "id": "D028",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2021-09-02",
+   "title": "Slept eight hours",
+   "text": "Phone out of the bedroom for a week now. It works and I hate that it works.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D028/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2021-09-02",
+   "dropped": false,
+   "date": "2021-09-02",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2021-09-02",
+    "2021-09-02"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2022-09-02",
+   "star": false,
+   "note": "",
+   "cats": [
+    "sleep",
+    "health"
+   ]
+  },
+  {
+   "id": "D029",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2023-04-24",
+   "title": "Train to the coast",
+   "text": "Window seat, sea the whole last hour. Wrote three pages without trying.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2023-04-24",
+   "dropped": false,
+   "date": "2023-04-24",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2023-04-24",
+    "2023-04-24"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2024-04-24",
+   "star": false,
+   "note": "",
+   "cats": [
+    "travel"
+   ]
+  },
+  {
+   "id": "D030",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2026-07-27",
+   "title": "Burnt out",
+   "text": "Third late night this week. Booking a day off before I start resenting everything.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2026-07-27",
+   "dropped": false,
+   "date": "2026-07-27",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-07-27",
+    "2026-07-27"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2027-07-27",
+   "star": true,
+   "note": "",
+   "cats": [
+    "work",
+    "health"
+   ]
+  },
+  {
+   "id": "D031",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-10-18",
+   "title": "Moving boxes",
+   "text": "Packed the whole kitchen in one evening. How do I own eleven mugs.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D031/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2025-10-18",
+   "dropped": false,
+   "date": "2025-10-18",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-10-18",
+    "2025-10-18"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-10-18",
+   "star": false,
+   "note": "",
+   "cats": [
+    "family"
+   ]
+  },
+  {
+   "id": "D032",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2024-07-10",
+   "title": "Quarter review",
+   "text": "Shipped two things, dropped one. Need to say no earlier instead of late.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2024-07-10",
+   "dropped": false,
+   "date": "2024-07-10",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2024-07-10",
+    "2024-07-10"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2025-07-10",
+   "star": false,
+   "note": "",
+   "cats": [
+    "work"
+   ]
+  },
+  {
+   "id": "D033",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2026-03-23",
+   "title": "Market Saturday",
+   "text": "Bought too many tomatoes, gave half to the neighbour, got a jar of jam back.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2026-03-23",
+   "dropped": false,
+   "date": "2026-03-23",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-03-23",
+    "2026-03-23"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2027-03-23",
+   "star": false,
+   "note": "",
+   "cats": [
+    "good-days"
+   ]
+  },
+  {
+   "id": "D034",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2026-01-31",
+   "title": "Night swim",
+   "text": "Lake was freezing. We stayed in for ten minutes and talked about it for an hour.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [
+    "attachments/D034/page.jpg"
+   ],
+   "review": {},
+   "manual_date": "2026-01-31",
+   "dropped": false,
+   "date": "2026-01-31",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-01-31",
+    "2026-01-31"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2027-01-31",
+   "star": false,
+   "note": "",
+   "cats": [
+    "friends",
+    "travel"
+   ]
+  },
+  {
+   "id": "D035",
+   "batch": "demo",
+   "typed": true,
+   "demo": true,
+   "date_set": "2025-01-21",
+   "title": "Promotion",
+   "text": "Lead designer from next month. Called Mum before I'd even left the building.",
+   "type": "journal",
+   "dates": [],
+   "attachments": [],
+   "review": {},
+   "manual_date": "2025-01-21",
+   "dropped": false,
+   "date": "2025-01-21",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2025-01-21",
+    "2025-01-21"
+   ],
+   "image": null,
+   "video_t": null,
+   "vision": [],
+   "date_crops": [],
+   "resurface_on": "2026-01-21",
+   "star": true,
+   "note": "",
+   "cats": [
+    "career",
+    "family",
+    "good-days"
+   ]
+  },
+  {
+   "id": "BK001",
+   "batch": "books",
+   "src_image": "book_covers/BK001.jpg",
+   "pdf": "books-files/The Back of the Napkin (Simplified)/The Back of the Napkin (Simplified).pdf",
+   "date_set": "2026-12-12",
+   "manual_date": "2026-12-12",
+   "title": "The Back of the Napkin (Simplified)",
+   "text": "Dan Roam's classic visual problem-solving guide in clear simplified format: how anyone can use simple pen-and-paper drawings to understand complex business problems, find hidden patterns, and explain solutions clearly.\n\n• Chapter 1 — A Whole New Way of Looking at Business (p.5)\n• Chapter 2 — Which Problems, Which Pictures, and Who Is 'We'? (p.20)\n• Chapter 3 — The Four Steps of Visual Thinking (p.47)\n• Chapter 4 — No Thanks, Just Looking (p.69)\n• Chapter 5 — The Six Ways of Seeing (p.91)\n• Chapter 6 — The SQVID (p.111)\n• Chapter 7 — Frameworks for Showing (p.129)\n• Chapter 8 — Showing and the Visual Thinking MBA (p.149)\n• Chapter 9 — Who Are Our Customers? (p.160)\n• Chapter 10 — How Many Are Buying? (p.177)\n... + 6 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "The Back of the Napkin (Simplified)",
+    "filename": "The Back of the Napkin (Simplified).pdf",
+    "author": "Dan Roam (Simplified Edition)",
+    "pages": 310,
+    "size_mb": 5.97,
+    "lang": "English",
+    "chapter_count": 16
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-12-12",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-12-12",
+    "2026-12-12"
+   ],
+   "image": "pages/BK001.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/001_BK001_UNDATED-guess_2026-12-12.jpg",
+     "token": "(no date written)",
+     "date": "2026-12-12",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-12-12",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-comm"
+   ]
+  },
+  {
+   "id": "BK002",
+   "batch": "books",
+   "src_image": "book_covers/BK002.jpg",
+   "pdf": "books-files/द बैक ऑफ द नैपकिन (सिंप्लिफाइड)/द बैक ऑफ द नैपकिन (सिंप्लिफाइड).pdf",
+   "date_set": "2026-12-12",
+   "manual_date": "2026-12-12",
+   "title": "द बैक ऑफ द नैपकिन (Hindi Simplified)",
+   "text": "Dan Roam की प्रसिद्ध पुस्तक 'The Back of the Napkin' का पूरा हिंदी सरल संस्करण—सरल चित्रों और 6×6 फ्रेमवर्क की मदद से व्यापार और जीवन की जटिल समस्याओं को देखने, समझने और समझाने की संपूर्ण मार्गदर्शिका।\n\n• Chapter 1 — व्यवसाय को देखने का एक बिल्कुल नया तरीका (p.5)\n• Chapter 2 — कौन-सी समस्याएँ, कौन-सी Pictures, और 'हम' कौन हैं? (p.19)\n• Chapter 3 — Visual Thinking के चार Steps (p.42)\n• Chapter 4 — No Thanks, Just Looking (p.67)\n• Chapter 5 — The Six Ways of Seeing (देखने के 6 तरीके) (p.95)\n• Chapter 6 — The SQVID मॉडल (p.128)\n• Chapter 7 — Frameworks for Showing (p.168)\n• Chapter 8 — Showing और Visual Thinking MBA (p.200)\n• Chapter 9 — Who Are Our Customers? (ग्राहकों को समझना) (p.222)\n• Chapter 10 — How Many Are Buying? (संख्या और मात्रा) (p.250)\n... + 6 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "द बैक ऑफ द नैपकिन (सिंप्लिफाइड)",
+    "filename": "द बैक ऑफ द नैपकिन (सिंप्लिफाइड).pdf",
+    "author": "Dan Roam (Hindi Edition)",
+    "pages": 481,
+    "size_mb": 8.61,
+    "lang": "Hindi",
+    "chapter_count": 16
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-12-12",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-12-12",
+    "2026-12-12"
+   ],
+   "image": "pages/BK002.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/002_BK002_UNDATED-guess_2026-12-12.jpg",
+     "token": "(no date written)",
+     "date": "2026-12-12",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-12-12",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-comm",
+    "books-regional"
+   ]
+  },
+  {
+   "id": "BK003",
+   "batch": "books",
+   "src_image": "book_covers/BK003.jpg",
+   "pdf": "books-files/The New Rules for Men (Original)/The New Rules for Men (Original).pdf",
+   "date_set": "2026-08-17",
+   "manual_date": "2026-08-17",
+   "title": "Esquire's The New Rules for Men (Original)",
+   "text": "Esquire's witty, illustrated 851-rule handbook covering modern dating, etiquette, food, work, travel, style, communication, and family life.\n\n• Chapter 1: The Opposite Sex (p.10)\n• Chapter 2: Drinking (p.26)\n• Chapter 3: Food (p.42)\n• Chapter 4: Working (p.82)\n• Chapter 5: Travel (p.100)\n• Chapter 6: Style (p.130)\n• Chapter 7: Communication (p.142)\n• Chapter 8: Leisure (p.154)\n• Chapter 9: Grooming (p.162)\n• Chapter 10: Health, Fitness & Aging (p.172)\n... + 1 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "The New Rules for Men (Original)",
+    "filename": "The New Rules for Men (Original).pdf",
+    "author": "Esquire / Hearst Books",
+    "pages": 197,
+    "size_mb": 6.07,
+    "lang": "English",
+    "chapter_count": 11
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-17",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-17",
+    "2026-08-17"
+   ],
+   "image": "pages/BK003.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/003_BK003_UNDATED-guess_2026-08-17.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-17",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-17",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-comm"
+   ]
+  },
+  {
+   "id": "BK004",
+   "batch": "books",
+   "src_image": "book_covers/BK004.jpg",
+   "pdf": "books-files/The New Rules for Men (Hindi Version)/The New Rules for Men (Hindi Version).pdf",
+   "date_set": "2026-08-17",
+   "manual_date": "2026-08-17",
+   "title": "The New Rules for Men (Hindi Version)",
+   "text": "Esquire की 851 नियमों वाली पुस्तक का पूरा हिंदी संस्करण—हर नियम के साथ सरल व्याख्या, व्यावहारिक उदाहरण और मुख्य सीख।\n\n• अध्याय 1: विपरीत लिंग और रिश्ते (The Opposite Sex) (p.3)\n• अध्याय 2: मद्यपान और सामाजिक शिष्टाचार (Drinking) (p.23)\n• अध्याय 3: भोजन और रसोई (Food) (p.44)\n• अध्याय 4: कार्य और नेतृत्व (Working) (p.103)\n• अध्याय 5: यात्रा (Travel) (p.127)\n• अध्याय 6: पहनावा और शैली (Style) (p.153)\n• अध्याय 7: संचार और बातचीत (Communication) (p.175)\n• अध्याय 8: अवकाश और शौक (Leisure) (p.205)\n• अध्याय 9: साज-सज्जा और स्वच्छता (Grooming) (p.217)\n• अध्याय 10: स्वास्थ्य और तंदुरुस्ती (Health) (p.229)\n... + 1 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "The New Rules for Men (Hindi Version)",
+    "filename": "The New Rules for Men (Hindi Version).pdf",
+    "author": "Esquire (Hindi Translation)",
+    "pages": 252,
+    "size_mb": 3.33,
+    "lang": "Hindi",
+    "chapter_count": 11
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-17",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-17",
+    "2026-08-17"
+   ],
+   "image": "pages/BK004.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/004_BK004_UNDATED-guess_2026-08-17.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-17",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-17",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-comm",
+    "books-regional"
+   ]
+  },
+  {
+   "id": "BK005",
+   "batch": "books",
+   "src_image": "book_covers/BK005.jpg",
+   "pdf": "books-files/The New Rules for Men (Simple Language)/The New Rules for Men (Simple Language).pdf",
+   "date_set": "2026-08-17",
+   "manual_date": "2026-08-17",
+   "title": "The New Rules for Men (Simple Language)",
+   "text": "Plain-English rewrite of all 11 chapters (851 rules) of Esquire's The New Rules for Men, giving a Simple Explanation, Example, and Key Takeaway for every single rule.\n\n• Chapter 1: The Opposite Sex (p.3)\n• Chapter 2: Drinking (p.26)\n• Chapter 3: Food (p.49)\n• Chapter 4: Working (p.114)\n• Chapter 5: Travel (p.140)\n• Chapter 6: Style (p.167)\n• Chapter 7: Communication (p.189)\n• Chapter 8: Leisure (p.224)\n• Chapter 9: Grooming (p.236)\n• Chapter 10: Health, Fitness & Aging (p.250)\n... + 1 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "The New Rules for Men (Simple Language)",
+    "filename": "The New Rules for Men (Simple Language).pdf",
+    "author": "Esquire (Plain English Breakdown)",
+    "pages": 277,
+    "size_mb": 2.98,
+    "lang": "English",
+    "chapter_count": 11
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-17",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-17",
+    "2026-08-17"
+   ],
+   "image": "pages/BK005.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/005_BK005_UNDATED-guess_2026-08-17.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-17",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-17",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-comm"
+   ]
+  },
+  {
+   "id": "BK006",
+   "batch": "books",
+   "src_image": "book_covers/BK006.jpg",
+   "pdf": "books-files/The 48 Laws of Power/The 48 Laws of Power.pdf",
+   "date_set": "2026-07-30",
+   "manual_date": "2026-07-30",
+   "title": "The 48 Laws of Power",
+   "text": "Robert Greene's complete 48-law study of strategic power, perception, timing, and leverage—presented law-by-law with clear explanations and real-world examples so you can recognize power plays in work and negotiation.\n\n• Preface — Understanding the Game of Power (p.17)\n• Law 1: Never Outshine the Master (p.24)\n• Law 2: Never Put Too Much Trust in Friends, Use Enemies (p.31)\n• Law 3: Conceal Your Intentions (p.39)\n• Law 4: Always Say Less Than Necessary (p.54)\n• Law 5: Guard Your Reputation With Your Life (p.60)\n• Law 6: Court Attention at All Costs (p.67)\n• Law 7: Get Others to Do the Work, Take the Credit (p.79)\n• Law 8: Make Other People Come to You (p.85)\n• Law 9: Win Through Actions, Never Through Argument (p.92)\n... + 39 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "The 48 Laws of Power",
+    "filename": "The 48 Laws of Power.pdf",
+    "author": "Robert Greene",
+    "pages": 476,
+    "size_mb": 29.62,
+    "lang": "English",
+    "chapter_count": 49
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-07-30",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-07-30",
+    "2026-07-30"
+   ],
+   "image": "pages/BK006.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/006_BK006_UNDATED-guess_2026-07-30.jpg",
+     "token": "(no date written)",
+     "date": "2026-07-30",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-07-30",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-mindset"
+   ]
+  },
+  {
+   "id": "BK007",
+   "batch": "books",
+   "src_image": "book_covers/BK007.jpg",
+   "pdf": "books-files/Can't Hurt Me/Can't Hurt Me.pdf",
+   "date_set": "2026-08-19",
+   "manual_date": "2026-08-19",
+   "title": "Can't Hurt Me",
+   "text": "David Goggins' 11-chapter transformation from an abused, overweight young man into a Navy SEAL and ultra-endurance athlete—with concrete mental toughness challenges in every chapter.\n\n• Chapter 1: I Should Have Been a Statistic (p.1)\n• Chapter 2: Truth Hurts (p.25)\n• Chapter 3: The Impossible Task (p.49)\n• Chapter 4: Taking Souls (p.70)\n• Chapter 5: Armored Mind (p.92)\n• Chapter 6: It's Not About a Trophy (p.119)\n• Chapter 7: The Most Powerful Weapon (p.141)\n• Chapter 8: Talent Not Required (p.172)\n• Chapter 9: Uncommon Amongst Uncommon (p.198)\n• Chapter 10: The Empowerment of Failure (p.223)\n... + 1 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Can't Hurt Me",
+    "filename": "Can't Hurt Me.pdf",
+    "author": "David Goggins",
+    "pages": 271,
+    "size_mb": 1.43,
+    "lang": "English",
+    "chapter_count": 11
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-19",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-19",
+    "2026-08-19"
+   ],
+   "image": "pages/BK007.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/007_BK007_UNDATED-guess_2026-08-19.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-19",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-19",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-mindset"
+   ]
+  },
+  {
+   "id": "BK008",
+   "batch": "books",
+   "src_image": "book_covers/BK008.jpg",
+   "pdf": "books-files/Eat That Frog/Eat That Frog.pdf",
+   "date_set": "2026-08-19",
+   "manual_date": "2026-08-19",
+   "title": "Eat That Frog!",
+   "text": "Brian Tracy's 21 practical rules to stop procrastinating and finish your highest-value work first thing every day.\n\n• Preface & Introduction — The Art of Eating Your Frog (p.4)\n• Chapter 1: Set the Table (p.17)\n• Chapter 2: Plan Every Day in Advance (p.23)\n• Chapter 3: Apply the 80/20 Rule to Everything (p.29)\n• Chapter 4: Consider the Consequences (p.34)\n• Chapter 5: Practice the ABCDE Method Continually (p.39)\n• Chapter 6: Focus on Key Result Areas (p.43)\n• Chapter 7: Obey the Law of Forced Efficiency (p.49)\n• Chapter 8: Prepare Thoroughly Before You Begin (p.54)\n• Chapter 9: Do Your Homework (p.58)\n... + 13 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Eat That Frog",
+    "filename": "Eat That Frog.pdf",
+    "author": "Brian Tracy",
+    "pages": 113,
+    "size_mb": 0.32,
+    "lang": "English",
+    "chapter_count": 23
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-19",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-19",
+    "2026-08-19"
+   ],
+   "image": "pages/BK008.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/008_BK008_UNDATED-guess_2026-08-19.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-19",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-19",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-emotions"
+   ]
+  },
+  {
+   "id": "BK009",
+   "batch": "books",
+   "src_image": "book_covers/BK009.jpg",
+   "pdf": "books-files/Master Your Emotions - Thibaut Meurisse/Master Your Emotions - Thibaut Meurisse.pdf",
+   "date_set": "2026-08-19",
+   "manual_date": "2026-08-19",
+   "title": "Master Your Emotions",
+   "text": "Thibaut Meurisse's 29-chapter practical manual explaining how emotions are created, how body and thoughts influence feelings, and how to handle specific emotions like stress, procrastination, fear, and envy.\n\n• Why This Book & Introduction (p.5)\n• 1. How Your Survival Mechanism Affects Your Emotions (p.12)\n• 2. What Is the Ego (p.18)\n• 3. The Nature of Emotions (p.26)\n• 4. The Impact of Sleep on Your Mood (p.40)\n• 5. Using Your Body to Influence Your Emotions (p.43)\n• 6. Using Your Thoughts to Influence Your Emotions (p.47)\n• 7. Using Your Words to Influence Your Emotions (p.49)\n• 8. How Your Breathing Affects Your Emotions (p.52)\n• 9. How Your Environment Affects Your Emotions (p.54)\n... + 21 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Master Your Emotions - Thibaut Meurisse",
+    "filename": "Master Your Emotions - Thibaut Meurisse.pdf",
+    "author": "Thibaut Meurisse",
+    "pages": 175,
+    "size_mb": 2.55,
+    "lang": "English",
+    "chapter_count": 31
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-19",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-19",
+    "2026-08-19"
+   ],
+   "image": "pages/BK009.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/009_BK009_UNDATED-guess_2026-08-19.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-19",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-19",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-emotions"
+   ]
+  },
+  {
+   "id": "BK010",
+   "batch": "books",
+   "src_image": "book_covers/BK010.jpg",
+   "pdf": "books-files/Master Your Emotions - Eric Robertson/Master Your Emotions - Eric Robertson.pdf",
+   "date_set": "2026-07-30",
+   "manual_date": "2026-07-30",
+   "title": "Master Your Emotions (Emotional Intelligence)",
+   "text": "Eric Robertson's 10-part emotional intelligence guide breaking down how core emotions (happiness, sadness, fear, disgust, anger, trust, regret, surprise) shape decisions and how to regulate them.\n\n• Introduction — Emotions Do Not Have to Run Your Life (p.4)\n• Chapter 1: Emotional Map (p.7)\n• Chapter 2: The Dangers of Wild Emotions (p.22)\n• Chapter 3: Happiness (p.33)\n• Chapter 4: Sadness (p.44)\n• Chapter 5: Fear (p.54)\n• Chapter 6: Disgust (p.66)\n• Chapter 7: Anger (p.74)\n• Chapter 8: Trust (p.84)\n• Chapter 9: Regret (p.99)\n... + 2 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Master Your Emotions - Eric Robertson",
+    "filename": "Master Your Emotions - Eric Robertson.pdf",
+    "author": "Eric Robertson",
+    "pages": 112,
+    "size_mb": 0.49,
+    "lang": "English",
+    "chapter_count": 12
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-07-30",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-07-30",
+    "2026-07-30"
+   ],
+   "image": "pages/BK010.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/010_BK010_UNDATED-guess_2026-07-30.jpg",
+     "token": "(no date written)",
+     "date": "2026-07-30",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-07-30",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-emotions"
+   ]
+  },
+  {
+   "id": "BK011",
+   "batch": "books",
+   "src_image": "book_covers/BK011.jpg",
+   "pdf": "books-files/Build, Don't Talk (Penguin Full Book)/Build, Don't Talk (Penguin Full Book).pdf",
+   "date_set": "2026-05-28",
+   "manual_date": "2026-05-28",
+   "title": "Build, Don't Talk (Penguin Full Book)",
+   "text": "Full Penguin edition of Raj Shamani's 39-chapter practical playbook covering mindset, sales, negotiation, social media growth, public speaking, wealth creation, and life skills school missed.\n\n• Preface: Little Accomplishments (p.8)\n• 1. Our Education System Sucks! (p.10)\n• 2. You Suck—Admit It! (p.16)\n• 3. Jack of All Trades, Master of None (p.19)\n• 4. Like for Raj, Comment for Dubai (p.22)\n• 5. Useless Kid with BIG Dreams (p.24)\n• 6. How to Become Rich (p.26)\n• 7. Begging: The Ultimate Student Power (p.30)\n• 8. Be Ready to Look Stupid (p.32)\n• 9. Don't Focus on Your Goals (p.35)\n... + 30 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Build, Don't Talk (Penguin Full Book)",
+    "filename": "Build, Don't Talk (Penguin Full Book).pdf",
+    "author": "Raj Shamani",
+    "pages": 167,
+    "size_mb": 0.72,
+    "lang": "English",
+    "chapter_count": 40
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-05-28",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-05-28",
+    "2026-05-28"
+   ],
+   "image": "pages/BK011.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/011_BK011_UNDATED-guess_2026-05-28.jpg",
+     "token": "(no date written)",
+     "date": "2026-05-28",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-05-28",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-mindset",
+    "books-comm"
+   ]
+  },
+  {
+   "id": "BK012",
+   "batch": "books",
+   "src_image": "book_covers/BK012.jpg",
+   "pdf": "books-files/Build, Don't Talk (OceanofPDF Edition)/Build, Don't Talk (OceanofPDF Edition).pdf",
+   "date_set": "2026-05-28",
+   "manual_date": "2026-05-28",
+   "title": "Build, Don't Talk (OceanofPDF Edition)",
+   "text": "Clean 178-page full text edition of Raj Shamani's Build, Don't Talk with chapter-by-chapter breakdowns and end-of-chapter takeaways.\n\n• Preface: Little Accomplishments (p.8)\n• 1. Our Education System Sucks! (p.10)\n• 2. You Suck—Admit It! (p.16)\n• 3. Jack of All Trades, Master of None (p.20)\n• 4. Like for Raj, Comment for Dubai (p.23)\n• 5. Useless Kid with BIG Dreams (p.25)\n• 6. How to Become Rich (p.27)\n• 7. Begging: The Ultimate Student Power (p.31)\n• 8. Be Ready to Look Stupid (p.34)\n• 9. Don't Focus on Your Goals (p.37)\n... + 30 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Build, Don't Talk (OceanofPDF Edition)",
+    "filename": "Build, Don't Talk (OceanofPDF Edition).pdf",
+    "author": "Raj Shamani",
+    "pages": 178,
+    "size_mb": 1.07,
+    "lang": "English",
+    "chapter_count": 40
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-05-28",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-05-28",
+    "2026-05-28"
+   ],
+   "image": "pages/BK012.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/012_BK012_UNDATED-guess_2026-05-28.jpg",
+     "token": "(no date written)",
+     "date": "2026-05-28",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-05-28",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-mindset",
+    "books-comm"
+   ]
+  },
+  {
+   "id": "BK013",
+   "batch": "books",
+   "src_image": "book_covers/BK013.jpg",
+   "pdf": "books-files/Build, Don't Talk (Summary & Quiz Edition)/Build, Don't Talk (Summary & Quiz Edition).pdf",
+   "date_set": "2026-05-28",
+   "manual_date": "2026-05-28",
+   "title": "Build, Don't Talk (Summary & Quiz Edition)",
+   "text": "370-page Bookey structured study guide for Build, Don't Talk featuring section tables, key takeaways, and chapter Q&A quizzes for every one of the 39 chapters.\n\n• 1. Our Education System Sucks! (p.9)\n• 2. You Suck—Admit It! (p.15)\n• 3. Jack of All Trades, Master of None (p.20)\n• 4. Like for Raj, Comment for Dubai (p.22)\n• 5. Useless Kid with BIG Dreams (p.26)\n• 6. How to Become Rich (p.30)\n• 7. Begging: The Ultimate Student Power (p.33)\n• 8. Be Ready to Look Stupid (p.35)\n• 9. Don't Focus on Your Goals (p.38)\n• 10. Just Stop Overthinking (p.41)\n... + 29 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Build, Don't Talk (Summary & Quiz Edition)",
+    "filename": "Build, Don't Talk (Summary & Quiz Edition).pdf",
+    "author": "Raj Shamani (Bookey Study Guide)",
+    "pages": 370,
+    "size_mb": 3.17,
+    "lang": "English",
+    "chapter_count": 39
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-05-28",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-05-28",
+    "2026-05-28"
+   ],
+   "image": "pages/BK013.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/013_BK013_UNDATED-guess_2026-05-28.jpg",
+     "token": "(no date written)",
+     "date": "2026-05-28",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-05-28",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-mindset",
+    "books-comm"
+   ]
+  },
+  {
+   "id": "BK014",
+   "batch": "books",
+   "src_image": "book_covers/BK014.jpg",
+   "pdf": "books-files/Don't Shut Up - How To Talk So The World Listens/Don't Shut Up - How To Talk So The World Listens.pdf",
+   "date_set": "2026-10-14",
+   "manual_date": "2026-10-14",
+   "title": "Don't Shut Up: How To Talk So The World Listens",
+   "text": "A 23-chapter real-world communication toolkit covering college friendships, dating, handling insults, talking to parents, saying No, workplace branding, interviews, cold emails, and critical conversations.\n\n• 1. How to Make Friends in College (and Keep Them) (p.10)\n• 2. How to Ask Someone Out on a Date (p.28)\n• 3. What to Talk About on the First Date (p.38)\n• 4. How to Have Fun at Parties (Without Drinking) (p.45)\n• 5. Striking Up a Conversation with a Complete Stranger (p.50)\n• 6. How to Be Confident in Nervous Situations (p.60)\n• 7. How to Turn Around Embarrassing Moments (p.70)\n• 8. How to Respond to an Insult (p.79)\n• 9. How to Have Tough Conversations with Parents (p.94)\n• 10. How to Say No (p.109)\n... + 13 more chapters in HD Reader",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Don't Shut Up - How To Talk So The World Listens",
+    "filename": "Don't Shut Up - How To Talk So The World Listens.pdf",
+    "author": "Prakhar Gupta & Mudit Yadav",
+    "pages": 219,
+    "size_mb": 2.48,
+    "lang": "English",
+    "chapter_count": 23
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-10-14",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-10-14",
+    "2026-10-14"
+   ],
+   "image": "pages/BK014.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/014_BK014_UNDATED-guess_2026-10-14.jpg",
+     "token": "(no date written)",
+     "date": "2026-10-14",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-10-14",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-comm"
+   ]
+  },
+  {
+   "id": "BK015",
+   "batch": "books",
+   "src_image": "book_covers/BK015.jpg",
+   "pdf": "books-files/Rules & Principles From 7 Books (English)/Rules & Principles From 7 Books (English).pdf",
+   "date_set": "2026-08-17",
+   "manual_date": "2026-08-17",
+   "title": "Rules & Principles From 7 Books (English)",
+   "text": "138 distilled rules and real-life workplace/life examples organized across 7 major personal development and finance books.\n\n• 1. The 48 Laws of Power (48 Rules) (p.4)\n• 2. The Laws of Human Nature (18 Rules) (p.14)\n• 3. Eat That Frog (21 Rules) (p.18)\n• 4. The Power of Self-Discipline (12 Rules) (p.23)\n• 5. Master Your Emotions (10 Rules) (p.26)\n• 6. The Psychology of Money (20 Rules) (p.29)\n• 7. Rich Dad Poor Dad (9 Rules) (p.34)",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Rules & Principles From 7 Books (English)",
+    "filename": "Rules & Principles From 7 Books (English).pdf",
+    "author": "Personal Development Reference",
+    "pages": 36,
+    "size_mb": 0.27,
+    "lang": "English",
+    "chapter_count": 7
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-17",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-17",
+    "2026-08-17"
+   ],
+   "image": "pages/BK015.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/015_BK015_UNDATED-guess_2026-08-17.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-17",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-17",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-mindset",
+    "books-emotions"
+   ]
+  },
+  {
+   "id": "BK016",
+   "batch": "books",
+   "src_image": "book_covers/BK016.jpg",
+   "pdf": "books-files/7 किताबों के नियम और सिद्धांत (Hindi)/7 किताबों के नियम और सिद्धांत (Hindi).pdf",
+   "date_set": "2026-08-17",
+   "manual_date": "2026-08-17",
+   "title": "7 किताबों के नियम और सिद्धांत (Hindi Reference)",
+   "text": "7 प्रमुख पर्सनल डेवलपमेंट और फाइनेंस किताबों के 138 नियमों व सिद्धांतों का स्पष्ट हिंदी संकलन—प्रत्येक नियम के साथ एक वास्तविक जीवन उदाहरण।\n\n• 1. The 48 Laws of Power (48 नियम) (p.4)\n• 2. The Laws of Human Nature (18 नियम) (p.16)\n• 3. Eat That Frog (21 नियम) (p.21)\n• 4. आत्म-अनुशासन की शक्ति (12 नियम) (p.26)\n• 5. Master Your Emotions (10 नियम) (p.29)\n• 6. The Psychology of Money (20 नियम) (p.32)\n• 7. Rich Dad Poor Dad (9 नियम) (p.37)",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "7 किताबों के नियम और सिद्धांत (Hindi)",
+    "filename": "7 किताबों के नियम और सिद्धांत (Hindi).pdf",
+    "author": "Personal Development Reference (Hindi)",
+    "pages": 39,
+    "size_mb": 0.33,
+    "lang": "Hindi",
+    "chapter_count": 7
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-17",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-17",
+    "2026-08-17"
+   ],
+   "image": "pages/BK016.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/016_BK016_UNDATED-guess_2026-08-17.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-17",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-17",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-regional",
+    "books-mindset"
+   ]
+  },
+  {
+   "id": "BK017",
+   "batch": "books",
+   "src_image": "book_covers/BK017.jpg",
+   "pdf": "books-files/પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati)/પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati).pdf",
+   "date_set": "2026-08-17",
+   "manual_date": "2026-08-17",
+   "title": "પર્સનલ ડેવલપમેન્ટ રેફરન્સ (7 પુસ્તકો - Gujarati)",
+   "text": "7 મુખ્ય પર્સનલ ડેવલપમેન્ટ અને ફાઇનાન્સ પુસ્તકોના 138 સિદ્ધાંતોની સ્પષ્ટ ગુજરાતી માર્ગદર્શિકા — દરેક વિભાગ મુજબ સરળ સમજૂતી સાથે.\n\n• 1. પાવરના 48 નિયમો (The 48 Laws of Power) (p.4)\n• 2. માનવ સ્વભાવના નિયમો (The Laws of Human Nature) (p.11)\n• 3. ઈટ ધેટ ફ્રોગ (Eat That Frog) (p.14)\n• 4. સેલ્ફ-ડિસિપ્લિનની શક્તિ (Power of Self-Discipline) (p.17)\n• 5. તમારી લાગણીઓ પર કાબૂ મેળવો (Master Your Emotions) (p.19)\n• 6. પૈસાનું મનોવિજ્ઞાન (The Psychology of Money) (p.21)\n• 7. રિચ ડેડ પુઅર ડેડ (Rich Dad Poor Dad) (p.24)",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati)",
+    "filename": "પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati).pdf",
+    "author": "Personal Development Reference (Gujarati)",
+    "pages": 25,
+    "size_mb": 29.12,
+    "lang": "Gujarati",
+    "chapter_count": 7
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-17",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-17",
+    "2026-08-17"
+   ],
+   "image": "pages/BK017.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/017_BK017_UNDATED-guess_2026-08-17.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-17",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-17",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-regional",
+    "books-mindset"
+   ]
+  },
+  {
+   "id": "BK018",
+   "batch": "books",
+   "src_image": "book_covers/BK018.jpg",
+   "pdf": "books-files/The Ultimate Beginner's Freelancing Guide (2026 Edition)/The Ultimate Beginner's Freelancing Guide (2026 Edition).pdf",
+   "date_set": "2026-08-15",
+   "manual_date": "2026-08-15",
+   "title": "The Ultimate Beginner's Freelancing Guide (2026)",
+   "text": "21-page practical roadmap for starting freelancing in 2026—from choosing one skill and leveraging AI to getting your first client, pricing, and scaling over 1–5 years.\n\n• 1. Introduction & Curated Learning Resources (p.1)\n• 2. Why Freelancing Is Exploding & How AI Changes It (p.3)\n• 3. The Reality Check (Honest Timeline) (p.5)\n• 4. Step 1 & 2 — Pick One Skill & Find Real Demand (p.7)\n• 5. Step 3 & 4 — Portfolio Website & Pricing Strategy (p.10)\n• 6. Step 5 & 6 — Getting Clients & Personal Brand (p.13)\n• 7. 30-Day Blueprint, Systems, Retainers & 5-Year Roadmap (p.16)",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "The Ultimate Beginner's Freelancing Guide (2026 Edition)",
+    "filename": "The Ultimate Beginner's Freelancing Guide (2026 Edition).pdf",
+    "author": "Freelancing Playbook",
+    "pages": 21,
+    "size_mb": 0.31,
+    "lang": "English",
+    "chapter_count": 7
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-15",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-15",
+    "2026-08-15"
+   ],
+   "image": "pages/BK018.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/018_BK018_UNDATED-guess_2026-08-15.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-15",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-15",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-career"
+   ]
+  },
+  {
+   "id": "BK019",
+   "batch": "books",
+   "src_image": "book_covers/BK019.jpg",
+   "pdf": "books-files/Freelancing Resources - Saumya Singh/Freelancing Resources - Saumya Singh.pdf",
+   "date_set": "2026-08-15",
+   "manual_date": "2026-08-15",
+   "title": "Freelancing Resources & 5-Step Roadmap",
+   "text": "4-page crisp beginner reference covering 2026 skill tiers, best platforms, top 5 mistakes, and a 5-step launch checklist.\n\n• 1. High-Demand Freelancing Skills for 2026 (p.1)\n• 2. Best Freelancing Platforms & Practice Resources (p.2)\n• 3. Biggest Freelancing Mistakes (2026 Edition) (p.2)\n• 4. 5-Step Beginner Freelancing Roadmap (p.3)",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Freelancing Resources - Saumya Singh",
+    "filename": "Freelancing Resources - Saumya Singh.pdf",
+    "author": "Saumya Singh & Team",
+    "pages": 4,
+    "size_mb": 0.07,
+    "lang": "English",
+    "chapter_count": 4
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-15",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-15",
+    "2026-08-15"
+   ],
+   "image": "pages/BK019.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/019_BK019_UNDATED-guess_2026-08-15.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-15",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-15",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-career"
+   ]
+  },
+  {
+   "id": "BK020",
+   "batch": "books",
+   "src_image": "book_covers/BK020.jpg",
+   "pdf": "books-files/Ultimate Habit Tracker/Ultimate Habit Tracker.pdf",
+   "date_set": "2026-08-15",
+   "manual_date": "2026-08-15",
+   "title": "Ultimate Habit Tracker (Daily Productivity Sheet)",
+   "text": "1-page printable daily productivity & habit matrix tracking 31 days of core habits across 4+ weeks with Done/Not Done percentages.\n\n• 1. Daily Habit Matrix & Progress Tracker (p.1)",
+   "type": "notes",
+   "dates": [],
+   "book_meta": {
+    "folder": "Ultimate Habit Tracker",
+    "filename": "Ultimate Habit Tracker.pdf",
+    "author": "Productivity Template",
+    "pages": 1,
+    "size_mb": 0.11,
+    "lang": "English",
+    "chapter_count": 1
+   },
+   "review": {},
+   "dropped": false,
+   "date": "2026-08-15",
+   "kind": "you",
+   "conf": 1.0,
+   "range": [
+    "2026-08-15",
+    "2026-08-15"
+   ],
+   "image": "pages/BK020.jpg",
+   "video_t": null,
+   "vision": [],
+   "date_crops": [
+    {
+     "file": "date_crops/020_BK020_UNDATED-guess_2026-08-15.jpg",
+     "token": "(no date written)",
+     "date": "2026-08-15",
+     "index": "h"
+    }
+   ],
+   "resurface_on": "2027-08-15",
+   "star": false,
+   "note": "",
+   "cats": [
+    "books",
+    "books-emotions"
+   ]
+  }
+ ],
+ "brain": {
+  "anchors": [
+   {
+    "page": "D001",
+    "date": "2026-12-16"
+   },
+   {
+    "page": "D002",
+    "date": "2026-12-16"
+   },
+   {
+    "page": "D003",
+    "date": "2023-12-16"
+   },
+   {
+    "page": "D004",
+    "date": "2022-12-16"
+   },
+   {
+    "page": "D005",
+    "date": "2024-12-16"
+   },
+   {
+    "page": "D006",
+    "date": "2025-11-02"
+   },
+   {
+    "page": "D007",
+    "date": "2021-11-02"
+   },
+   {
+    "page": "D008",
+    "date": "2025-06-19"
+   },
+   {
+    "page": "D009",
+    "date": "2022-06-19"
+   },
+   {
+    "page": "D010",
+    "date": "2024-01-03"
+   },
+   {
+    "page": "D011",
+    "date": "2021-01-03"
+   },
+   {
+    "page": "D012",
+    "date": "2022-01-03"
+   },
+   {
+    "page": "D013",
+    "date": "2021-02-18"
+   },
+   {
+    "page": "D014",
+    "date": "2025-02-18"
+   },
+   {
+    "page": "D015",
+    "date": "2026-02-18"
+   },
+   {
+    "page": "D016",
+    "date": "2025-04-21"
+   },
+   {
+    "page": "D017",
+    "date": "2026-04-21"
+   },
+   {
+    "page": "D018",
+    "date": "2021-07-02"
+   },
+   {
+    "page": "D019",
+    "date": "2025-07-02"
+   },
+   {
+    "page": "D020",
+    "date": "2022-03-10"
+   },
+   {
+    "page": "D021",
+    "date": "2025-03-10"
+   },
+   {
+    "page": "D022",
+    "date": "2021-03-10"
+   },
+   {
+    "page": "D023",
+    "date": "2021-10-10"
+   },
+   {
+    "page": "D024",
+    "date": "2025-10-10"
+   },
+   {
+    "page": "D025",
+    "date": "2023-10-21"
+   },
+   {
+    "page": "D026",
+    "date": "2021-10-21"
+   },
+   {
+    "page": "D027",
+    "date": "2021-09-15"
+   },
+   {
+    "page": "D028",
+    "date": "2021-09-02"
+   },
+   {
+    "page": "D029",
+    "date": "2023-04-24"
+   },
+   {
+    "page": "D030",
+    "date": "2026-07-27"
+   },
+   {
+    "page": "D031",
+    "date": "2025-10-18"
+   },
+   {
+    "page": "D032",
+    "date": "2024-07-10"
+   },
+   {
+    "page": "D033",
+    "date": "2026-03-23"
+   },
+   {
+    "page": "D034",
+    "date": "2026-01-31"
+   },
+   {
+    "page": "D035",
+    "date": "2025-01-21"
+   }
+  ],
+  "written_dates": [
+   "2021-01-03",
+   "2021-02-18",
+   "2021-03-10",
+   "2021-07-02",
+   "2021-09-02",
+   "2021-09-15",
+   "2021-10-10",
+   "2021-10-21",
+   "2021-11-02",
+   "2022-01-03",
+   "2022-03-10",
+   "2022-06-19",
+   "2022-12-16",
+   "2023-04-24",
+   "2023-10-21",
+   "2023-12-16",
+   "2024-01-03",
+   "2024-07-10",
+   "2024-12-16",
+   "2025-01-21",
+   "2025-02-18",
+   "2025-03-10",
+   "2025-04-21",
+   "2025-06-19",
+   "2025-07-02",
+   "2025-10-10",
+   "2025-10-18",
+   "2025-11-02",
+   "2026-01-31",
+   "2026-02-18",
+   "2026-03-23",
+   "2026-04-21",
+   "2026-07-27",
+   "2026-12-16"
+  ],
+  "order": "forward (each new spread is later than the last)",
+  "gaps_days": [
+   46,
+   20,
+   114,
+   62,
+   13,
+   25,
+   11,
+   12,
+   62,
+   66,
+   101,
+   180,
+   129,
+   180,
+   56,
+   18,
+   189,
+   159,
+   36,
+   28,
+   20,
+   42,
+   59,
+   13,
+   100,
+   8,
+   15,
+   90,
+   18,
+   33,
+   29,
+   97,
+   142
+  ],
+  "median_gap_days": 46,
+  "expected_vs_actual": [
+   {
+    "after": "2021-01-03",
+    "next_written": "2021-02-18",
+    "gap_days": 46,
+    "predicted": "2021-02-18"
+   },
+   {
+    "after": "2021-02-18",
+    "next_written": "2021-03-10",
+    "gap_days": 20,
+    "predicted": "2021-04-05"
+   },
+   {
+    "after": "2021-03-10",
+    "next_written": "2021-07-02",
+    "gap_days": 114,
+    "predicted": "2021-04-25"
+   },
+   {
+    "after": "2021-07-02",
+    "next_written": "2021-09-02",
+    "gap_days": 62,
+    "predicted": "2021-08-17"
+   },
+   {
+    "after": "2021-09-02",
+    "next_written": "2021-09-15",
+    "gap_days": 13,
+    "predicted": "2021-10-18"
+   },
+   {
+    "after": "2021-09-15",
+    "next_written": "2021-10-10",
+    "gap_days": 25,
+    "predicted": "2021-10-31"
+   },
+   {
+    "after": "2021-10-10",
+    "next_written": "2021-10-21",
+    "gap_days": 11,
+    "predicted": "2021-11-25"
+   },
+   {
+    "after": "2021-10-21",
+    "next_written": "2021-11-02",
+    "gap_days": 12,
+    "predicted": "2021-12-06"
+   },
+   {
+    "after": "2021-11-02",
+    "next_written": "2022-01-03",
+    "gap_days": 62,
+    "predicted": "2021-12-18"
+   },
+   {
+    "after": "2022-01-03",
+    "next_written": "2022-03-10",
+    "gap_days": 66,
+    "predicted": "2022-02-18"
+   },
+   {
+    "after": "2022-03-10",
+    "next_written": "2022-06-19",
+    "gap_days": 101,
+    "predicted": "2022-04-25"
+   },
+   {
+    "after": "2022-06-19",
+    "next_written": "2022-12-16",
+    "gap_days": 180,
+    "predicted": "2022-08-04"
+   },
+   {
+    "after": "2022-12-16",
+    "next_written": "2023-04-24",
+    "gap_days": 129,
+    "predicted": "2023-01-31"
+   },
+   {
+    "after": "2023-04-24",
+    "next_written": "2023-10-21",
+    "gap_days": 180,
+    "predicted": "2023-06-09"
+   },
+   {
+    "after": "2023-10-21",
+    "next_written": "2023-12-16",
+    "gap_days": 56,
+    "predicted": "2023-12-06"
+   },
+   {
+    "after": "2023-12-16",
+    "next_written": "2024-01-03",
+    "gap_days": 18,
+    "predicted": "2024-01-31"
+   },
+   {
+    "after": "2024-01-03",
+    "next_written": "2024-07-10",
+    "gap_days": 189,
+    "predicted": "2024-02-18"
+   },
+   {
+    "after": "2024-07-10",
+    "next_written": "2024-12-16",
+    "gap_days": 159,
+    "predicted": "2024-08-25"
+   },
+   {
+    "after": "2024-12-16",
+    "next_written": "2025-01-21",
+    "gap_days": 36,
+    "predicted": "2025-01-31"
+   },
+   {
+    "after": "2025-01-21",
+    "next_written": "2025-02-18",
+    "gap_days": 28,
+    "predicted": "2025-03-08"
+   },
+   {
+    "after": "2025-02-18",
+    "next_written": "2025-03-10",
+    "gap_days": 20,
+    "predicted": "2025-04-05"
+   },
+   {
+    "after": "2025-03-10",
+    "next_written": "2025-04-21",
+    "gap_days": 42,
+    "predicted": "2025-04-25"
+   },
+   {
+    "after": "2025-04-21",
+    "next_written": "2025-06-19",
+    "gap_days": 59,
+    "predicted": "2025-06-06"
+   },
+   {
+    "after": "2025-06-19",
+    "next_written": "2025-07-02",
+    "gap_days": 13,
+    "predicted": "2025-08-04"
+   },
+   {
+    "after": "2025-07-02",
+    "next_written": "2025-10-10",
+    "gap_days": 100,
+    "predicted": "2025-08-17"
+   },
+   {
+    "after": "2025-10-10",
+    "next_written": "2025-10-18",
+    "gap_days": 8,
+    "predicted": "2025-11-25"
+   },
+   {
+    "after": "2025-10-18",
+    "next_written": "2025-11-02",
+    "gap_days": 15,
+    "predicted": "2025-12-03"
+   },
+   {
+    "after": "2025-11-02",
+    "next_written": "2026-01-31",
+    "gap_days": 90,
+    "predicted": "2025-12-18"
+   },
+   {
+    "after": "2026-01-31",
+    "next_written": "2026-02-18",
+    "gap_days": 18,
+    "predicted": "2026-03-18"
+   },
+   {
+    "after": "2026-02-18",
+    "next_written": "2026-03-23",
+    "gap_days": 33,
+    "predicted": "2026-04-05"
+   },
+   {
+    "after": "2026-03-23",
+    "next_written": "2026-04-21",
+    "gap_days": 29,
+    "predicted": "2026-05-08"
+   },
+   {
+    "after": "2026-04-21",
+    "next_written": "2026-07-27",
+    "gap_days": 97,
+    "predicted": "2026-06-06"
+   },
+   {
+    "after": "2026-07-27",
+    "next_written": "2026-12-16",
+    "gap_days": 142,
+    "predicted": "2026-09-11"
+   }
+  ],
+  "next_expected_date": "2027-01-31",
+  "next_date_window": [
+   "2026-12-16",
+   "2027-06-23"
+  ],
+  "rules": [
+   "Dates only move forward through the notebook. A reading that goes backwards is flagged, not trusted.",
+   "Undated pages inherit the last written date (continuation) with a range up to the next written date.",
+   "Year defaults to the last year seen (2025) when a date like '4 Nov' has no year.",
+   "A date you confirm or correct becomes a hard anchor and re-dates the undated pages around it."
+  ],
+  "anomalies": []
+ },
+ "batches": {},
+ "blank_pages": []
+}

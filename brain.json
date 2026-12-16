@@ -1,0 +1,429 @@
+{
+ "anchors": [
+  {
+   "page": "D001",
+   "date": "2026-12-16"
+  },
+  {
+   "page": "D002",
+   "date": "2026-12-16"
+  },
+  {
+   "page": "D003",
+   "date": "2023-12-16"
+  },
+  {
+   "page": "D004",
+   "date": "2022-12-16"
+  },
+  {
+   "page": "D005",
+   "date": "2024-12-16"
+  },
+  {
+   "page": "D006",
+   "date": "2025-11-02"
+  },
+  {
+   "page": "D007",
+   "date": "2021-11-02"
+  },
+  {
+   "page": "D008",
+   "date": "2025-06-19"
+  },
+  {
+   "page": "D009",
+   "date": "2022-06-19"
+  },
+  {
+   "page": "D010",
+   "date": "2024-01-03"
+  },
+  {
+   "page": "D011",
+   "date": "2021-01-03"
+  },
+  {
+   "page": "D012",
+   "date": "2022-01-03"
+  },
+  {
+   "page": "D013",
+   "date": "2021-02-18"
+  },
+  {
+   "page": "D014",
+   "date": "2025-02-18"
+  },
+  {
+   "page": "D015",
+   "date": "2026-02-18"
+  },
+  {
+   "page": "D016",
+   "date": "2025-04-21"
+  },
+  {
+   "page": "D017",
+   "date": "2026-04-21"
+  },
+  {
+   "page": "D018",
+   "date": "2021-07-02"
+  },
+  {
+   "page": "D019",
+   "date": "2025-07-02"
+  },
+  {
+   "page": "D020",
+   "date": "2022-03-10"
+  },
+  {
+   "page": "D021",
+   "date": "2025-03-10"
+  },
+  {
+   "page": "D022",
+   "date": "2021-03-10"
+  },
+  {
+   "page": "D023",
+   "date": "2021-10-10"
+  },
+  {
+   "page": "D024",
+   "date": "2025-10-10"
+  },
+  {
+   "page": "D025",
+   "date": "2023-10-21"
+  },
+  {
+   "page": "D026",
+   "date": "2021-10-21"
+  },
+  {
+   "page": "D027",
+   "date": "2021-09-15"
+  },
+  {
+   "page": "D028",
+   "date": "2021-09-02"
+  },
+  {
+   "page": "D029",
+   "date": "2023-04-24"
+  },
+  {
+   "page": "D030",
+   "date": "2026-07-27"
+  },
+  {
+   "page": "D031",
+   "date": "2025-10-18"
+  },
+  {
+   "page": "D032",
+   "date": "2024-07-10"
+  },
+  {
+   "page": "D033",
+   "date": "2026-03-23"
+  },
+  {
+   "page": "D034",
+   "date": "2026-01-31"
+  },
+  {
+   "page": "D035",
+   "date": "2025-01-21"
+  }
+ ],
+ "written_dates": [
+  "2021-01-03",
+  "2021-02-18",
+  "2021-03-10",
+  "2021-07-02",
+  "2021-09-02",
+  "2021-09-15",
+  "2021-10-10",
+  "2021-10-21",
+  "2021-11-02",
+  "2022-01-03",
+  "2022-03-10",
+  "2022-06-19",
+  "2022-12-16",
+  "2023-04-24",
+  "2023-10-21",
+  "2023-12-16",
+  "2024-01-03",
+  "2024-07-10",
+  "2024-12-16",
+  "2025-01-21",
+  "2025-02-18",
+  "2025-03-10",
+  "2025-04-21",
+  "2025-06-19",
+  "2025-07-02",
+  "2025-10-10",
+  "2025-10-18",
+  "2025-11-02",
+  "2026-01-31",
+  "2026-02-18",
+  "2026-03-23",
+  "2026-04-21",
+  "2026-07-27",
+  "2026-12-16"
+ ],
+ "order": "forward (each new spread is later than the last)",
+ "gaps_days": [
+  46,
+  20,
+  114,
+  62,
+  13,
+  25,
+  11,
+  12,
+  62,
+  66,
+  101,
+  180,
+  129,
+  180,
+  56,
+  18,
+  189,
+  159,
+  36,
+  28,
+  20,
+  42,
+  59,
+  13,
+  100,
+  8,
+  15,
+  90,
+  18,
+  33,
+  29,
+  97,
+  142
+ ],
+ "median_gap_days": 46,
+ "expected_vs_actual": [
+  {
+   "after": "2021-01-03",
+   "next_written": "2021-02-18",
+   "gap_days": 46,
+   "predicted": "2021-02-18"
+  },
+  {
+   "after": "2021-02-18",
+   "next_written": "2021-03-10",
+   "gap_days": 20,
+   "predicted": "2021-04-05"
+  },
+  {
+   "after": "2021-03-10",
+   "next_written": "2021-07-02",
+   "gap_days": 114,
+   "predicted": "2021-04-25"
+  },
+  {
+   "after": "2021-07-02",
+   "next_written": "2021-09-02",
+   "gap_days": 62,
+   "predicted": "2021-08-17"
+  },
+  {
+   "after": "2021-09-02",
+   "next_written": "2021-09-15",
+   "gap_days": 13,
+   "predicted": "2021-10-18"
+  },
+  {
+   "after": "2021-09-15",
+   "next_written": "2021-10-10",
+   "gap_days": 25,
+   "predicted": "2021-10-31"
+  },
+  {
+   "after": "2021-10-10",
+   "next_written": "2021-10-21",
+   "gap_days": 11,
+   "predicted": "2021-11-25"
+  },
+  {
+   "after": "2021-10-21",
+   "next_written": "2021-11-02",
+   "gap_days": 12,
+   "predicted": "2021-12-06"
+  },
+  {
+   "after": "2021-11-02",
+   "next_written": "2022-01-03",
+   "gap_days": 62,
+   "predicted": "2021-12-18"
+  },
+  {
+   "after": "2022-01-03",
+   "next_written": "2022-03-10",
+   "gap_days": 66,
+   "predicted": "2022-02-18"
+  },
+  {
+   "after": "2022-03-10",
+   "next_written": "2022-06-19",
+   "gap_days": 101,
+   "predicted": "2022-04-25"
+  },
+  {
+   "after": "2022-06-19",
+   "next_written": "2022-12-16",
+   "gap_days": 180,
+   "predicted": "2022-08-04"
+  },
+  {
+   "after": "2022-12-16",
+   "next_written": "2023-04-24",
+   "gap_days": 129,
+   "predicted": "2023-01-31"
+  },
+  {
+   "after": "2023-04-24",
+   "next_written": "2023-10-21",
+   "gap_days": 180,
+   "predicted": "2023-06-09"
+  },
+  {
+   "after": "2023-10-21",
+   "next_written": "2023-12-16",
+   "gap_days": 56,
+   "predicted": "2023-12-06"
+  },
+  {
+   "after": "2023-12-16",
+   "next_written": "2024-01-03",
+   "gap_days": 18,
+   "predicted": "2024-01-31"
+  },
+  {
+   "after": "2024-01-03",
+   "next_written": "2024-07-10",
+   "gap_days": 189,
+   "predicted": "2024-02-18"
+  },
+  {
+   "after": "2024-07-10",
+   "next_written": "2024-12-16",
+   "gap_days": 159,
+   "predicted": "2024-08-25"
+  },
+  {
+   "after": "2024-12-16",
+   "next_written": "2025-01-21",
+   "gap_days": 36,
+   "predicted": "2025-01-31"
+  },
+  {
+   "after": "2025-01-21",
+   "next_written": "2025-02-18",
+   "gap_days": 28,
+   "predicted": "2025-03-08"
+  },
+  {
+   "after": "2025-02-18",
+   "next_written": "2025-03-10",
+   "gap_days": 20,
+   "predicted": "2025-04-05"
+  },
+  {
+   "after": "2025-03-10",
+   "next_written": "2025-04-21",
+   "gap_days": 42,
+   "predicted": "2025-04-25"
+  },
+  {
+   "after": "2025-04-21",
+   "next_written": "2025-06-19",
+   "gap_days": 59,
+   "predicted": "2025-06-06"
+  },
+  {
+   "after": "2025-06-19",
+   "next_written": "2025-07-02",
+   "gap_days": 13,
+   "predicted": "2025-08-04"
+  },
+  {
+   "after": "2025-07-02",
+   "next_written": "2025-10-10",
+   "gap_days": 100,
+   "predicted": "2025-08-17"
+  },
+  {
+   "after": "2025-10-10",
+   "next_written": "2025-10-18",
+   "gap_days": 8,
+   "predicted": "2025-11-25"
+  },
+  {
+   "after": "2025-10-18",
+   "next_written": "2025-11-02",
+   "gap_days": 15,
+   "predicted": "2025-12-03"
+  },
+  {
+   "after": "2025-11-02",
+   "next_written": "2026-01-31",
+   "gap_days": 90,
+   "predicted": "2025-12-18"
+  },
+  {
+   "after": "2026-01-31",
+   "next_written": "2026-02-18",
+   "gap_days": 18,
+   "predicted": "2026-03-18"
+  },
+  {
+   "after": "2026-02-18",
+   "next_written": "2026-03-23",
+   "gap_days": 33,
+   "predicted": "2026-04-05"
+  },
+  {
+   "after": "2026-03-23",
+   "next_written": "2026-04-21",
+   "gap_days": 29,
+   "predicted": "2026-05-08"
+  },
+  {
+   "after": "2026-04-21",
+   "next_written": "2026-07-27",
+   "gap_days": 97,
+   "predicted": "2026-06-06"
+  },
+  {
+   "after": "2026-07-27",
+   "next_written": "2026-12-16",
+   "gap_days": 142,
+   "predicted": "2026-09-11"
+  }
+ ],
+ "next_expected_date": "2027-01-31",
+ "next_date_window": [
+  "2026-12-16",
+  "2027-06-23"
+ ],
+ "rules": [
+  "Dates only move forward through the notebook. A reading that goes backwards is flagged, not trusted.",
+  "Undated pages inherit the last written date (continuation) with a range up to the next written date.",
+  "Year defaults to the last year seen (2025) when a date like '4 Nov' has no year.",
+  "A date you confirm or correct becomes a hard anchor and re-dates the undated pages around it."
+ ],
+ "anomalies": []
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The New Rules for Men (Hindi Version) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>The New Rules for Men (Hindi Version)</h1><div class="meta">MP Bookshelf · Esquire (Hindi Translation) · 252 pages · 3.33 MB · 11 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="The New Rules for Men (Hindi Version).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (11)</h2><a href="#ch-1" onclick="jumpPdf(3)"><span class="cn">अध्याय 1: विपरीत लिंग और रिश्ते (The Opposite Sex)</span><span class="cp">p.3</span></a>
+<a href="#ch-2" onclick="jumpPdf(23)"><span class="cn">अध्याय 2: मद्यपान और सामाजिक शिष्टाचार (Drinking)</span><span class="cp">p.23</span></a>
+<a href="#ch-3" onclick="jumpPdf(44)"><span class="cn">अध्याय 3: भोजन और रसोई (Food)</span><span class="cp">p.44</span></a>
+<a href="#ch-4" onclick="jumpPdf(103)"><span class="cn">अध्याय 4: कार्य और नेतृत्व (Working)</span><span class="cp">p.103</span></a>
+<a href="#ch-5" onclick="jumpPdf(127)"><span class="cn">अध्याय 5: यात्रा (Travel)</span><span class="cp">p.127</span></a>
+<a href="#ch-6" onclick="jumpPdf(153)"><span class="cn">अध्याय 6: पहनावा और शैली (Style)</span><span class="cp">p.153</span></a>
+<a href="#ch-7" onclick="jumpPdf(175)"><span class="cn">अध्याय 7: संचार और बातचीत (Communication)</span><span class="cp">p.175</span></a>
+<a href="#ch-8" onclick="jumpPdf(205)"><span class="cn">अध्याय 8: अवकाश और शौक (Leisure)</span><span class="cp">p.205</span></a>
+<a href="#ch-9" onclick="jumpPdf(217)"><span class="cn">अध्याय 9: साज-सज्जा और स्वच्छता (Grooming)</span><span class="cp">p.217</span></a>
+<a href="#ch-10" onclick="jumpPdf(229)"><span class="cn">अध्याय 10: स्वास्थ्य और तंदुरुस्ती (Health)</span><span class="cp">p.229</span></a>
+<a href="#ch-11" onclick="jumpPdf(238)"><span class="cn">अध्याय 11: घरेलू जीवन और परिवार (Domestic Life)</span><span class="cp">p.238</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="The New Rules for Men (Hindi Version).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>Esquire की 851 नियमों वाली पुस्तक का पूरा हिंदी संस्करण—हर नियम के साथ सरल व्याख्या, व्यावहारिक उदाहरण और मुख्य सीख।</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>अध्याय 1: विपरीत लिंग और रिश्ते (The Opposite Sex)</h3><button class="jbtn" type="button" onclick="jumpPdf(3)">Pages 3–22 · Open in PDF →</button></div><p class="csum">रिश्तों, डेटिंग और विवाह प्रस्ताव में दिखावे के बजाय सच्चाई, सहजता और भावनात्मक जुड़ाव को प्राथमिकता देने के नियम।</p><ul class=pts><li>सच्चे और व्यक्तिगत पल महंगे या नाटकीय दिखावे से अधिक यादगार होते हैं।</li><li>बहुत निजी बातें साझा करने से पहले रिश्ते में सहजता और विश्वास बनने दें।</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>अध्याय 2: मद्यपान और सामाजिक शिष्टाचार (Drinking)</h3><button class="jbtn" type="button" onclick="jumpPdf(23)">Pages 23–43 · Open in PDF →</button></div><p class="csum">सामाजिक समारोहों में संयम, मेज़बानी की समझ और दूसरों के सामने शालीन व्यवहार बनाए रखने के सूत्र।</p><ul class=pts><li>किसी भी आयोजन में आत्म-नियंत्रण और विनम्रता बनाए रखें।</li><li>अतिथि सत्कार और बातचीत में सहज रहें।</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>अध्याय 3: भोजन और रसोई (Food)</h3><button class="jbtn" type="button" onclick="jumpPdf(44)">Pages 44–102 · Open in PDF →</button></div><p class="csum">ताज़ी सामग्री, स्वच्छता, एक भरोसेमंद नाश्ता तैयार करना और मेहमानों को प्रेमपूर्वक परोसने के व्यावहारिक नियम।</p><ul class=pts><li>अच्छे भोजन का आधार ताज़ी सामग्री और सरल तरीका है।</li><li>एक आसान और पौष्टिक नाश्ता हमेशा जल्दी बनाना सीखें।</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>अध्याय 4: कार्य और नेतृत्व (Working)</h3><button class="jbtn" type="button" onclick="jumpPdf(103)">Pages 103–126 · Open in PDF →</button></div><p class="csum">कार्यस्थल पर जिम्मेदारी, टीम का सहयोग, विनम्र नेतृत्व और स्वस्थ कार्य-जीवन संतुलन बनाने के नियम।</p><ul class=pts><li>सच्चा लीडर ज़रूरत के समय टीम के साथ खड़ा रहता है।</li><li>काम के प्रति समर्पण के साथ निजी जीवन का संतुलन भी ज़रूरी है।</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>अध्याय 5: यात्रा (Travel)</h3><button class="jbtn" type="button" onclick="jumpPdf(127)">Pages 127–152 · Open in PDF →</button></div><p class="csum">यात्रा की तैयारी, धैर्य, हल्का सामान और रास्ते में मिलने वाले हर व्यक्ति के प्रति सम्मानजनक व्यवहार।</p><ul class=pts><li>सफर से पहले ज़रूरी तैयारी पूरी रखें ताकि तनाव न हो।</li><li>सेवा कर्मचारियों के प्रति हमेशा विनम्र रहें।</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>अध्याय 6: पहनावा और शैली (Style)</h3><button class="jbtn" type="button" onclick="jumpPdf(153)">Pages 153–174 · Open in PDF →</button></div><p class="csum">अवसर के अनुसार साफ़-सुथरा पहनावा, सही फिटिंग और दिखावे के बिना आत्मविश्वास के नियम।</p><ul class=pts><li>महंगे ब्रांड से ज़्यादा कपड़े की सही फिटिंग और सफाई मायने रखती है।</li><li>अवसर के अनुकूल शालीन चुनाव करें।</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>अध्याय 7: संचार और बातचीत (Communication)</h3><button class="jbtn" type="button" onclick="jumpPdf(175)">Pages 175–204 · Open in PDF →</button></div><p class="csum">स्पष्ट बोलने, ध्यान से सुनने, बिना पूर्वधारणा के लोगों को समझने और कठिन संवाद संभालने के नियम।</p><ul class=pts><li>नाम या बाहरी रूप देखकर किसी के व्यक्तित्व का अनुमान न लगाएं।</li><li>कम और सटीक बोलें तथा दूसरों की बात ध्यान से सुनें।</li></ul></article>
+<article class="card" id="ch-8"><div class="chead"><h3>अध्याय 8: अवकाश और शौक (Leisure)</h3><button class="jbtn" type="button" onclick="jumpPdf(205)">Pages 205–216 · Open in PDF →</button></div><p class="csum">खाली समय का सदुपयोग, पढ़ाई, संगीत और दोस्तों के साथ सार्थक समय बिताने के सूत्र।</p><ul class=pts><li>तनाव से बचने के लिए अपने शौक और आराम का समय सुरक्षित रखें।</li><li>डिजिटल स्क्रीन से दूर वास्तविक जीवन का आनंद लें।</li></ul></article>
+<article class="card" id="ch-9"><div class="chead"><h3>अध्याय 9: साज-सज्जा और स्वच्छता (Grooming)</h3><button class="jbtn" type="button" onclick="jumpPdf(217)">Pages 217–228 · Open in PDF →</button></div><p class="csum">दैनिक स्वच्छता, सादगी और आत्म-देखभाल के आसान नियम।</p><ul class=pts><li>नियमित साफ-सफाई सबसे बड़ा आकर्षण है।</li><li>हल्का और संतुलित रखरखाव अपनाएं।</li></ul></article>
+<article class="card" id="ch-10"><div class="chead"><h3>अध्याय 10: स्वास्थ्य और तंदुरुस्ती (Health)</h3><button class="jbtn" type="button" onclick="jumpPdf(229)">Pages 229–237 · Open in PDF →</button></div><p class="csum">नियमित व्यायाम, संतुलित नींद और उम्र के साथ शारीरिक-मानसिक मजबूती बनाए रखने के सिद्धांत।</p><ul class=pts><li>लगातार छोटे स्वास्थ्य नियम बड़े बदलाव लाते हैं।</li><li>नींद और शरीर के संकेतों को नज़रअंदाज़ न करें।</li></ul></article>
+<article class="card" id="ch-11"><div class="chead"><h3>अध्याय 11: घरेलू जीवन और परिवार (Domestic Life)</h3><button class="jbtn" type="button" onclick="jumpPdf(238)">Pages 238–252 · Open in PDF →</button></div><p class="csum">परिवार, जीवनसाथी और बच्चों के साथ पूरा ध्यान देकर समय बिताने और छोटे-छोटे स्नेहपूर्ण कार्यों के नियम।</p><ul class=pts><li>बच्चों को कहानी सुनाते या परिवार के साथ बैठते समय फोन दूर रखें।</li><li>मजबूत रिश्ते रोज़ के छोटे देखभाल भरे कार्यों से बनते हैं।</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "The New Rules for Men (Hindi Version).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

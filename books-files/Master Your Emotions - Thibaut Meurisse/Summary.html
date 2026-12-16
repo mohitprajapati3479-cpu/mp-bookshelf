@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Master Your Emotions — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>Master Your Emotions</h1><div class="meta">MP Bookshelf · Thibaut Meurisse · 175 pages · 2.55 MB · 31 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="Master Your Emotions - Thibaut Meurisse.pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (31)</h2><a href="#ch-1" onclick="jumpPdf(5)"><span class="cn">Why This Book &amp; Introduction</span><span class="cp">p.5</span></a>
+<a href="#ch-2" onclick="jumpPdf(12)"><span class="cn">1. How Your Survival Mechanism Affects Your Emotions</span><span class="cp">p.12</span></a>
+<a href="#ch-3" onclick="jumpPdf(18)"><span class="cn">2. What Is the Ego</span><span class="cp">p.18</span></a>
+<a href="#ch-4" onclick="jumpPdf(26)"><span class="cn">3. The Nature of Emotions</span><span class="cp">p.26</span></a>
+<a href="#ch-5" onclick="jumpPdf(40)"><span class="cn">4. The Impact of Sleep on Your Mood</span><span class="cp">p.40</span></a>
+<a href="#ch-6" onclick="jumpPdf(43)"><span class="cn">5. Using Your Body to Influence Your Emotions</span><span class="cp">p.43</span></a>
+<a href="#ch-7" onclick="jumpPdf(47)"><span class="cn">6. Using Your Thoughts to Influence Your Emotions</span><span class="cp">p.47</span></a>
+<a href="#ch-8" onclick="jumpPdf(49)"><span class="cn">7. Using Your Words to Influence Your Emotions</span><span class="cp">p.49</span></a>
+<a href="#ch-9" onclick="jumpPdf(52)"><span class="cn">8. How Your Breathing Affects Your Emotions</span><span class="cp">p.52</span></a>
+<a href="#ch-10" onclick="jumpPdf(54)"><span class="cn">9. How Your Environment Affects Your Emotions</span><span class="cp">p.54</span></a>
+<a href="#ch-11" onclick="jumpPdf(55)"><span class="cn">10. How Music Affects Your Emotions</span><span class="cp">p.55</span></a>
+<a href="#ch-12" onclick="jumpPdf(60)"><span class="cn">11. How Emotions Are Formed</span><span class="cp">p.60</span></a>
+<a href="#ch-13" onclick="jumpPdf(66)"><span class="cn">12. Changing Your Interpretation</span><span class="cp">p.66</span></a>
+<a href="#ch-14" onclick="jumpPdf(71)"><span class="cn">13. Letting Go of Your Emotions</span><span class="cp">p.71</span></a>
+<a href="#ch-15" onclick="jumpPdf(77)"><span class="cn">14. Conditioning Your Mind for Positive Emotions</span><span class="cp">p.77</span></a>
+<a href="#ch-16" onclick="jumpPdf(87)"><span class="cn">15. Changing Emotions by Changing Behavior</span><span class="cp">p.87</span></a>
+<a href="#ch-17" onclick="jumpPdf(90)"><span class="cn">16. Changing Emotions by Changing Environment</span><span class="cp">p.90</span></a>
+<a href="#ch-18" onclick="jumpPdf(93)"><span class="cn">17. Short-Term &amp; Long-Term Solutions</span><span class="cp">p.93</span></a>
+<a href="#ch-19" onclick="jumpPdf(101)"><span class="cn">18. How Emotions Guide You</span><span class="cp">p.101</span></a>
+<a href="#ch-20" onclick="jumpPdf(105)"><span class="cn">19. Recording Your Emotions</span><span class="cp">p.105</span></a>
+<a href="#ch-21" onclick="jumpPdf(109)"><span class="cn">20. Not Being Good Enough</span><span class="cp">p.109</span></a>
+<a href="#ch-22" onclick="jumpPdf(119)"><span class="cn">21. Being Defensive</span><span class="cp">p.119</span></a>
+<a href="#ch-23" onclick="jumpPdf(122)"><span class="cn">22. Stress and Worry</span><span class="cp">p.122</span></a>
+<a href="#ch-24" onclick="jumpPdf(129)"><span class="cn">23. Caring What People Think</span><span class="cp">p.129</span></a>
+<a href="#ch-25" onclick="jumpPdf(135)"><span class="cn">24. Resentment</span><span class="cp">p.135</span></a>
+<a href="#ch-26" onclick="jumpPdf(142)"><span class="cn">25. Jealousy</span><span class="cp">p.142</span></a>
+<a href="#ch-27" onclick="jumpPdf(147)"><span class="cn">26. Depression (Non-Clinical Slumps)</span><span class="cp">p.147</span></a>
+<a href="#ch-28" onclick="jumpPdf(153)"><span class="cn">27. Fear / Discomfort</span><span class="cp">p.153</span></a>
+<a href="#ch-29" onclick="jumpPdf(157)"><span class="cn">28. Procrastination</span><span class="cp">p.157</span></a>
+<a href="#ch-30" onclick="jumpPdf(167)"><span class="cn">29. Lack of Motivation</span><span class="cp">p.167</span></a>
+<a href="#ch-31" onclick="jumpPdf(173)"><span class="cn">Conclusion</span><span class="cp">p.173</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="Master Your Emotions - Thibaut Meurisse.pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>Thibaut Meurisse&#x27;s 29-chapter practical manual explaining how emotions are created, how body and thoughts influence feelings, and how to handle specific emotions like stress, procrastination, fear, and envy.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>Why This Book &amp; Introduction</h3><button class="jbtn" type="button" onclick="jumpPdf(5)">Pages 5–10 · Open in PDF →</button></div><p class="csum">Explains why emotional mastery determines life quality: most people remain trapped in emotional loops because nobody taught them how emotions actually work.</p><ul class=pts><li>Emotions are temporary signals, not permanent identity.</li><li>Pick exercises that fit your current struggles and practice them.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>1. How Your Survival Mechanism Affects Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(12)">Pages 12–17 · Open in PDF →</button></div><p class="csum">Your brain evolved to detect danger and survive, not to make you happy—creating a built-in negativity bias even in safe modern life.</p><ul class=pts><li>Expecting danger is an ancient survival habit, not proof something is wrong.</li><li>Notice negativity bias before believing fearful thoughts.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>2. What Is the Ego</h3><button class="jbtn" type="button" onclick="jumpPdf(18)">Pages 18–25 · Open in PDF →</button></div><p class="csum">The ego is your constructed self-image that craves validation, compares endlessly, and gets hurt when your identity feels threatened.</p><ul class=pts><li>Separating your ego from feedback reduces defensiveness.</li><li>Letting go of the need to always be right brings immediate peace.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>3. The Nature of Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(26)">Pages 26–38 · Open in PDF →</button></div><p class="csum">Emotions naturally rise and fade like waves unless you keep feeding them by replaying stories in your mind.</p><ul class=pts><li>Do not expect constant happiness; aim for emotional awareness.</li><li>Stop replaying upsetting scenes to let feelings pass naturally.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>4. The Impact of Sleep on Your Mood</h3><button class="jbtn" type="button" onclick="jumpPdf(40)">Pages 40–42 · Open in PDF →</button></div><p class="csum">Lack of sleep magnifies anxiety, irritability, and poor decisions—sleep is the foundation of emotional stability.</p><ul class=pts><li>Fix sleep duration and consistency before diagnosing deep emotional crises.</li><li>Never make major emotional decisions while exhausted.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>5. Using Your Body to Influence Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(43)">Pages 43–46 · Open in PDF →</button></div><p class="csum">Posture, movement, and facial expressions send direct chemical signals to the brain—upright open posture lowers cortisol.</p><ul class=pts><li>Change physical posture and move your body to shift mood fast.</li><li>Exercise regularly as emotional maintenance.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>6. Using Your Thoughts to Influence Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(47)">Pages 47–48 · Open in PDF →</button></div><p class="csum">What you focus on consistently shapes how you feel—redirecting attention toward desired outcomes lowers anxiety.</p><ul class=pts><li>Observe thoughts instead of treating every thought as fact.</li><li>Use brief daily meditation to spot recurring thought loops.</li></ul></article>
+<article class="card" id="ch-8"><div class="chead"><h3>7. Using Your Words to Influence Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(49)">Pages 49–51 · Open in PDF →</button></div><p class="csum">Weak, hesitant words (&#x27;I&#x27;ll try&#x27;, &#x27;I wish&#x27;) reinforce helplessness, while clear, committed language boosts confidence.</p><ul class=pts><li>Replace soft victim language with intentional statements.</li><li>Notice how you describe setbacks to yourself.</li></ul></article>
+<article class="card" id="ch-9"><div class="chead"><h3>8. How Your Breathing Affects Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(52)">Pages 52–53 · Open in PDF →</button></div><p class="csum">Shallow chest breathing keeps the nervous system in fight-or-flight; slow, deep breathing restores calm within minutes.</p><ul class=pts><li>Practice slow deep belly breathing during acute stress.</li><li>Oxygenation boosts energy and emotional resilience.</li></ul></article>
+<article class="card" id="ch-10"><div class="chead"><h3>9. How Your Environment Affects Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(54)">Pages 54–54 · Open in PDF →</button></div><p class="csum">Cluttered spaces, toxic media, and negative people drain mood quietly; tidying your desk and curating inputs boosts clarity.</p><ul class=pts><li>Clean your physical workspace when feeling stuck or unmotivated.</li><li>Audit what media and people dominate your daily environment.</li></ul></article>
+<article class="card" id="ch-11"><div class="chead"><h3>10. How Music Affects Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(55)">Pages 55–57 · Open in PDF →</button></div><p class="csum">Music rapidly shifts emotional state—use uplifting or calming playlists deliberately to reset focus and energy.</p><ul class=pts><li>Build specific playlists for deep focus, workouts, and winding down.</li><li>Avoid marinating in sad music when trying to move on.</li></ul></article>
+<article class="card" id="ch-12"><div class="chead"><h3>11. How Emotions Are Formed</h3><button class="jbtn" type="button" onclick="jumpPdf(60)">Pages 60–65 · Open in PDF →</button></div><p class="csum">Emotions follow a formula: Interpretation + Identification + Repetition = Strong Emotion.</p><ul class=pts><li>Breaking any one of those three links weakens an unhelpful emotion.</li><li>Notice the instant you start identifying with a temporary feeling.</li></ul></article>
+<article class="card" id="ch-13"><div class="chead"><h3>12. Changing Your Interpretation</h3><button class="jbtn" type="button" onclick="jumpPdf(66)">Pages 66–70 · Open in PDF →</button></div><p class="csum">Events are neutral until you assign meaning. Asking &#x27;What else could this mean?&#x27; unlocks calmer, empowering reactions.</p><ul class=pts><li>Reframe setbacks as feedback or training rather than personal failure.</li><li>Challenge exaggerated worst-case stories.</li></ul></article>
+<article class="card" id="ch-14"><div class="chead"><h3>13. Letting Go of Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(71)">Pages 71–76 · Open in PDF →</button></div><p class="csum">Suppressing feelings builds pressure; acknowledging a feeling fully and consciously letting it pass releases trapped energy.</p><ul class=pts><li>Sit quietly with an emotion for 2 minutes without resisting or judging it.</li><li>Remind yourself: emotions are energy in motion, not permanent facts.</li></ul></article>
+<article class="card" id="ch-15"><div class="chead"><h3>14. Conditioning Your Mind for Positive Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(77)">Pages 77–86 · Open in PDF →</button></div><p class="csum">Daily gratitude, visualization, and intentional celebration train your brain to notice positive opportunities automatically.</p><ul class=pts><li>Write 3 specific things you appreciate daily.</li><li>Condition optimism through deliberate repetition.</li></ul></article>
+<article class="card" id="ch-16"><div class="chead"><h3>15. Changing Emotions by Changing Behavior</h3><button class="jbtn" type="button" onclick="jumpPdf(87)">Pages 87–89 · Open in PDF →</button></div><p class="csum">Do not wait to feel confident before acting—taking small purposeful action generates the confidence and momentum afterward.</p><ul class=pts><li>Ask: &#x27;What concrete action can I take right now?&#x27;</li><li>Behavior and emotion reinforce each other both ways.</li></ul></article>
+<article class="card" id="ch-17"><div class="chead"><h3>16. Changing Emotions by Changing Environment</h3><button class="jbtn" type="button" onclick="jumpPdf(90)">Pages 90–92 · Open in PDF →</button></div><p class="csum">Remove recurring triggers instead of relying on endless willpower to endure bad situations.</p><ul class=pts><li>Step out of toxic environments or habits that repeatedly drain peace.</li><li>Design rooms and routines that make calm habits automatic.</li></ul></article>
+<article class="card" id="ch-18"><div class="chead"><h3>17. Short-Term &amp; Long-Term Solutions</h3><button class="jbtn" type="button" onclick="jumpPdf(93)">Pages 93–98 · Open in PDF →</button></div><p class="csum">Distinguishes fast state-changers (breathing, walking, distraction) from deep long-term fixes (habits, beliefs, environment redesign).</p><ul class=pts><li>Use short-term resets in acute moments, then fix root causes long-term.</li><li>Stop numbing emotions with junk distractions.</li></ul></article>
+<article class="card" id="ch-19"><div class="chead"><h3>18. How Emotions Guide You</h3><button class="jbtn" type="button" onclick="jumpPdf(101)">Pages 101–104 · Open in PDF →</button></div><p class="csum">Persistent negative emotions act like dashboard warning lights telling you a boundary, habit, or career path needs change.</p><ul class=pts><li>Listen early when a quiet gut feeling repeats.</li><li>Ignore signals long enough and they turn into burnout.</li></ul></article>
+<article class="card" id="ch-20"><div class="chead"><h3>19. Recording Your Emotions</h3><button class="jbtn" type="button" onclick="jumpPdf(105)">Pages 105–108 · Open in PDF →</button></div><p class="csum">Track your daily emotional patterns for 7 days to spot hidden triggers, energy dips, and recurring thoughts.</p><ul class=pts><li>Journaling feelings reduces their intensity immediately.</li><li>Data reveals patterns you miss in the moment.</li></ul></article>
+<article class="card" id="ch-21"><div class="chead"><h3>20. Not Being Good Enough</h3><button class="jbtn" type="button" onclick="jumpPdf(109)">Pages 109–118 · Open in PDF →</button></div><p class="csum">Even top achievers feel impostor syndrome; feeling &#x27;not enough&#x27; stems from comparing your behind-the-scenes to others&#x27; highlight reels.</p><ul class=pts><li>Accept imperfection while continuing to grow.</li><li>Measure progress against your own past, not everyone else.</li></ul></article>
+<article class="card" id="ch-22"><div class="chead"><h3>21. Being Defensive</h3><button class="jbtn" type="button" onclick="jumpPdf(119)">Pages 119–121 · Open in PDF →</button></div><p class="csum">Defensiveness protects a fragile ego terrified of being wrong—staying curious about criticism turns attacks into free coaching.</p><ul class=pts><li>Pause before justifying yourself.</li><li>Separate useful truth from delivery tone.</li></ul></article>
+<article class="card" id="ch-23"><div class="chead"><h3>22. Stress and Worry</h3><button class="jbtn" type="button" onclick="jumpPdf(122)">Pages 122–128 · Open in PDF →</button></div><p class="csum">Situations themselves are not stressful—your interpretation that you cannot handle them creates stress. Focus only on actions inside your control.</p><ul class=pts><li>Write down your worst worry, then list concrete actions you can take today.</li><li>Drop hypothetical worries you cannot act on.</li></ul></article>
+<article class="card" id="ch-24"><div class="chead"><h3>23. Caring What People Think</h3><button class="jbtn" type="button" onclick="jumpPdf(129)">Pages 129–134 · Open in PDF →</button></div><p class="csum">People spend far less time judging you than you imagine—most are absorbed in their own insecurities.</p><ul class=pts><li>Live by your values rather than seeking universal approval.</li><li>Another person&#x27;s opinion cannot harm you unless you adopt it.</li></ul></article>
+<article class="card" id="ch-25"><div class="chead"><h3>24. Resentment</h3><button class="jbtn" type="button" onclick="jumpPdf(135)">Pages 135–141 · Open in PDF →</button></div><p class="csum">Holding resentment punishes you while the other person moves on. Forgiveness frees your own energy, even without reconciliation.</p><ul class=pts><li>Drop unrealistic expectations that others owed you different behavior.</li><li>Focus on your peace rather than replaying old injustices.</li></ul></article>
+<article class="card" id="ch-26"><div class="chead"><h3>25. Jealousy</h3><button class="jbtn" type="button" onclick="jumpPdf(142)">Pages 142–146 · Open in PDF →</button></div><p class="csum">Jealousy signals what you secretly desire—turn envy into inspiration by studying how others achieved what you want.</p><ul class=pts><li>Replace scarcity thinking with curiosity and learning.</li><li>Appreciate your own unique strengths and timeline.</li></ul></article>
+<article class="card" id="ch-27"><div class="chead"><h3>26. Depression (Non-Clinical Slumps)</h3><button class="jbtn" type="button" onclick="jumpPdf(147)">Pages 147–152 · Open in PDF →</button></div><p class="csum">Addresses hopeless slumps caused by feeling stuck: reconnect with small daily wins, movement, sunlight, and hopeful direction.</p><ul class=pts><li>Rebuild momentum through tiny achievable daily commitments.</li><li>Seek professional support whenever symptoms are severe or persistent.</li></ul></article>
+<article class="card" id="ch-28"><div class="chead"><h3>27. Fear / Discomfort</h3><button class="jbtn" type="button" onclick="jumpPdf(153)">Pages 153–156 · Open in PDF →</button></div><p class="csum">Growth always lies slightly outside comfort—your brain flags anything unfamiliar as risk, even positive change.</p><ul class=pts><li>Take small daily steps outside your comfort zone.</li><li>Fear shrinks as soon as you begin acting.</li></ul></article>
+<article class="card" id="ch-29"><div class="chead"><h3>28. Procrastination</h3><button class="jbtn" type="button" onclick="jumpPdf(157)">Pages 157–166 · Open in PDF →</button></div><p class="csum">Procrastination is an emotion-regulation problem, not laziness—we delay tasks that feel boring, overwhelming, or threatening to ego.</p><ul class=pts><li>Shrink the first step down to 5 minutes to bypass emotional resistance.</li><li>Identify which feeling (fear of failure vs boredom) is blocking you.</li></ul></article>
+<article class="card" id="ch-30"><div class="chead"><h3>29. Lack of Motivation</h3><button class="jbtn" type="button" onclick="jumpPdf(167)">Pages 167–172 · Open in PDF →</button></div><p class="csum">Low motivation usually means you lack a compelling vision or clear next step—action creates motivation more reliably than waiting.</p><ul class=pts><li>Reconnect daily tasks to a meaningful personal goal.</li><li>Take one tiny action first and let motivation catch up.</li></ul></article>
+<article class="card" id="ch-31"><div class="chead"><h3>Conclusion</h3><button class="jbtn" type="button" onclick="jumpPdf(173)">Pages 173–175 · Open in PDF →</button></div><p class="csum">Summarizes emotional mastery as a lifelong skill: negative emotions will still visit, but you can shorten their stay and learn from every wave.</p><ul class=pts><li>Apply one tool per week instead of trying everything at once.</li><li>The quality of your emotions defines the quality of your life.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "Master Your Emotions - Thibaut Meurisse.pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

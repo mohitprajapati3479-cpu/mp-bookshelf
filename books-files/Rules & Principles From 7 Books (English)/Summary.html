@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rules &amp; Principles From 7 Books (English) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>Rules &amp; Principles From 7 Books (English)</h1><div class="meta">MP Bookshelf · Personal Development Reference · 36 pages · 0.27 MB · 7 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="Rules &amp; Principles From 7 Books (English).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (7)</h2><a href="#ch-1" onclick="jumpPdf(4)"><span class="cn">1. The 48 Laws of Power (48 Rules)</span><span class="cp">p.4</span></a>
+<a href="#ch-2" onclick="jumpPdf(14)"><span class="cn">2. The Laws of Human Nature (18 Rules)</span><span class="cp">p.14</span></a>
+<a href="#ch-3" onclick="jumpPdf(18)"><span class="cn">3. Eat That Frog (21 Rules)</span><span class="cp">p.18</span></a>
+<a href="#ch-4" onclick="jumpPdf(23)"><span class="cn">4. The Power of Self-Discipline (12 Rules)</span><span class="cp">p.23</span></a>
+<a href="#ch-5" onclick="jumpPdf(26)"><span class="cn">5. Master Your Emotions (10 Rules)</span><span class="cp">p.26</span></a>
+<a href="#ch-6" onclick="jumpPdf(29)"><span class="cn">6. The Psychology of Money (20 Rules)</span><span class="cp">p.29</span></a>
+<a href="#ch-7" onclick="jumpPdf(34)"><span class="cn">7. Rich Dad Poor Dad (9 Rules)</span><span class="cp">p.34</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="Rules &amp; Principles From 7 Books (English).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>138 distilled rules and real-life workplace/life examples organized across 7 major personal development and finance books.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>1. The 48 Laws of Power (48 Rules)</h3><button class="jbtn" type="button" onclick="jumpPdf(4)">Pages 4–13 · Open in PDF →</button></div><p class="csum">Concise breakdown of all 48 Laws by Robert Greene with real-world examples—framed as a defensive manual for reading politics, negotiations, and rivalry.</p><ul class=pts><li>Never outshine superiors; guard your reputation; say less than necessary.</li><li>Control options (&#x27;Tuesday or Wednesday?&#x27;) and appeal to self-interest.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>2. The Laws of Human Nature (18 Rules)</h3><button class="jbtn" type="button" onclick="jumpPdf(14)">Pages 14–17 · Open in PDF →</button></div><p class="csum">18 core psychological principles for understanding irrationality, narcissism, role-playing, envy, and generational shifts in people around you.</p><ul class=pts><li>Pause before reacting emotionally; read actions instead of words.</li><li>Spot passive aggression early and adapt messaging to your era.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>3. Eat That Frog (21 Rules)</h3><button class="jbtn" type="button" onclick="jumpPdf(18)">Pages 18–22 · Open in PDF →</button></div><p class="csum">Brian Tracy&#x27;s 21 rules for beating procrastination: clarity, 80/20 focus, ABCDE ranking, creative procrastination, and single-handling.</p><ul class=pts><li>Do your hardest A-1 task first before checking messages.</li><li>Break massive goals into single manageable slices.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>4. The Power of Self-Discipline (12 Rules)</h3><button class="jbtn" type="button" onclick="jumpPdf(23)">Pages 23–25 · Open in PDF →</button></div><p class="csum">12 foundational habits of self-control, consistent effort, delayed gratification, and keeping commitments when motivation fades.</p><ul class=pts><li>Discipline bridges the gap between goals and daily execution.</li><li>Build small non-negotiable routines.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>5. Master Your Emotions (10 Rules)</h3><button class="jbtn" type="button" onclick="jumpPdf(26)">Pages 26–28 · Open in PDF →</button></div><p class="csum">10 core lessons on negativity bias, reframing interpretations, physical state shifts, and letting temporary emotions pass.</p><ul class=pts><li>Change posture, breathing, or interpretation to reset mood.</li><li>Use negative emotions as signals rather than commands.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>6. The Psychology of Money (20 Rules)</h3><button class="jbtn" type="button" onclick="jumpPdf(29)">Pages 29–33 · Open in PDF →</button></div><p class="csum">Morgan Housel&#x27;s 20 timeless money principles: behavior beats brilliance, saving buys freedom, compounding needs time, and margin of safety protects everything.</p><ul class=pts><li>Control lifestyle inflation (&#x27;enough&#x27;) so savings grow steadily.</li><li>Stay invested long-term without panicking during downturns.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>7. Rich Dad Poor Dad (9 Rules)</h3><button class="jbtn" type="button" onclick="jumpPdf(34)">Pages 34–36 · Open in PDF →</button></div><p class="csum">Robert Kiyosaki&#x27;s 9 financial lessons: distinguish assets from liabilities, work for transferable skills early, and build assets alongside a job.</p><ul class=pts><li>Buy income-producing assets instead of confusing liabilities with wealth.</li><li>Acquire sales, finance, and communication skills early.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "Rules & Principles From 7 Books (English).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

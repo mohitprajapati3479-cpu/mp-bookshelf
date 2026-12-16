@@ -1,0 +1,99 @@
+{
+ "id": "BK015",
+ "folder": "Rules & Principles From 7 Books (English)",
+ "pdf_file": "Rules & Principles From 7 Books (English).pdf",
+ "pdf_url": "books-files/Rules & Principles From 7 Books (English)/Rules & Principles From 7 Books (English).pdf",
+ "summary_html_url": "books-files/Rules & Principles From 7 Books (English)/Summary.html",
+ "summary_md_url": "books-files/Rules & Principles From 7 Books (English)/Summary.md",
+ "cover_url": "pages/BK015.jpg",
+ "title": "Rules & Principles From 7 Books (English)",
+ "author": "Personal Development Reference",
+ "lang": "English",
+ "pages": 36,
+ "size_mb": 0.27,
+ "cats": [
+  "books",
+  "books-mindset",
+  "books-emotions"
+ ],
+ "overview": "138 distilled rules and real-life workplace/life examples organized across 7 major personal development and finance books.",
+ "chapters": [
+  {
+   "num": 1,
+   "title": "1. The 48 Laws of Power (48 Rules)",
+   "start": 4,
+   "end": 13,
+   "summary": "Concise breakdown of all 48 Laws by Robert Greene with real-world examples—framed as a defensive manual for reading politics, negotiations, and rivalry.",
+   "points": [
+    "Never outshine superiors; guard your reputation; say less than necessary.",
+    "Control options ('Tuesday or Wednesday?') and appeal to self-interest."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "2. The Laws of Human Nature (18 Rules)",
+   "start": 14,
+   "end": 17,
+   "summary": "18 core psychological principles for understanding irrationality, narcissism, role-playing, envy, and generational shifts in people around you.",
+   "points": [
+    "Pause before reacting emotionally; read actions instead of words.",
+    "Spot passive aggression early and adapt messaging to your era."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "3. Eat That Frog (21 Rules)",
+   "start": 18,
+   "end": 22,
+   "summary": "Brian Tracy's 21 rules for beating procrastination: clarity, 80/20 focus, ABCDE ranking, creative procrastination, and single-handling.",
+   "points": [
+    "Do your hardest A-1 task first before checking messages.",
+    "Break massive goals into single manageable slices."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "4. The Power of Self-Discipline (12 Rules)",
+   "start": 23,
+   "end": 25,
+   "summary": "12 foundational habits of self-control, consistent effort, delayed gratification, and keeping commitments when motivation fades.",
+   "points": [
+    "Discipline bridges the gap between goals and daily execution.",
+    "Build small non-negotiable routines."
+   ]
+  },
+  {
+   "num": 5,
+   "title": "5. Master Your Emotions (10 Rules)",
+   "start": 26,
+   "end": 28,
+   "summary": "10 core lessons on negativity bias, reframing interpretations, physical state shifts, and letting temporary emotions pass.",
+   "points": [
+    "Change posture, breathing, or interpretation to reset mood.",
+    "Use negative emotions as signals rather than commands."
+   ]
+  },
+  {
+   "num": 6,
+   "title": "6. The Psychology of Money (20 Rules)",
+   "start": 29,
+   "end": 33,
+   "summary": "Morgan Housel's 20 timeless money principles: behavior beats brilliance, saving buys freedom, compounding needs time, and margin of safety protects everything.",
+   "points": [
+    "Control lifestyle inflation ('enough') so savings grow steadily.",
+    "Stay invested long-term without panicking during downturns."
+   ]
+  },
+  {
+   "num": 7,
+   "title": "7. Rich Dad Poor Dad (9 Rules)",
+   "start": 34,
+   "end": 36,
+   "summary": "Robert Kiyosaki's 9 financial lessons: distinguish assets from liabilities, work for transferable skills early, and build assets alongside a job.",
+   "points": [
+    "Buy income-producing assets instead of confusing liabilities with wealth.",
+    "Acquire sales, finance, and communication skills early."
+   ]
+  }
+ ]
+}

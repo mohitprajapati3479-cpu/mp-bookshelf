@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eat That Frog! — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>Eat That Frog!</h1><div class="meta">MP Bookshelf · Brian Tracy · 113 pages · 0.32 MB · 23 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="Eat That Frog.pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (23)</h2><a href="#ch-1" onclick="jumpPdf(4)"><span class="cn">Preface &amp; Introduction — The Art of Eating Your Frog</span><span class="cp">p.4</span></a>
+<a href="#ch-2" onclick="jumpPdf(17)"><span class="cn">Chapter 1: Set the Table</span><span class="cp">p.17</span></a>
+<a href="#ch-3" onclick="jumpPdf(23)"><span class="cn">Chapter 2: Plan Every Day in Advance</span><span class="cp">p.23</span></a>
+<a href="#ch-4" onclick="jumpPdf(29)"><span class="cn">Chapter 3: Apply the 80/20 Rule to Everything</span><span class="cp">p.29</span></a>
+<a href="#ch-5" onclick="jumpPdf(34)"><span class="cn">Chapter 4: Consider the Consequences</span><span class="cp">p.34</span></a>
+<a href="#ch-6" onclick="jumpPdf(39)"><span class="cn">Chapter 5: Practice the ABCDE Method Continually</span><span class="cp">p.39</span></a>
+<a href="#ch-7" onclick="jumpPdf(43)"><span class="cn">Chapter 6: Focus on Key Result Areas</span><span class="cp">p.43</span></a>
+<a href="#ch-8" onclick="jumpPdf(49)"><span class="cn">Chapter 7: Obey the Law of Forced Efficiency</span><span class="cp">p.49</span></a>
+<a href="#ch-9" onclick="jumpPdf(54)"><span class="cn">Chapter 8: Prepare Thoroughly Before You Begin</span><span class="cp">p.54</span></a>
+<a href="#ch-10" onclick="jumpPdf(58)"><span class="cn">Chapter 9: Do Your Homework</span><span class="cp">p.58</span></a>
+<a href="#ch-11" onclick="jumpPdf(62)"><span class="cn">Chapter 10: Leverage Your Special Talents</span><span class="cp">p.62</span></a>
+<a href="#ch-12" onclick="jumpPdf(65)"><span class="cn">Chapter 11: Identify Your Key Constraints</span><span class="cp">p.65</span></a>
+<a href="#ch-13" onclick="jumpPdf(70)"><span class="cn">Chapter 12: Take It One Oil Barrel at a Time</span><span class="cp">p.70</span></a>
+<a href="#ch-14" onclick="jumpPdf(73)"><span class="cn">Chapter 13: Put the Pressure on Yourself</span><span class="cp">p.73</span></a>
+<a href="#ch-15" onclick="jumpPdf(76)"><span class="cn">Chapter 14: Maximize Your Personal Powers</span><span class="cp">p.76</span></a>
+<a href="#ch-16" onclick="jumpPdf(81)"><span class="cn">Chapter 15: Motivate Yourself into Action</span><span class="cp">p.81</span></a>
+<a href="#ch-17" onclick="jumpPdf(85)"><span class="cn">Chapter 16: Practice Creative Procrastination</span><span class="cp">p.85</span></a>
+<a href="#ch-18" onclick="jumpPdf(89)"><span class="cn">Chapter 17: Do the Most Difficult Task First</span><span class="cp">p.89</span></a>
+<a href="#ch-19" onclick="jumpPdf(93)"><span class="cn">Chapter 18: Slice and Dice the Task</span><span class="cp">p.93</span></a>
+<a href="#ch-20" onclick="jumpPdf(97)"><span class="cn">Chapter 19: Create Large Chunks of Time</span><span class="cp">p.97</span></a>
+<a href="#ch-21" onclick="jumpPdf(101)"><span class="cn">Chapter 20: Develop a Sense of Urgency</span><span class="cp">p.101</span></a>
+<a href="#ch-22" onclick="jumpPdf(106)"><span class="cn">Chapter 21: Single Handle Every Task</span><span class="cp">p.106</span></a>
+<a href="#ch-23" onclick="jumpPdf(110)"><span class="cn">Putting It All Together</span><span class="cp">p.110</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="Eat That Frog.pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>Brian Tracy&#x27;s 21 practical rules to stop procrastinating and finish your highest-value work first thing every day.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>Preface &amp; Introduction — The Art of Eating Your Frog</h3><button class="jbtn" type="button" onclick="jumpPdf(4)">Pages 4–16 · Open in PDF →</button></div><p class="csum">You will never finish everything on your list. High performers do not try to do everything—they choose the single biggest, most impactful task (&#x27;their frog&#x27;) and do it first.</p><ul class=pts><li>Develop the daily habit of tackling your hardest important task before anything else.</li><li>Action and clarity cure procrastination faster than waiting for free time.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>Chapter 1: Set the Table</h3><button class="jbtn" type="button" onclick="jumpPdf(17)">Pages 17–22 · Open in PDF →</button></div><p class="csum">Clarity is the #1 driver of productivity. Decide exactly what you want, write down your goals, set deadlines, and build an action plan.</p><ul class=pts><li>Write goals on paper—unwritten goals remain vague wishes.</li><li>Turn each goal into a prioritized daily checklist.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>Chapter 2: Plan Every Day in Advance</h3><button class="jbtn" type="button" onclick="jumpPdf(23)">Pages 23–28 · Open in PDF →</button></div><p class="csum">Make tomorrow&#x27;s list the night before so your subconscious works on problems overnight and you start the morning without friction.</p><ul class=pts><li>Every minute spent planning saves up to ten minutes in execution.</li><li>Use Master, Monthly, Weekly, and Daily lists.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>Chapter 3: Apply the 80/20 Rule to Everything</h3><button class="jbtn" type="button" onclick="jumpPdf(29)">Pages 29–33 · Open in PDF →</button></div><p class="csum">20% of your tasks create 80% of your real results. Always resist clearing easy small items just to feel busy.</p><ul class=pts><li>Identify the top 1–2 items on a 10-item list that matter more than the other 8 combined.</li><li>Say no to low-value busywork.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>Chapter 4: Consider the Consequences</h3><button class="jbtn" type="button" onclick="jumpPdf(34)">Pages 34–38 · Open in PDF →</button></div><p class="csum">The true importance of any task is measured by its long-term impact if done—or skipped.</p><ul class=pts><li>Long-term thinking improves short-term decisions.</li><li>Prioritize tasks with the biggest positive future consequences.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>Chapter 5: Practice the ABCDE Method Continually</h3><button class="jbtn" type="button" onclick="jumpPdf(39)">Pages 39–42 · Open in PDF →</button></div><p class="csum">Label every item before starting: A (serious consequences), B (mild consequences), C (nice to do), D (delegate), E (eliminate).</p><ul class=pts><li>Never touch a B task while an A-1 task remains unfinished.</li><li>Ruthlessly eliminate E tasks.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>Chapter 6: Focus on Key Result Areas</h3><button class="jbtn" type="button" onclick="jumpPdf(43)">Pages 43–48 · Open in PDF →</button></div><p class="csum">Identify the 5–7 core areas you are actually responsible for in your job or studies—your weakest key area caps your overall success.</p><ul class=pts><li>Ask: &#x27;What single skill, if done brilliantly, would boost my career most?&#x27;</li><li>Concentrate effort on your true Key Result Areas.</li></ul></article>
+<article class="card" id="ch-8"><div class="chead"><h3>Chapter 7: Obey the Law of Forced Efficiency</h3><button class="jbtn" type="button" onclick="jumpPdf(49)">Pages 49–53 · Open in PDF →</button></div><p class="csum">There is never enough time for everything, but there is always enough time for the most important thing.</p><ul class=pts><li>Ask regularly: &#x27;What is the most valuable use of my time right now?&#x27;</li><li>Drop non-essentials to protect your main priority.</li></ul></article>
+<article class="card" id="ch-9"><div class="chead"><h3>Chapter 8: Prepare Thoroughly Before You Begin</h3><button class="jbtn" type="button" onclick="jumpPdf(54)">Pages 54–57 · Open in PDF →</button></div><p class="csum">Clear your desk and gather every file, tool, and note before sitting down so starting feels effortless.</p><ul class=pts><li>A clean, ready workspace removes mental friction.</li><li>Create a comfortable environment built for deep work.</li></ul></article>
+<article class="card" id="ch-10"><div class="chead"><h3>Chapter 9: Do Your Homework</h3><button class="jbtn" type="button" onclick="jumpPdf(58)">Pages 58–61 · Open in PDF →</button></div><p class="csum">Procrastination often hides behind skill insecurity—upgrade the specific skill your biggest task requires.</p><ul class=pts><li>Continuous learning directly speeds up output.</li><li>Invest 30–60 minutes daily in mastering your core craft.</li></ul></article>
+<article class="card" id="ch-11"><div class="chead"><h3>Chapter 10: Leverage Your Special Talents</h3><button class="jbtn" type="button" onclick="jumpPdf(62)">Pages 62–64 · Open in PDF →</button></div><p class="csum">Notice what comes unusually easily to you while feeling hard for others—double down on those strengths.</p><ul class=pts><li>Do more of the high-impact work you are naturally strong at.</li><li>Outsource or minimize time on low-leverage tasks.</li></ul></article>
+<article class="card" id="ch-12"><div class="chead"><h3>Chapter 11: Identify Your Key Constraints</h3><button class="jbtn" type="button" onclick="jumpPdf(65)">Pages 65–69 · Open in PDF →</button></div><p class="csum">Every goal has one main bottleneck (internal skill/habit or external factor) limiting your speed—find and fix that constraint first.</p><ul class=pts><li>Ask: &#x27;What is holding me back right now from reaching my goal?&#x27;</li><li>Alleviate the biggest bottleneck before optimizing minor details.</li></ul></article>
+<article class="card" id="ch-13"><div class="chead"><h3>Chapter 12: Take It One Oil Barrel at a Time</h3><button class="jbtn" type="button" onclick="jumpPdf(70)">Pages 70–72 · Open in PDF →</button></div><p class="csum">Even massive projects become manageable when you focus solely on the next single visible step in front of you.</p><ul class=pts><li>Stop staring at the whole mountain—take one deliberate step.</li><li>Small consistent steps complete huge goals.</li></ul></article>
+<article class="card" id="ch-14"><div class="chead"><h3>Chapter 13: Put the Pressure on Yourself</h3><button class="jbtn" type="button" onclick="jumpPdf(73)">Pages 73–75 · Open in PDF →</button></div><p class="csum">Nobody is coming to rescue your schedule—create artificial deadlines and raise your own standards.</p><ul class=pts><li>Imagine you must leave town tomorrow and finish your key task today.</li><li>Hold yourself accountable without waiting for a boss.</li></ul></article>
+<article class="card" id="ch-15"><div class="chead"><h3>Chapter 14: Maximize Your Personal Powers</h3><button class="jbtn" type="button" onclick="jumpPdf(76)">Pages 76–80 · Open in PDF →</button></div><p class="csum">Energy is the fuel of productivity: protect sleep, nutrition, and rest, and schedule hard tasks during your peak mental hours.</p><ul class=pts><li>Know your daily peak energy window and guard it for A-1 work.</li><li>Never trade sleep for sloppy overtime.</li></ul></article>
+<article class="card" id="ch-16"><div class="chead"><h3>Chapter 15: Motivate Yourself into Action</h3><button class="jbtn" type="button" onclick="jumpPdf(81)">Pages 81–84 · Open in PDF →</button></div><p class="csum">Your internal self-talk drives 95% of your emotions. Become your own coach and look for solutions rather than complaints.</p><ul class=pts><li>Focus on what you can control and move forward optimistically.</li><li>Speak to yourself with confidence and action.</li></ul></article>
+<article class="card" id="ch-17"><div class="chead"><h3>Chapter 16: Practice Creative Procrastination</h3><button class="jbtn" type="button" onclick="jumpPdf(85)">Pages 85–88 · Open in PDF →</button></div><p class="csum">Since you cannot do everything, consciously choose what low-value tasks to postpone forever so your important work gets done.</p><ul class=pts><li>Procrastinate deliberately on trivial tasks, emails, and distractions.</li><li>Say &#x27;no&#x27; to new low-value commitments.</li></ul></article>
+<article class="card" id="ch-18"><div class="chead"><h3>Chapter 17: Do the Most Difficult Task First</h3><button class="jbtn" type="button" onclick="jumpPdf(89)">Pages 89–92 · Open in PDF →</button></div><p class="csum">Tackling the hardest task right away gives you a huge dopamine boost and makes the rest of the day feel light.</p><ul class=pts><li>Start every workday with your biggest frog before checking messages.</li><li>Resist warming up on easy chores.</li></ul></article>
+<article class="card" id="ch-19"><div class="chead"><h3>Chapter 18: Slice and Dice the Task</h3><button class="jbtn" type="button" onclick="jumpPdf(93)">Pages 93–96 · Open in PDF →</button></div><p class="csum">Use the &#x27;Salami Slice&#x27; or &#x27;Swiss Cheese&#x27; method—cut an intimidating task into tiny 10-minute pieces and knock out one hole today.</p><ul class=pts><li>Just starting for 10 minutes breaks procrastination inertia.</li><li>Momentum grows once the first slice is done.</li></ul></article>
+<article class="card" id="ch-20"><div class="chead"><h3>Chapter 19: Create Large Chunks of Time</h3><button class="jbtn" type="button" onclick="jumpPdf(97)">Pages 97–100 · Open in PDF →</button></div><p class="csum">Block uninterrupted 60–90 minute calendar segments for serious work instead of trying to work between constant notifications.</p><ul class=pts><li>Schedule focus blocks like important appointments.</li><li>Batch emails and routine chores together.</li></ul></article>
+<article class="card" id="ch-21"><div class="chead"><h3>Chapter 20: Develop a Sense of Urgency</h3><button class="jbtn" type="button" onclick="jumpPdf(101)">Pages 101–105 · Open in PDF →</button></div><p class="csum">Build an action bias—move swiftly into flow state (&#x27;Do it now!&#x27;) instead of waiting for conditions to feel perfect.</p><ul class=pts><li>Fast, steady execution builds career momentum.</li><li>Start with whatever tools you have right now.</li></ul></article>
+<article class="card" id="ch-22"><div class="chead"><h3>Chapter 21: Single Handle Every Task</h3><button class="jbtn" type="button" onclick="jumpPdf(106)">Pages 106–109 · Open in PDF →</button></div><p class="csum">Once you pick your top task, stay with it without multitasking until it is 100% finished—switching kills up to 50% of your efficiency.</p><ul class=pts><li>Work straight through on one priority instead of starting and stopping 5 things.</li><li>Completion creates massive clarity and energy.</li></ul></article>
+<article class="card" id="ch-23"><div class="chead"><h3>Putting It All Together</h3><button class="jbtn" type="button" onclick="jumpPdf(110)">Pages 110–113 · Open in PDF →</button></div><p class="csum">Recaps all 21 habits into one daily system: decide your #1 priority tonight, prepare your desk, and execute single-mindedly first thing tomorrow.</p><ul class=pts><li>Review the 21 principles whenever procrastination creeps back.</li><li>Master one new habit a week until eating your frog is automatic.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "Eat That Frog.pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

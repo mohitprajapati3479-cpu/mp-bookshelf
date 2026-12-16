@@ -1,0 +1,142 @@
+{
+ "id": "BK005",
+ "folder": "The New Rules for Men (Simple Language)",
+ "pdf_file": "The New Rules for Men (Simple Language).pdf",
+ "pdf_url": "books-files/The New Rules for Men (Simple Language)/The New Rules for Men (Simple Language).pdf",
+ "summary_html_url": "books-files/The New Rules for Men (Simple Language)/Summary.html",
+ "summary_md_url": "books-files/The New Rules for Men (Simple Language)/Summary.md",
+ "cover_url": "pages/BK005.jpg",
+ "title": "The New Rules for Men (Simple Language)",
+ "author": "Esquire (Plain English Breakdown)",
+ "lang": "English",
+ "pages": 277,
+ "size_mb": 2.98,
+ "cats": [
+  "books",
+  "books-comm"
+ ],
+ "overview": "Plain-English rewrite of all 11 chapters (851 rules) of Esquire's The New Rules for Men, giving a Simple Explanation, Example, and Key Takeaway for every single rule.",
+ "chapters": [
+  {
+   "num": 1,
+   "title": "Chapter 1: The Opposite Sex",
+   "start": 3,
+   "end": 25,
+   "summary": "Translates dating and relationship rules into clear lessons: focus on sincerity, patience, and building emotional comfort rather than dramatic stunts.",
+   "points": [
+    "Sincere personal moments outlast expensive spectacles.",
+    "Build trust before sharing deeply personal creative work."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Chapter 2: Drinking",
+   "start": 26,
+   "end": 48,
+   "summary": "Clear etiquette on moderation, hosting guests comfortably, and keeping social gatherings enjoyable for everyone.",
+   "points": [
+    "Pace yourself and never brag about excess.",
+    "Make guests feel welcome without pressure."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Chapter 3: Food",
+   "start": 49,
+   "end": 113,
+   "summary": "Simple culinary advice: fresh ingredients beat complexity, taste hygienically with a clean spoon, and keep extra basics on hand for guests.",
+   "points": [
+    "Good hygiene and quality ingredients are the foundation of cooking.",
+    "Prepare slightly more than needed when hosting."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Chapter 4: Working",
+   "start": 114,
+   "end": 139,
+   "summary": "Practical career principles on leading through service, taking responsibility, and protecting work-life balance.",
+   "points": [
+    "Support your team when needed without encouraging unhealthy burnout.",
+    "Be dependable and leave politics aside."
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Chapter 5: Travel",
+   "start": 140,
+   "end": 166,
+   "summary": "Straightforward travel habits: plan ahead, pack efficiently, stay polite under delays, and respect local culture.",
+   "points": [
+    "Preparation removes half of travel stress.",
+    "Treat service staff everywhere with respect."
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Chapter 6: Style",
+   "start": 167,
+   "end": 188,
+   "summary": "Easy-to-follow clothing advice centered on clean fit, timeless basics, and dressing appropriately for the people you are meeting.",
+   "points": [
+    "Proper fit beats flashy trends every time.",
+    "Keep essentials clean and well maintained."
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Chapter 7: Communication",
+   "start": 189,
+   "end": 223,
+   "summary": "Explains how to speak clearly, listen without judging by appearances, and handle disagreements respectfully.",
+   "points": [
+    "Get to know individuals instead of judging by names or looks.",
+    "Be direct, respectful, and attentive."
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Chapter 8: Leisure",
+   "start": 224,
+   "end": 235,
+   "summary": "Reminds you to make genuine time for hobbies, sports, reading, and friendships.",
+   "points": [
+    "Rest and personal hobbies keep work sustainable.",
+    "Be present when spending time with friends."
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Chapter 9: Grooming",
+   "start": 236,
+   "end": 249,
+   "summary": "Covers daily personal care basics simply and practically.",
+   "points": [
+    "Good daily hygiene builds quiet confidence.",
+    "Keep grooming simple and consistent."
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Chapter 10: Health, Fitness & Aging",
+   "start": 250,
+   "end": 260,
+   "summary": "Focuses on steady movement, good sleep, and caring for long-term health.",
+   "points": [
+    "Consistency in sleep and movement beats short-lived extremes.",
+    "Take care of health before problems grow."
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Chapter 11: Domestic Life & Family",
+   "start": 261,
+   "end": 277,
+   "summary": "Closes with clear reminders for home life: put your phone away with family and practice small, daily acts of care.",
+   "points": [
+    "Give children and loved ones your undivided attention.",
+    "Being a good partner or parent comes from daily small kindnesses."
+   ]
+  }
+ ]
+}

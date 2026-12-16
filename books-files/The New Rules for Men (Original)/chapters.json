@@ -1,0 +1,142 @@
+{
+ "id": "BK003",
+ "folder": "The New Rules for Men (Original)",
+ "pdf_file": "The New Rules for Men (Original).pdf",
+ "pdf_url": "books-files/The New Rules for Men (Original)/The New Rules for Men (Original).pdf",
+ "summary_html_url": "books-files/The New Rules for Men (Original)/Summary.html",
+ "summary_md_url": "books-files/The New Rules for Men (Original)/Summary.md",
+ "cover_url": "pages/BK003.jpg",
+ "title": "Esquire's The New Rules for Men (Original)",
+ "author": "Esquire / Hearst Books",
+ "lang": "English",
+ "pages": 197,
+ "size_mb": 6.07,
+ "cats": [
+  "books",
+  "books-comm"
+ ],
+ "overview": "Esquire's witty, illustrated 851-rule handbook covering modern dating, etiquette, food, work, travel, style, communication, and family life.",
+ "chapters": [
+  {
+   "num": 1,
+   "title": "Chapter 1: The Opposite Sex",
+   "start": 10,
+   "end": 25,
+   "summary": "Rules on dating, courtship, sincerity over flashiness, listening well, and building genuine comfort in relationships.",
+   "points": [
+    "Meaningful personal moments beat expensive dramatic gestures.",
+    "Build real comfort before oversharing personal creative projects or expectations."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Chapter 2: Drinking",
+   "start": 26,
+   "end": 41,
+   "summary": "Social etiquette around hosting, ordering drinks, pacing yourself, and never making your hangover someone else's problem.",
+   "points": [
+    "Nobody wants to hear about your hangover.",
+    "Know how to be a gracious host and handle social settings calmly."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Chapter 3: Food",
+   "start": 42,
+   "end": 81,
+   "summary": "Practical cooking wisdom: buy quality ingredients, keep prep simple, practice clean kitchen hygiene, and master one reliable breakfast.",
+   "points": [
+    "Great food comes from fresh ingredients and simple technique, not clutter.",
+    "Never taste with your fingers; master one fast, reliable breakfast."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Chapter 4: Working",
+   "start": 82,
+   "end": 99,
+   "summary": "Workplace integrity, leadership through service, respecting colleagues' time, and balancing dedication with a healthy life.",
+   "points": [
+    "Lead by supporting your team, not flexing ego.",
+    "Guard your reputation with reliability and courtesy."
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Chapter 5: Travel",
+   "start": 100,
+   "end": 129,
+   "summary": "Packing smart, moving calmly through airports and hotels, tipping fairly, and treating every service worker with respect.",
+   "points": [
+    "Pack light, arrive prepared, and keep calm when travel plans slip.",
+    "How you treat waiters, drivers, and hotel staff reflects your character."
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Chapter 6: Style",
+   "start": 130,
+   "end": 141,
+   "summary": "Timeless dressing rules focused on fit, clean shoes, understatement, and dressing appropriately for the occasion.",
+   "points": [
+    "Fit matters more than expensive logos.",
+    "Take care of your shoes and dress one notch sharper when unsure."
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Chapter 7: Communication",
+   "start": 142,
+   "end": 153,
+   "summary": "Writing clear messages, listening without interrupting, avoiding assumptions, and knowing when a phone call beats a text.",
+   "points": [
+    "Do not judge people by superficial labels or names.",
+    "Listen closely and say what you mean without passive aggression."
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Chapter 8: Leisure",
+   "start": 154,
+   "end": 161,
+   "summary": "Making real time for hobbies, sports, reading, and unplugged rest without turning relaxation into a chore.",
+   "points": [
+    "Protect unstructured downtime to recharge.",
+    "Enjoy music, books, and friends with full presence."
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Chapter 9: Grooming",
+   "start": 162,
+   "end": 171,
+   "summary": "Simple, consistent personal hygiene, grooming habits, and subtle fragrance use.",
+   "points": [
+    "Cleanliness and subtle grooming beat overpowering cologne.",
+    "Consistency in daily basics beats occasional effort."
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Chapter 10: Health, Fitness & Aging",
+   "start": 172,
+   "end": 179,
+   "summary": "Looking after physical strength, sleep, posture, and mental calm as you age.",
+   "points": [
+    "Stay active regularly rather than chasing extreme short-term fixes.",
+    "Respect sleep and regular checkups."
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Chapter 11: Domestic Life & Family",
+   "start": 180,
+   "end": 197,
+   "summary": "Being a present partner and parent: putting your phone away during bedtime stories and showing consistent everyday kindness.",
+   "points": [
+    "Perfection is not required—small daily acts of care build strong families.",
+    "Give children and partners your undivided attention."
+   ]
+  }
+ ]
+}

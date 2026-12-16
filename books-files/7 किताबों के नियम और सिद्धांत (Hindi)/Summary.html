@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>7 किताबों के नियम और सिद्धांत (Hindi Reference) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>7 किताबों के नियम और सिद्धांत (Hindi Reference)</h1><div class="meta">MP Bookshelf · Personal Development Reference (Hindi) · 39 pages · 0.33 MB · 7 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="7 किताबों के नियम और सिद्धांत (Hindi).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (7)</h2><a href="#ch-1" onclick="jumpPdf(4)"><span class="cn">1. The 48 Laws of Power (48 नियम)</span><span class="cp">p.4</span></a>
+<a href="#ch-2" onclick="jumpPdf(16)"><span class="cn">2. The Laws of Human Nature (18 नियम)</span><span class="cp">p.16</span></a>
+<a href="#ch-3" onclick="jumpPdf(21)"><span class="cn">3. Eat That Frog (21 नियम)</span><span class="cp">p.21</span></a>
+<a href="#ch-4" onclick="jumpPdf(26)"><span class="cn">4. आत्म-अनुशासन की शक्ति (12 नियम)</span><span class="cp">p.26</span></a>
+<a href="#ch-5" onclick="jumpPdf(29)"><span class="cn">5. Master Your Emotions (10 नियम)</span><span class="cp">p.29</span></a>
+<a href="#ch-6" onclick="jumpPdf(32)"><span class="cn">6. The Psychology of Money (20 नियम)</span><span class="cp">p.32</span></a>
+<a href="#ch-7" onclick="jumpPdf(37)"><span class="cn">7. Rich Dad Poor Dad (9 नियम)</span><span class="cp">p.37</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="7 किताबों के नियम और सिद्धांत (Hindi).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>7 प्रमुख पर्सनल डेवलपमेंट और फाइनेंस किताबों के 138 नियमों व सिद्धांतों का स्पष्ट हिंदी संकलन—प्रत्येक नियम के साथ एक वास्तविक जीवन उदाहरण।</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>1. The 48 Laws of Power (48 नियम)</h3><button class="jbtn" type="button" onclick="jumpPdf(4)">Pages 4–15 · Open in PDF →</button></div><p class="csum">रॉबर्ट ग्रीन के 48 नियमों की सरल हिंदी व्याख्या—कार्यस्थल राजनीति, प्रतिष्ठा की सुरक्षा और नेगोशिएशन में खेल पहचानने के लिए व्यावहारिक गाइड।</p><ul class=pts><li>बॉस से आगे न दिखें, ज़रूरत से कम बोलें और अपनी रेप्युटेशन बचाएं।</li><li>दोस्तों-परिवार पर नहीं, केवल प्रतिस्पर्धी परिस्थितियों को समझने में उपयोग करें।</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>2. The Laws of Human Nature (18 नियम)</h3><button class="jbtn" type="button" onclick="jumpPdf(16)">Pages 16–20 · Open in PDF →</button></div><p class="csum">मानव स्वभाव के 18 मनोवैज्ञानिक नियम: भावनात्मक प्रतिक्रिया रोकना, अहंकार व ईर्ष्या समझना और लोगों के असली इरादे पढ़ना।</p><ul class=pts><li>लोगों के शब्दों से अधिक उनके लगातार कर्मों पर ध्यान दें।</li><li>छिपी दुश्मनी को समय रहते शांत करें।</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>3. Eat That Frog (21 नियम)</h3><button class="jbtn" type="button" onclick="jumpPdf(21)">Pages 21–25 · Open in PDF →</button></div><p class="csum">टालमटोल खत्म करने के 21 सूत्र: 80/20 नियम, ABCDE प्राथमिकता, सबसे कठिन काम सुबह सबसे पहले करना और ध्यान भटकने से बचना।</p><ul class=pts><li>सबसे महत्वपूर्ण A-1 काम दिन की शुरुआत में पूरा करें।</li><li>बड़े प्रोजेक्ट को छोटे हिस्सों में बांटें।</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>4. आत्म-अनुशासन की शक्ति (12 नियम)</h3><button class="jbtn" type="button" onclick="jumpPdf(26)">Pages 26–28 · Open in PDF →</button></div><p class="csum">लक्ष्य और परिणाम के बीच का पुल है आत्म-अनुशासन—बिना मूड के इंतज़ार किए रोज़ सही आदतें दोहराने के 12 नियम।</p><ul class=pts><li>छोटे दैनिक वादे पूरे करके आत्मविश्वास बढ़ाएं।</li><li>अल्पकालिक आराम के बजाय दीर्घकालिक लक्ष्य चुनें।</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>5. Master Your Emotions (10 नियम)</h3><button class="jbtn" type="button" onclick="jumpPdf(29)">Pages 29–31 · Open in PDF →</button></div><p class="csum">नकारात्मक भावनाओं के चक्र को तोड़ने, अपनी व्याख्या बदलने और शरीर-साँस से मूड संभालने के 10 मुख्य सबक।</p><ul class=pts><li>भावनाएं अस्थायी हैं—उन्हें मन में बार-बार न दोहराएं।</li><li>तनाव होने पर ठोस छोटे कदम उठाएं।</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>6. The Psychology of Money (20 नियम)</h3><button class="jbtn" type="button" onclick="jumpPdf(32)">Pages 32–36 · Open in PDF →</button></div><p class="csum">पैसे से जुड़े 20 व्यावहारिक नियम: बचत से मिलने वाली आज़ादी, कंपाउंडिंग का धैर्य, मार्जिन ऑफ सेफ्टी और लालच पर नियंत्रण।</p><ul class=pts><li>अमीर दिखने के बजाय असली बचत और निवेश पर ध्यान दें।</li><li>लंबे समय तक निवेशित रहकर धैर्य रखें।</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>7. Rich Dad Poor Dad (9 नियम)</h3><button class="jbtn" type="button" onclick="jumpPdf(37)">Pages 37–39 · Open in PDF →</button></div><p class="csum">एसेट्स और लायबिलिटीज़ का अंतर, मुख्य जॉब के साथ साइड इनकम/एसेट्स बनाना और शुरुआत में सिर्फ सैलरी के बजाय स्किल सीखना।</p><ul class=pts><li>ऐसी चीज़ें बनाएं या खरीदें जो जेब में पैसा डालें (Assets)।</li><li>शुरुआती करियर में सेल्स और फाइनेंस जैसी स्किल्स सीखें।</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "7 \u0915\u093f\u0924\u093e\u092c\u094b\u0902 \u0915\u0947 \u0928\u093f\u092f\u092e \u0914\u0930 \u0938\u093f\u0926\u094d\u0927\u093e\u0902\u0924 (Hindi).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

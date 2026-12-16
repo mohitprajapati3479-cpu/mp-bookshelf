@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>પર્સનલ ડેવલપમેન્ટ રેફરન્સ (7 પુસ્તકો - Gujarati) — MP Bookshelf</title>
+<style>
+  :root { --bg:#f7f8fa; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb; --acc:#1d4ed8; --acc-bg:#eff6ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font:15px/1.6 "Segoe UI",system-ui,-apple-system,"Noto Sans Devanagari","Noto Sans Gujarati",sans-serif; }
+  .top { display:flex; align-items:center; gap:12px; padding:12px 18px; background:#fff; border-bottom:1px solid var(--line); flex-wrap:wrap; }
+  .top h1 { margin:0; font-size:18px; font-weight:700; flex:1; min-width:220px; }
+  .meta { color:var(--muted); font-size:13px; }
+  .btn { border:1px solid var(--line); background:#fff; color:var(--ink); border-radius:8px; padding:6px 12px; font:600 13px inherit; cursor:pointer; text-decoration:none; }
+  .btn.on { background:var(--acc); color:#fff; border-color:var(--acc); }
+  .wrap { display:grid; grid-template-columns:250px 45% 1fr; height:calc(100vh - 57px); }
+  .wrap.sumonly { grid-template-columns:250px 1fr; }
+  .wrap.sumonly .pdfpane { display:none; }
+  .wrap.pdfonly { grid-template-columns:250px 1fr; }
+  .wrap.pdfonly main { display:none; }
+  aside { overflow:auto; border-right:1px solid var(--line); background:#fff; padding:14px 10px; }
+  aside h2 { font-size:12px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 8px 10px; }
+  aside a { display:flex; justify-content:space-between; gap:8px; padding:7px 9px; border-radius:6px; text-decoration:none; color:var(--ink); font-size:13px; line-height:1.35; }
+  aside a:hover { background:var(--acc-bg); color:var(--acc); }
+  aside .cp { color:var(--muted); font-size:12px; flex:0 0 auto; }
+  .pdfpane { border-right:1px solid var(--line); background:#1f2937; }
+  .pdfpane iframe { width:100%; height:100%; border:0; }
+  main { overflow:auto; padding:24px clamp(16px, 3vw, 36px) 60px; }
+  .over { background:var(--acc-bg); border:1px solid #bfdbfe; border-radius:10px; padding:16px 18px; margin-bottom:20px; }
+  .over b { display:block; margin-bottom:4px; font-size:14px; color:var(--acc); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:17px; font-weight:700; color:var(--ink); }
+  .jbtn { border:1px solid #bfdbfe; background:var(--acc-bg); color:var(--acc); border-radius:6px; padding:4px 10px; font:600 12px inherit; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:#fff; }
+  .csum { margin:0 0 10px; color:#1f2937; }
+  .pts { margin:0; padding-left:20px; color:#374151; }
+  .pts li { margin-bottom:4px; }
+  @media (max-width:960px) { .wrap { grid-template-columns:1fr; height:auto; } aside { max-height:240px; } .pdfpane { height:70vh; } }
+</style>
+</head>
+<body>
+<div class="top">
+  <div style="flex:1;min-width:220px"><h1>પર્સનલ ડેવલપમેન્ટ રેફરન્સ (7 પુસ્તકો - Gujarati)</h1><div class="meta">MP Bookshelf · Personal Development Reference (Gujarati) · 25 pages · 29.12 MB · 7 chapters</div></div>
+  <button class="btn on" id="bSplit" type="button" onclick="setMode('split')">PDF → Summary</button>
+  <button class="btn" id="bPdf" type="button" onclick="setMode('pdf')">PDF Only</button>
+  <button class="btn" id="bSum" type="button" onclick="setMode('sum')">Summary Only (HD)</button>
+  <a class="btn" href="પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati).pdf" target="_blank" rel="noopener">Open PDF File ↗</a>
+</div>
+<div class="wrap" id="wrap">
+  <aside><h2>Chapters (7)</h2><a href="#ch-1" onclick="jumpPdf(4)"><span class="cn">1. પાવરના 48 નિયમો (The 48 Laws of Power)</span><span class="cp">p.4</span></a>
+<a href="#ch-2" onclick="jumpPdf(11)"><span class="cn">2. માનવ સ્વભાવના નિયમો (The Laws of Human Nature)</span><span class="cp">p.11</span></a>
+<a href="#ch-3" onclick="jumpPdf(14)"><span class="cn">3. ઈટ ધેટ ફ્રોગ (Eat That Frog)</span><span class="cp">p.14</span></a>
+<a href="#ch-4" onclick="jumpPdf(17)"><span class="cn">4. સેલ્ફ-ડિસિપ્લિનની શક્તિ (Power of Self-Discipline)</span><span class="cp">p.17</span></a>
+<a href="#ch-5" onclick="jumpPdf(19)"><span class="cn">5. તમારી લાગણીઓ પર કાબૂ મેળવો (Master Your Emotions)</span><span class="cp">p.19</span></a>
+<a href="#ch-6" onclick="jumpPdf(21)"><span class="cn">6. પૈસાનું મનોવિજ્ઞાન (The Psychology of Money)</span><span class="cp">p.21</span></a>
+<a href="#ch-7" onclick="jumpPdf(24)"><span class="cn">7. રિચ ડેડ પુઅર ડેડ (Rich Dad Poor Dad)</span><span class="cp">p.24</span></a></aside>
+  <div class="pdfpane"><iframe id="pf" src="પર્સનલ ડેવલપમેન્ટ રેફરન્સ - 7 પુસ્તકો (Gujarati).pdf#page=1"></iframe></div>
+  <main>
+    <div class="over"><b>Book Overview</b>7 મુખ્ય પર્સનલ ડેવલપમેન્ટ અને ફાઇનાન્સ પુસ્તકોના 138 સિદ્ધાંતોની સ્પષ્ટ ગુજરાતી માર્ગદર્શિકા — દરેક વિભાગ મુજબ સરળ સમજૂતી સાથે.</div>
+    <article class="card" id="ch-1"><div class="chead"><h3>1. પાવરના 48 નિયમો (The 48 Laws of Power)</h3><button class="jbtn" type="button" onclick="jumpPdf(4)">Pages 4–10 · Open in PDF →</button></div><p class="csum">રોબર્ટ ગ્રીનના 48 નિયમોનો ગુજરાતી સાર — કાર્યસ્થળની રાજનીતિ, પ્રતિષ્ઠાની રક્ષા અને વાટાઘાટોની વ્યૂહરચના સમજવા માટે.</p><ul class=pts><li>બોસથી આગળ દેખાવાનું ટાળો, જરૂર કરતાં ઓછું બોલો અને પ્રતિષ્ઠા સાચવો.</li><li>આ નિયમોનો ઉપયોગ પરિસ્થિતિ સમજવા માટે કરો, નજીકના સંબંધો બગાડવા નહીં.</li></ul></article>
+<article class="card" id="ch-2"><div class="chead"><h3>2. માનવ સ્વભાવના નિયમો (The Laws of Human Nature)</h3><button class="jbtn" type="button" onclick="jumpPdf(11)">Pages 11–13 · Open in PDF →</button></div><p class="csum">માનવીના વર્તન, અહંકાર, ઈર્ષ્યા અને ભાવનાત્મક પ્રતિક્રિયાઓને સમજવાના 18 મુખ્ય નિયમો.</p><ul class=pts><li>શબ્દોને બદલે લોકોના વર્તન અને ક્રિયાઓ પર ધ્યાન આપો.</li><li>ગુસ્સાને બદલે શાંતિ અને સમજદારીથી પ્રતિસાદ આપો.</li></ul></article>
+<article class="card" id="ch-3"><div class="chead"><h3>3. ઈટ ધેટ ફ્રોગ (Eat That Frog)</h3><button class="jbtn" type="button" onclick="jumpPdf(14)">Pages 14–16 · Open in PDF →</button></div><p class="csum">બ્રાયન ટ્રેસીના 21 નિયમો — 80/20 સિદ્ધાંત, ABCDE પદ્ધતિ અને દિવસનું સૌથી અગત્યનું કામ સવારે સૌથી પહેલા પૂરું કરવું.</p><ul class=pts><li>રોજનું સૌથી મોટું અને મહત્વનું કામ પહેલા કરો.</li><li>નાના અને બિનજરૂરી કામોને ટાળી મહત્વના કામ પર ધ્યાન કેન્દ્રિત કરો.</li></ul></article>
+<article class="card" id="ch-4"><div class="chead"><h3>4. સેલ્ફ-ડિસિપ્લિનની શક્તિ (Power of Self-Discipline)</h3><button class="jbtn" type="button" onclick="jumpPdf(17)">Pages 17–18 · Open in PDF →</button></div><p class="csum">મૂડની રાહ જોયા વિના નિયમિત મહેનત અને સ્વ-શિસ્તથી લાંબા ગાળાના લક્ષ્યો હાંસલ કરવાના 12 સિદ્ધાંતો.</p><ul class=pts><li>નાની સારી આદતો રોજ નિભાવવાથી આત્મવિશ્વાસ વધે છે.</li><li>તાત્કાલિક આરામ કરતાં લાંબા ગાળાની સફળતા પસંદ કરો.</li></ul></article>
+<article class="card" id="ch-5"><div class="chead"><h3>5. તમારી લાગણીઓ પર કાબૂ મેળવો (Master Your Emotions)</h3><button class="jbtn" type="button" onclick="jumpPdf(19)">Pages 19–20 · Open in PDF →</button></div><p class="csum">નકારાત્મક લાગણીઓને સમજવા, વિચારવાની રીત બદલવા અને માનસિક સંતુલન જાળવવાના 10 મુખ્ય પાઠ.</p><ul class=pts><li>લાગણીઓ કાયમી નથી — તેને વારંવાર મનમાં દોહરાવશો નહીં.</li><li>શરીર, શ્વાસ અને પર્યાવરણ દ્વારા મૂડ સુધારી શકાય છે.</li></ul></article>
+<article class="card" id="ch-6"><div class="chead"><h3>6. પૈસાનું મનોવિજ્ઞાન (The Psychology of Money)</h3><button class="jbtn" type="button" onclick="jumpPdf(21)">Pages 21–23 · Open in PDF →</button></div><p class="csum">મોર્ગન હાઉસેલના 20 નિયમો — બચત, કમ્પાઉન્ડિંગ, ધીરજ અને જોખમ વ્યવસ્થાપન દ્વારા નાણાકીય સ્વતંત્રતા.</p><ul class=pts><li>દેખાડા કરતાં સાચી બચત અને સમયની શક્તિ પર ભરોસો રાખો.</li><li>મુશ્કેલ સમય માટે સલામતી માર્જિન (Margin of Safety) રાખો.</li></ul></article>
+<article class="card" id="ch-7"><div class="chead"><h3>7. રિચ ડેડ પુઅર ડેડ (Rich Dad Poor Dad)</h3><button class="jbtn" type="button" onclick="jumpPdf(24)">Pages 24–25 · Open in PDF →</button></div><p class="csum">રોબર્ટ કિયોસાકીના 9 પાઠ — એસેટ્સ અને લાયાબિલિટી વચ્ચેનો તફાવત, નોકરી સાથે એસેટ્સ બનાવવી અને કૌશલ્ય માટે કામ કરવું.</p><ul class=pts><li>એવી સંપત્તિ બનાવો જે આવક લાવે, માત્ર ખર્ચ વધારે નહીં.</li><li>કારકિર્દીની શરૂઆતમાં સેલ્સ અને ફાઇનાન્સ જેવી કુશળતા શીખો.</li></ul></article>
+  </main>
+</div>
+<script>
+const pdfBase = "\u0aaa\u0ab0\u0acd\u0ab8\u0aa8\u0ab2 \u0aa1\u0ac7\u0ab5\u0ab2\u0aaa\u0aae\u0ac7\u0aa8\u0acd\u0a9f \u0ab0\u0ac7\u0aab\u0ab0\u0aa8\u0acd\u0ab8 - 7 \u0aaa\u0ac1\u0ab8\u0acd\u0aa4\u0a95\u0acb (Gujarati).pdf";
+function jumpPdf(p) { document.getElementById('pf').src = pdfBase + '#page=' + p; }
+function setMode(m) {
+  const w = document.getElementById('wrap');
+  w.classList.toggle('sumonly', m === 'sum');
+  w.classList.toggle('pdfonly', m === 'pdf');
+  document.getElementById('bSplit').classList.toggle('on', m === 'split');
+  document.getElementById('bSum').classList.toggle('on', m === 'sum');
+  document.getElementById('bPdf').classList.toggle('on', m === 'pdf');
+}
+</script>
+</body>
+</html>

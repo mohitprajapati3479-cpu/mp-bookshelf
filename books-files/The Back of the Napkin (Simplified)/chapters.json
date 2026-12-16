@@ -1,0 +1,197 @@
+{
+ "id": "BK001",
+ "folder": "The Back of the Napkin (Simplified)",
+ "pdf_file": "The Back of the Napkin (Simplified).pdf",
+ "pdf_url": "books-files/The Back of the Napkin (Simplified)/The Back of the Napkin (Simplified).pdf",
+ "summary_html_url": "books-files/The Back of the Napkin (Simplified)/Summary.html",
+ "summary_md_url": "books-files/The Back of the Napkin (Simplified)/Summary.md",
+ "cover_url": "pages/BK001.jpg",
+ "title": "The Back of the Napkin (Simplified)",
+ "author": "Dan Roam (Simplified Edition)",
+ "lang": "English",
+ "pages": 310,
+ "size_mb": 5.97,
+ "cats": [
+  "books",
+  "books-comm"
+ ],
+ "overview": "Dan Roam's classic visual problem-solving guide in clear simplified format: how anyone can use simple pen-and-paper drawings to understand complex business problems, find hidden patterns, and explain solutions clearly.",
+ "chapters": [
+  {
+   "num": 1,
+   "title": "Chapter 1 — A Whole New Way of Looking at Business",
+   "start": 5,
+   "end": 19,
+   "summary": "Business at its core is solving problems. Visual thinking uses simple pictures—not artistic talent—to clarify your own thoughts first and then create a shared language with others.",
+   "points": [
+    "Simple sketches help you think before they help you present.",
+    "Visual thinking is about clarity, not making pretty art."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Chapter 2 — Which Problems, Which Pictures, and Who Is 'We'?",
+   "start": 20,
+   "end": 46,
+   "summary": "Identifies the three types of thinkers in every organization (Black Pen/Builders, Yellow Pen/Analyzers, Red Pen/Connectors) and matches problem types to visual clarity.",
+   "points": [
+    "Black Pen draws straight to action; Yellow Pen adds questions; Red Pen connects the big picture.",
+    "Every role can use visual thinking without being an artist."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Chapter 3 — The Four Steps of Visual Thinking",
+   "start": 47,
+   "end": 68,
+   "summary": "Introduces the core 4-step loop: Look (gather raw data), See (spot key patterns), Imagine (manipulate and test ideas), and Show (present clearly to others).",
+   "points": [
+    "Look -> See -> Imagine -> Show turns messy info into action.",
+    "Do not jump straight to Showing before Seeing what actually matters."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Chapter 4 — No Thanks, Just Looking",
+   "start": 69,
+   "end": 90,
+   "summary": "Explains the Look step in detail: collect broad observations, lay everything side-by-side in one view, and strip away noise so relationships jump out.",
+   "points": [
+    "Collect -> Lay out -> Compare side-by-side.",
+    "Never keep related facts trapped in separate files when comparing them."
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Chapter 5 — The Six Ways of Seeing",
+   "start": 91,
+   "end": 110,
+   "summary": "Shows how every problem breaks down into 6 universal questions: Who/What, How Much, Where, When, How, and Why—each pairing naturally with one specific type of picture.",
+   "points": [
+    "Who/What -> Portrait; How Much -> Chart; Where -> Map.",
+    "When -> Timeline; How -> Flowchart; Why -> Multi-variable plot."
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Chapter 6 — The SQVID",
+   "start": 111,
+   "end": 128,
+   "summary": "Presents the SQVID mental dial for Imagine: test every idea across 5 contrasts—Simple vs Elaborate, Qualitative vs Quantitative, Vision vs Execution, Individual vs Comparison, Change vs Status Quo.",
+   "points": [
+    "Use SQVID to refine an idea before drawing it for an audience.",
+    "Tailor the level of detail to what the decision actually requires."
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Chapter 7 — Frameworks for Showing",
+   "start": 129,
+   "end": 148,
+   "summary": "Turns the 6 Ways of Seeing + SQVID into the Visual Thinking Codex—a lookup grid that tells you exactly which chart or diagram to draw for any situation.",
+   "points": [
+    "Match your question type directly to its natural visual framework.",
+    "A napkin + pen is best for early discovery; computers are for final polish."
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Chapter 8 — Showing and the Visual Thinking MBA",
+   "start": 149,
+   "end": 159,
+   "summary": "Applies the entire Visual Thinking toolkit to real business strategy and leadership, showing how executives diagnose company challenges on one page.",
+   "points": [
+    "Complex MBA frameworks simplify dramatically into 6 visual building blocks.",
+    "Lead meetings at a whiteboard to build shared understanding fast."
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Chapter 9 — Who Are Our Customers?",
+   "start": 160,
+   "end": 176,
+   "summary": "Demonstrates Who/What thinking using Portrait diagrams to map who your real customers are, what motivates them, and where segments differ.",
+   "points": [
+    "Draw customer portraits to align product, sales, and support teams.",
+    "Separate real buyer behavior from assumptions."
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Chapter 10 — How Many Are Buying?",
+   "start": 177,
+   "end": 195,
+   "summary": "Uses How Much charts (bars, pies, ratios) to compare quantities, sales numbers, and conversion bottlenecks visually.",
+   "points": [
+    "Quantify key segments side-by-side so priorities become obvious.",
+    "Charts reveal disproportionate winners and leaks immediately."
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Chapter 11 — Where Is Our Business?",
+   "start": 196,
+   "end": 220,
+   "summary": "Applies Where thinking through Maps—both physical geography and conceptual landscape maps showing competitors, channels, and market gaps.",
+   "points": [
+    "Maps reveal overlap, whitespace, and distribution gaps.",
+    "Position competitors visually to see where you actually stand out."
+   ]
+  },
+  {
+   "num": 12,
+   "title": "Chapter 12 — When Can We Fix Things?",
+   "start": 221,
+   "end": 241,
+   "summary": "Applies When thinking via Timelines to sequence dependencies, milestones, and realistic recovery schedules.",
+   "points": [
+    "Put events and tasks on a single timeline to spot bottlenecks.",
+    "Sequence fixes in the right order instead of rushing everything at once."
+   ]
+  },
+  {
+   "num": 13,
+   "title": "Chapter 13 — How Can We Improve Our Business?",
+   "start": 242,
+   "end": 254,
+   "summary": "Uses How thinking via Flowcharts to trace step-by-step operations, handoffs, and broken workflows.",
+   "points": [
+    "Draw the actual end-to-end workflow to spot wasted steps.",
+    "Fix system bottlenecks rather than blaming individuals."
+   ]
+  },
+  {
+   "num": 14,
+   "title": "Chapter 14 — Why Should We Even Bother?",
+   "start": 255,
+   "end": 275,
+   "summary": "Tackles Why questions using Multi-Variable Plots to connect cause-and-effect across multiple changing factors.",
+   "points": [
+    "Combine multiple variables on one plot to see why outcomes shift.",
+    "Connect daily execution back to long-term purpose."
+   ]
+  },
+  {
+   "num": 15,
+   "title": "Chapter 15 — Show-and-Tell in Business",
+   "start": 276,
+   "end": 294,
+   "summary": "Breaks down how to deliver memorable presentations by telling a clear visual story rather than reading crowded text slides.",
+   "points": [
+    "Draw live or reveal simple visuals step by step.",
+    "Keep audience engagement open instead of hiding behind a script."
+   ]
+  },
+  {
+   "num": 16,
+   "title": "Chapter 16 — Drawing Conclusions",
+   "start": 295,
+   "end": 310,
+   "summary": "Recaps the complete 3 -> 4 -> 5 -> 6 formula (3 tools, 4 steps, 5 SQVID questions, 6 ways of seeing) as an everyday Swiss Army knife for thinking.",
+   "points": [
+    "3 tools (eyes, mind's eye, hand-eye) + 4 steps + 5 SQVID + 6 ways.",
+    "Start small: sketch your next problem on paper before opening slides."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "BK020",
+ "folder": "Ultimate Habit Tracker",
+ "pdf_file": "Ultimate Habit Tracker.pdf",
+ "pdf_url": "books-files/Ultimate Habit Tracker/Ultimate Habit Tracker.pdf",
+ "summary_html_url": "books-files/Ultimate Habit Tracker/Summary.html",
+ "summary_md_url": "books-files/Ultimate Habit Tracker/Summary.md",
+ "cover_url": "pages/BK020.jpg",
+ "title": "Ultimate Habit Tracker (Daily Productivity Sheet)",
+ "author": "Productivity Template",
+ "lang": "English",
+ "pages": 1,
+ "size_mb": 0.11,
+ "cats": [
+  "books",
+  "books-emotions"
+ ],
+ "overview": "1-page printable daily productivity & habit matrix tracking 31 days of core habits across 4+ weeks with Done/Not Done percentages.",
+ "chapters": [
+  {
+   "num": 1,
+   "title": "1. Daily Habit Matrix & Progress Tracker",
+   "start": 1,
+   "end": 1,
+   "summary": "A single-page 31-day habit grid featuring daily Done/Not Done counters, completion percentage row, weekly grouping (Weeks 1–4 + Extra), and starter habits (Wake up at 5 AM, 10 Min walk, Read for 20 minutes).",
+   "points": [
+    "Keep your habit list small (3–5 keystone habits) so daily tracking takes under 1 minute.",
+    "Print and check off habits every night to build visible momentum."
+   ]
+  }
+ ]
+}

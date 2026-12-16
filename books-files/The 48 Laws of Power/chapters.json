@@ -1,0 +1,561 @@
+{
+ "id": "BK006",
+ "folder": "The 48 Laws of Power",
+ "pdf_file": "The 48 Laws of Power.pdf",
+ "pdf_url": "books-files/The 48 Laws of Power/The 48 Laws of Power.pdf",
+ "summary_html_url": "books-files/The 48 Laws of Power/Summary.html",
+ "summary_md_url": "books-files/The 48 Laws of Power/Summary.md",
+ "cover_url": "pages/BK006.jpg",
+ "title": "The 48 Laws of Power",
+ "author": "Robert Greene",
+ "lang": "English",
+ "pages": 476,
+ "size_mb": 29.62,
+ "cats": [
+  "books",
+  "books-mindset"
+ ],
+ "overview": "Robert Greene's complete 48-law study of strategic power, perception, timing, and leverage—presented law-by-law with clear explanations and real-world examples so you can recognize power plays in work and negotiation.",
+ "chapters": [
+  {
+   "num": 0,
+   "title": "Preface — Understanding the Game of Power",
+   "start": 17,
+   "end": 23,
+   "summary": "Robert Greene introduces power as an unavoidable social force. Whether you seek power or try to avoid it, everyone around you plays power games in workplaces, politics, and negotiations. The goal of this book is to help you read those moves clearly so you are not blindsided.",
+   "points": [
+    "Read human behavior objectively instead of assuming everyone shares your goodwill.",
+    "Master emotional self-control—anger and ego always weaken your position.",
+    "Use these 48 laws primarily as defensive radar in competitive or political environments."
+   ]
+  },
+  {
+   "num": 1,
+   "title": "Law 1: Never Outshine the Master",
+   "start": 24,
+   "end": 30,
+   "summary": "When you make someone above you look mediocre in front of others, you create insecurity, not gratitude. People in power protect their position first and reward talent second.",
+   "points": [
+    "Real-life example: A junior developer publicly fixes the senior architect's bug live in a client call. The architect looks incompetent in front of the client. The junior gets quietly excluded from the next big project, despite being technically right.",
+    "Core rule: Apply 'Never Outshine the Master' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 2,
+   "title": "Law 2: Never Put Too Much Trust in Friends, Use Enemies",
+   "start": 31,
+   "end": 38,
+   "summary": "Friends often hide weaknesses to protect the friendship and can turn resentful with power imbalance. A former rival, hired for a role, has something to prove and no history of favors owed.",
+   "points": [
+    "Real-life example: A startup founder hires his best friend as co-founder out of loyalty; the friend under-delivers because there's no real accountability. A hired ex-competitor in the same role outworks him — she has nothing to fall back on except performance.",
+    "Core rule: Apply 'Never Put Too Much Trust in Friends, Use Enemies' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 3,
+   "title": "Law 3: Conceal Your Intentions",
+   "start": 39,
+   "end": 53,
+   "summary": "If people know your real plan, they can block it, copy it, or prepare a defense before you move. Ambiguity keeps your options open.",
+   "points": [
+    "Real-life example: A company planning to enter a new city market doesn't announce it. By the time competitors notice the trucks and hoardings, the new branch is already operational and taking customers.",
+    "Core rule: Apply 'Conceal Your Intentions' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 4,
+   "title": "Law 4: Always Say Less Than Necessary",
+   "start": 54,
+   "end": 59,
+   "summary": "Over-explaining looks like you're trying too hard to convince someone, which reads as weakness. A short, confident statement carries more authority and leaves less for the other side to pick apart.",
+   "points": [
+    "Real-life example: In a salary negotiation, saying \"I'll need to think about this\" and staying quiet works better than a 10-minute justification of why you deserve more. The silence puts the pressure back on the other side. 4",
+    "Core rule: Apply 'Always Say Less Than Necessary' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 5,
+   "title": "Law 5: Guard Your Reputation With Your Life",
+   "start": 60,
+   "end": 66,
+   "summary": "Reputation acts as leverage before you even speak — people treat you based on what they've heard. Once it's damaged, everyone feels safe attacking you, even people who never dealt with you directly.",
+   "points": [
+    "Real-life example: One unresolved bad review about food poisoning can cost a restaurant customers who never even ordered from there — they just saw the review and decided not to risk it.",
+    "Core rule: Apply 'Guard Your Reputation With Your Life' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 6,
+   "title": "Law 6: Court Attention at All Costs",
+   "start": 67,
+   "end": 78,
+   "summary": "Competence that stays invisible gets passed over for competence that gets seen. Visibility, not just quality of work, decides who gets remembered for promotions and opportunities.",
+   "points": [
+    "Real-life example: An employee who quietly does great work but never presents it in meetings gets overlooked for a raise that goes to a louder, less effective colleague who reports progress every week.",
+    "Core rule: Apply 'Court Attention at All Costs' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 7,
+   "title": "Law 7: Get Others to Do the Work, Take the Credit",
+   "start": 79,
+   "end": 84,
+   "summary": "Position yourself as the person who assembles and directs effort, not just the one who executes it. Credit tends to flow to whoever is seen orchestrating the outcome.",
+   "points": [
+    "Real-life example: A founder who builds a strong engineering team and presents the product to investors is remembered as \"the visionary\" — even though the actual code was written by five other people.",
+    "Core rule: Apply 'Get Others to Do the Work, Take the Credit' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 8,
+   "title": "Law 8: Make Other People Come to You",
+   "start": 85,
+   "end": 91,
+   "summary": "Whoever chases is at a disadvantage; whoever is chased sets the terms. Creating demand, rather than begging for attention, flips the power dynamic.",
+   "points": [
+    "Real-life example: Instead of cold-emailing every potential customer, a small agency builds a portfolio and a waitlist. Clients start reaching out first, and now the agency can pick which projects to take.",
+    "Core rule: Apply 'Make Other People Come to You' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 9,
+   "title": "Law 9: Win Through Actions, Never Through Argument",
+   "start": 92,
+   "end": 98,
+   "summary": "A demonstrated result ends debates that words never could. Arguing invites more argument; results speak for themselves and are hard to dispute.",
+   "points": [
+    "Real-life example: Instead of arguing in a meeting that a new process would save time, an employee just quietly runs it on his own team for two weeks and shows the numbers. The debate ends immediately. 5",
+    "Core rule: Apply 'Win Through Actions, Never Through Argument' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 10,
+   "title": "Law 10: Infection: Avoid the Unhappy and Unlucky",
+   "start": 99,
+   "end": 104,
+   "summary": "Negative attitudes and chronic bad luck spread socially — people around consistently unlucky or bitter individuals start absorbing the same patterns.",
+   "points": [
+    "Real-life example: A student drops a study group that spends more time complaining about the syllabus than studying it. Grades noticeably improve after joining a more focused group.",
+    "Core rule: Apply 'Infection: Avoid the Unhappy and Unlucky' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 11,
+   "title": "Law 11: Learn to Keep People Dependent on You",
+   "start": 105,
+   "end": 111,
+   "summary": "Being indispensable protects your position better than being merely liked. If people need your specific knowledge or skill, they can't easily remove you.",
+   "points": [
+    "Real-life example: An engineer who's the only one who understands a company's old but critical legacy system stays employed through layoffs that hit others with more \"replaceable\" skill sets.",
+    "Core rule: Apply 'Learn to Keep People Dependent on You' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 12,
+   "title": "Law 12: Use Selective Honesty and Generosity to Disarm",
+   "start": 112,
+   "end": 117,
+   "summary": "One well-timed act of genuine generosity lowers a person's guard for everything that follows, because it feels sincere.",
+   "points": [
+    "Real-life example: A salesperson who gives a genuinely useful, no-strings-attached free consultation earns enough trust that the client barely negotiates on the actual paid contract.",
+    "Core rule: Apply 'Use Selective Honesty and Generosity to Disarm' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 13,
+   "title": "Law 13: Appeal to Self-Interest, Not Mercy or Gratitude",
+   "start": 118,
+   "end": 123,
+   "summary": "People act on what benefits them, not on sympathy for your situation. Framing a request around the other person's gain gets a faster yes.",
+   "points": [
+    "Real-life example: \"This partnership will double your reach in six months\" gets a meeting booked. \"I really need this deal to hit my target\" usually doesn't.",
+    "Core rule: Apply 'Appeal to Self-Interest, Not Mercy or Gratitude' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 14,
+   "title": "Law 14: Pose as a Friend, Work as a Spy",
+   "start": 124,
+   "end": 129,
+   "summary": "Genuine-seeming rapport gets people to reveal information they'd never hand over to someone acting obviously interrogative.",
+   "points": [
+    "Real-life example: At an industry meetup, casually asking a competitor's employee about their team's hiring plans over coffee reveals more than any formal competitive research report would. 6",
+    "Core rule: Apply 'Pose as a Friend, Work as a Spy' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 15,
+   "title": "Law 15: Crush Your Enemy Totally",
+   "start": 130,
+   "end": 137,
+   "summary": "A threat that's only half-defeated often returns angrier and better prepared. Leaving a rival wounded but alive invites revenge.",
+   "points": [
+    "Real-life example: When a toxic co-founder has to be removed, the remaining founders buy out his shares completely instead of leaving him a small stake — a small stake would give him a permanent reason to undermine the company.",
+    "Core rule: Apply 'Crush Your Enemy Totally' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 16,
+   "title": "Law 16: Use Absence to Increase Respect and Honor",
+   "start": 138,
+   "end": 145,
+   "summary": "Constant availability breeds familiarity, and familiarity breeds a drop in perceived value. Scarcity of your presence makes people value it more.",
+   "points": [
+    "Real-life example: A freelance consultant who's always instantly available gets treated like a commodity and haggled on price. One who's visibly booked out weeks in advance gets treated as premium — and paid like it.",
+    "Core rule: Apply 'Use Absence to Increase Respect and Honor' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 17,
+   "title": "Law 17: Keep Others in Suspended Terror: Cultivate Unpredictability",
+   "start": 146,
+   "end": 152,
+   "summary": "When your reactions are too predictable, people learn to plan around you and manipulate you safely. A degree of unpredictability keeps them cautious.",
+   "points": [
+    "Real-life example: A manager who doesn't always respond to missed deadlines the same way keeps the team from calculating exactly how much slack they can get away with.",
+    "Core rule: Apply 'Keep Others in Suspended Terror: Cultivate Unpredictability' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 18,
+   "title": "Law 18: Don't Build Fortresses — Isolation Is Dangerous",
+   "start": 153,
+   "end": 159,
+   "summary": "Cutting yourself off to feel \"safe\" actually removes your access to information, allies, and warning signs. Isolation looks like protection but is usually a liability.",
+   "points": [
+    "Real-life example: A founder who never leaves the office and only talks to his own team loses touch with what customers actually want, and gets blindsided by a competitor who was closer to the market.",
+    "Core rule: Apply 'Don't Build Fortresses — Isolation Is Dangerous' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 19,
+   "title": "Law 19: Know Who You're Dealing With",
+   "start": 160,
+   "end": 167,
+   "summary": "The exact same tactic that works on one person will backfire badly on another. Reading who you're up against matters more than having one fixed playbook.",
+   "points": [
+    "Real-life example: Hard-negotiating aggressively with a supplier who has ten other buyers is reasonable. Doing the same with your only supplier, who has no competition, can get you cut off entirely. 7",
+    "Core rule: Apply 'Know Who You're Dealing With' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 20,
+   "title": "Law 20: Do Not Commit to Anyone",
+   "start": 168,
+   "end": 178,
+   "summary": "Staying neutral in conflicts you don't need to be part of keeps your options and relationships open on all sides.",
+   "points": [
+    "Real-life example: When two VPs are quietly feuding over budget, a smart manager stays useful to both instead of publicly siding with either — and ends up trusted by whichever one wins.",
+    "Core rule: Apply 'Do Not Commit to Anyone' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 21,
+   "title": "Law 21: Play a Sucker to Catch a Sucker",
+   "start": 179,
+   "end": 185,
+   "summary": "Being underestimated gets people to lower their guard around you, revealing information or intentions they'd hide from someone they saw as sharp.",
+   "points": [
+    "Real-life example: An investor plays intentionally naive during due-diligence questions to see how aggressively the founder oversells the numbers when they think no one's checking closely.",
+    "Core rule: Apply 'Play a Sucker to Catch a Sucker' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 22,
+   "title": "Law 22: Use the Surrender Tactic: Weakness Into Power",
+   "start": 186,
+   "end": 193,
+   "summary": "Conceding early on a small point can stop a bigger loss and buy real goodwill, turning an apparent weakness into a strategic move.",
+   "points": [
+    "Real-life example: A vendor who admits a minor billing mistake immediately and fixes it fast earns enough trust that the client doesn't scrutinize the much larger invoice a month later.",
+    "Core rule: Apply 'Use the Surrender Tactic: Weakness Into Power' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 23,
+   "title": "Law 23: Concentrate Your Forces",
+   "start": 194,
+   "end": 200,
+   "summary": "One deep, well-resourced push in a single area outperforms the same effort spread thin across many. Focus beats breadth when resources are limited.",
+   "points": [
+    "Real-life example: A small D2C brand that dominates delivery and reviews in one city consistently beats a competitor that launched weak, half-supported operations in five cities at once.",
+    "Core rule: Apply 'Concentrate Your Forces' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 24,
+   "title": "Law 24: Play the Perfect Courtier",
+   "start": 201,
+   "end": 213,
+   "summary": "Every environment — an office, an investor meeting, a classroom — has unwritten rules of behavior. Knowing them before acting prevents unnecessary damage.",
+   "points": [
+    "Real-life example: Knowing which topics are politically sensitive with a particular investor before the pitch meeting avoids an accidental deal-breaker mid-conversation. 8",
+    "Core rule: Apply 'Play the Perfect Courtier' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 25,
+   "title": "Law 25: Re-Create Yourself",
+   "start": 214,
+   "end": 222,
+   "summary": "People's old impression of you can box you in permanently if you let it. Deliberately shaping a new image resets how you're perceived.",
+   "points": [
+    "Real-life example: A student known in college as \"the guy who never submits on time\" starts actively sharing finished side-projects online before job interviews, replacing the old reputation with a new one.",
+    "Core rule: Apply 'Re-Create Yourself' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 26,
+   "title": "Law 26: Keep Your Hands Clean",
+   "start": 223,
+   "end": 237,
+   "summary": "Being visibly associated with unpleasant necessary actions costs you goodwill, even when the action was justified. Letting a proxy handle the ugly part protects your standing.",
+   "points": [
+    "Real-life example: A manager who has HR formally deliver a termination, rather than doing it personally in a confrontational way, avoids being the villain in the team's memory of the event.",
+    "Core rule: Apply 'Keep Your Hands Clean' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 27,
+   "title": "Law 27: Play on People's Need to Believe",
+   "start": 238,
+   "end": 249,
+   "summary": "A compelling vision or mission moves people further than a logical pitch ever could, because belonging and belief are emotional needs, not just rational calculations.",
+   "points": [
+    "Real-life example: An early-stage startup that frames itself around a mission attracts strong engineers willing to take a pay cut — something a purely \"competitive salary\" pitch couldn't have done.",
+    "Core rule: Apply 'Play on People's Need to Believe' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 28,
+   "title": "Law 28: Enter Action With Boldness",
+   "start": 250,
+   "end": 258,
+   "summary": "Hesitation after committing to a decision signals weakness and invites second-guessing from everyone watching. Full commitment, even to an imperfect plan, projects strength.",
+   "points": [
+    "Real-life example: Once a product has launched, publicly hedging on whether it'll succeed undermines the very customers you're trying to convince. Committing to the message, doubts and all, works better internally.",
+    "Core rule: Apply 'Enter Action With Boldness' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 29,
+   "title": "Law 29: Plan All the Way to the End",
+   "start": 259,
+   "end": 267,
+   "summary": "Focusing only on the next move without thinking through the final outcome leads to decisions that look smart short- term and disastrous long-term.",
+   "points": [
+    "Real-life example: A founder who thinks through exit terms and investor control clauses before raising money avoids being pushed out of her own company two funding rounds later. 9",
+    "Core rule: Apply 'Plan All the Way to the End' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 30,
+   "title": "Law 30: Make Your Accomplishments Seem Effortless",
+   "start": 268,
+   "end": 276,
+   "summary": "Visible struggle undercuts how impressive a result looks, even though the struggle is real. Polish in the final presentation matters more than people admit.",
+   "points": [
+    "Real-life example: Presenting a finished report calmly and confidently lands better than narrating every all-nighter and near-miss it took to finish it — even though both took the same effort.",
+    "Core rule: Apply 'Make Your Accomplishments Seem Effortless' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 31,
+   "title": "Law 31: Control the Options: Deal the Cards",
+   "start": 277,
+   "end": 285,
+   "summary": "Offering people a choice between two options you're comfortable with feels like freedom to them, while actually keeping control with you.",
+   "points": [
+    "Real-life example: \"Would Tuesday or Wednesday work for the call?\" gets a faster, easier yes than \"When are you free?\" — and both options were fine for you anyway.",
+    "Core rule: Apply 'Control the Options: Deal the Cards' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 32,
+   "title": "Law 32: Play to People's Fantasies",
+   "start": 286,
+   "end": 293,
+   "summary": "People act on how something makes them feel and imagine, not on cold facts. Selling the feeling usually outperforms selling the specifications.",
+   "points": [
+    "Real-life example: Real estate listings sell \"your future weekend mornings on this balcony,\" not square footage — and it consistently converts better than a pure numbers-and-features pitch.",
+    "Core rule: Apply 'Play to People's Fantasies' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 33,
+   "title": "Law 33: Discover Each Man's Thumbscrew",
+   "start": 294,
+   "end": 304,
+   "summary": "Every person has one specific thing that motivates them most — recognition, money, security, fear of missing out. Using the wrong lever on the wrong person fails, even with good intentions.",
+   "points": [
+    "Real-life example: One team member is driven by public recognition and thrives on being named in updates; another is only motivated by a bonus. Praising the second one in a meeting does nothing for their output — the reward has to match the person.",
+    "Core rule: Apply 'Discover Each Man's Thumbscrew' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 34,
+   "title": "Law 34: Be Royal in Your Own Fashion",
+   "start": 305,
+   "end": 313,
+   "summary": "How you carry yourself sets the baseline for how others calibrate their treatment of you. Acting like you deserve respect, within reason, tends to produce it.",
+   "points": [
+    "Real-life example: A newly promoted manager who makes decisions calmly and directly from day one gets deferred to faster than one who's visibly unsure and apologetic about giving instructions. 10",
+    "Core rule: Apply 'Be Royal in Your Own Fashion' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 35,
+   "title": "Law 35: Master the Art of Timing",
+   "start": 314,
+   "end": 322,
+   "summary": "The exact same move can succeed or fail purely based on when it's made — timing changes outcomes as much as the content of the move itself.",
+   "points": [
+    "Real-life example: Asking for a raise right after closing a major deal lands very differently than asking during a company hiring freeze, even if the request itself is identical.",
+    "Core rule: Apply 'Master the Art of Timing' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 36,
+   "title": "Law 36: Disdain Things You Cannot Have",
+   "start": 323,
+   "end": 331,
+   "summary": "Publicly chasing something you clearly can't get makes you look weak and desperate. Ignoring it entirely preserves your image better than visible longing.",
+   "points": [
+    "Real-life example: After a promotion goes to someone else, continuing to campaign for it publicly damages your standing more than the original loss did. Moving on visibly and quickly preserves respect.",
+    "Core rule: Apply 'Disdain Things You Cannot Have' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 37,
+   "title": "Law 37: Create Compelling Spectacles",
+   "start": 332,
+   "end": 339,
+   "summary": "A striking, memorable moment sticks in people's minds far longer than a well-reasoned explanation. Symbolic gestures often outperform logic in what people actually remember.",
+   "points": [
+    "Real-life example: A dramatic, well-produced product launch event gets remembered and shared; a detailed press release explaining the same features, sent quietly by email, gets ignored.",
+    "Core rule: Apply 'Create Compelling Spectacles' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 38,
+   "title": "Law 38: Think as You Like, Behave Like Others",
+   "start": 340,
+   "end": 347,
+   "summary": "Publicly displaying unconventional opinions through your behavior invites unnecessary conflict, even when you're right. Private conviction, public conformity, avoids wasted battles.",
+   "points": [
+    "Real-life example: Keeping a genuinely radical business strategy in your private notes while presenting a more conventional version to a conservative investor avoids losing the funding entirely over a philosophical disagreement.",
+    "Core rule: Apply 'Think as You Like, Behave Like Others' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 39,
+   "title": "Law 39: Stir Up Waters to Catch Fish",
+   "start": 348,
+   "end": 355,
+   "summary": "Deliberately provoking an emotional reaction in someone reveals their real position — people show their true priorities when rattled, not when calm and guarded.",
+   "points": [
+    "Real-life example: A tough, slightly provocative question in a negotiation forces the other side to reveal their actual walk-away point, something they'd never state directly if asked politely. 11",
+    "Core rule: Apply 'Stir Up Waters to Catch Fish' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 40,
+   "title": "Law 40: Despise the Free Lunch",
+   "start": 356,
+   "end": 369,
+   "summary": "Free offers usually come with a hidden cost or expectation attached — nothing genuinely free tends to be as valuable as something you've paid appropriately for.",
+   "points": [
+    "Real-life example: A \"free\" consulting session is often really a structured sales pitch. Going in aware of that changes how much weight you give the advice offered.",
+    "Core rule: Apply 'Despise the Free Lunch' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 41,
+   "title": "Law 41: Avoid Stepping Into a Great Man's Shoes",
+   "start": 370,
+   "end": 380,
+   "summary": "Directly replacing someone legendary invites constant comparison you're likely to lose. Redefining the role instead of copying the predecessor works better.",
+   "points": [
+    "Real-life example: A new CEO replacing a beloved, charismatic founder does better by carving out a distinct leadership style than by trying to imitate the founder's exact manner.",
+    "Core rule: Apply 'Avoid Stepping Into a Great Man's Shoes' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 42,
+   "title": "Law 42: Strike the Shepherd and the Sheep Will Scatter",
+   "start": 381,
+   "end": 389,
+   "summary": "Problems often have one root source that's driving a wider group's bad behavior. Addressing that one source is more effective than managing every individual symptom.",
+   "points": [
+    "Real-life example: A team's constant daily arguments trace back to one disruptive member. Managing that one relationship directly resolves far more than mediating each individual argument separately.",
+    "Core rule: Apply 'Strike the Shepherd and the Sheep Will Scatter' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 43,
+   "title": "Law 43: Work on the Hearts and Minds of Others",
+   "start": 390,
+   "end": 398,
+   "summary": "People rarely act against someone they genuinely like, regardless of the logic presented to them. Building real rapport before the ask increases the odds of a yes.",
+   "points": [
+    "Real-life example: A salesperson who spends the first meeting genuinely getting to know a client, with no pitch at all, gets a warmer reception to the price increase discussion a month later.",
+    "Core rule: Apply 'Work on the Hearts and Minds of Others' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 44,
+   "title": "Law 44: Disarm and Infuriate With the Mirror Effect",
+   "start": 399,
+   "end": 414,
+   "summary": "Calmly reflecting someone's own aggressive behavior back at them, without escalating, exposes how it looks from the outside and often stops it.",
+   "points": [
+    "Real-life example: Calmly repeating an aggressive colleague's own harsh words back to them, word for word, in a meeting often makes them realize how they sounded — more effectively than confronting them directly. 12",
+    "Core rule: Apply 'Disarm and Infuriate With the Mirror Effect' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 45,
+   "title": "Law 45: Preach Change, Deliver It Gradually",
+   "start": 415,
+   "end": 422,
+   "summary": "Announcing a big vision for change while actually rolling it out in small, manageable doses reduces resistance. Sudden, sweeping change triggers pushback even when it's genuinely needed.",
+   "points": [
+    "Real-life example: A new process gets piloted with one team first, worked out, and only then extended company-wide — instead of forcing the whole org to switch overnight and dealing with the resulting chaos.",
+    "Core rule: Apply 'Preach Change, Deliver It Gradually' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 46,
+   "title": "Law 46: Never Appear Too Perfect",
+   "start": 423,
+   "end": 432,
+   "summary": "Flawless presentation breeds quiet envy and suspicion. A visible, minor, honest flaw actually makes people trust and like you more.",
+   "points": [
+    "Real-life example: A leader who openly admits one real mistake in a public update earns more trust from the team than one who presents an unbroken record of success.",
+    "Core rule: Apply 'Never Appear Too Perfect' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 47,
+   "title": "Law 47: Do Not Go Past the Mark You Aimed For",
+   "start": 433,
+   "end": 441,
+   "summary": "Pushing a win too far — humiliating a defeated rival, over-negotiating a already-good deal — turns a manageable opponent into a determined enemy.",
+   "points": [
+    "Real-life example: Winning a tough negotiation and then also publicly gloating about it turns a business partner who'd have worked with you again into someone actively looking for a way to get even.",
+    "Core rule: Apply 'Do Not Go Past the Mark You Aimed For' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  },
+  {
+   "num": 48,
+   "title": "Law 48: Assume Formlessness",
+   "start": 442,
+   "end": 476,
+   "summary": "A rigid, fixed strategy is easy for opponents to study and out-maneuver over time. Staying adaptable and willing to change approach keeps you harder to predict and defeat.",
+   "points": [
+    "Real-life example: A business that can pivot its entire model when the market shifts — like a restaurant chain moving fast into delivery- only formats — survives disruptions that kill competitors locked into one fixed way of operating. 13",
+    "Core rule: Apply 'Assume Formlessness' thoughtfully in negotiations and strategy, never carelessly with close family."
+   ]
+  }
+ ]
+}

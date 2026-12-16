@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MP Bookshelf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:#f4f6f9; --panel:#ffffff; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb;
+    --acc:#1d4ed8; --acc-ink:#ffffff; --acc-soft:#eff6ff; --acc-border:#bfdbfe;
+    --fs:16px;
+    --font:"Inter","Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,-apple-system,sans-serif;
+  }
+  :root[data-reader="dark"] {
+    --bg:#0f141c; --panel:#161d27; --card:#1b2430; --ink:#f3f4f6; --muted:#9ca3af; --line:#283445;
+    --acc:#60a5fa; --acc-ink:#0b1220; --acc-soft:rgba(59,130,246,.14); --acc-border:rgba(96,165,250,.35);
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font-family:var(--font); font-size:15px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+  button { font:inherit; color:inherit; }
+  :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+
+  .topbar { height:56px; display:flex; align-items:center; gap:12px; padding:0 16px; background:var(--panel); border-bottom:1px solid var(--line); overflow-x:auto; }
+  .brand { font-weight:700; font-size:17px; white-space:nowrap; margin-right:6px; letter-spacing:-.01em; }
+  .nav { display:flex; gap:14px; font-size:13px; font-weight:600; color:var(--muted); margin-right:auto; white-space:nowrap; }
+  .nav a { text-decoration:none; padding:4px 0; border-bottom:2px solid transparent; }
+  .nav a:hover, .nav a.on { color:var(--ink); border-color:var(--acc); }
+  .seg { display:inline-flex; gap:3px; background:var(--bg); border:1px solid var(--line); padding:3px; border-radius:8px; flex-shrink:0; }
+  .seg button { border:0; background:none; padding:5px 11px; border-radius:6px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; white-space:nowrap; }
+  .seg button[aria-pressed="true"] { background:var(--acc); color:var(--acc-ink); }
+  .toolbtn { border:1px solid var(--line); background:var(--panel); border-radius:7px; padding:5px 10px; font-size:13px; font-weight:600; cursor:pointer; white-space:nowrap; text-decoration:none; }
+  .toolbtn:hover { border-color:var(--acc); color:var(--acc); }
+
+  /* 3-pane order: Sidebar (Books list) -> 1. Written PDF -> 2. Summarization (after written part) */
+  .layout { display:grid; grid-template-columns:270px 44% 1fr; height:calc(100vh - 56px); min-height:0; }
+  .layout.sumonly { grid-template-columns:270px 1fr; }
+  .layout.sumonly .pdfpane { display:none; }
+  .layout.pdfonly { grid-template-columns:270px 1fr; }
+  .layout.pdfonly .sumcol { display:none; }
+
+  .sidebar { background:var(--panel); border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; }
+  .searchbox { padding:10px 12px; border-bottom:1px solid var(--line); }
+  .searchbox input { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:7px; background:var(--bg); color:var(--ink); font:13px var(--font); }
+  .side-tabs { display:grid; grid-template-columns:1fr 1fr; border-bottom:1px solid var(--line); }
+  .side-tabs button { border:0; background:none; padding:9px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+  .side-tabs button[aria-pressed="true"] { color:var(--acc); border-bottom-color:var(--acc); background:var(--acc-soft); }
+  .sidelist { flex:1; overflow:auto; padding:8px; }
+  .bookbtn { width:100%; text-align:left; border:1px solid transparent; background:none; border-radius:7px; padding:9px 11px; cursor:pointer; display:block; margin-bottom:3px; font-size:13.5px; font-weight:500; line-height:1.35; }
+  .bookbtn:hover { background:var(--bg); }
+  .bookbtn[aria-current="true"] { background:var(--acc-soft); border-color:var(--acc-border); color:var(--acc); font-weight:600; }
+  .chlink { width:100%; text-align:left; border:0; background:none; border-radius:7px; padding:8px 10px; cursor:pointer; display:flex; justify-content:space-between; gap:8px; align-items:baseline; font-size:13px; line-height:1.35; margin-bottom:2px; }
+  .chlink:hover { background:var(--acc-soft); color:var(--acc); }
+  .chlink.active { background:var(--acc-soft); color:var(--acc); font-weight:600; }
+  .chlink .pg { font-size:12px; color:var(--muted); flex-shrink:0; }
+
+  /* 1. Written Part (PDF) */
+  .pdfpane { display:flex; flex-direction:column; border-right:1px solid var(--line); background:#1f2937; min-height:0; }
+  .pdfbar { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:8px 12px; background:var(--panel); border-bottom:1px solid var(--line); font-size:13px; }
+  .pdfbar b { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .pdfpane iframe { flex:1; width:100%; border:0; background:#1f2937; }
+
+  /* 2. Summarization (Appears after the Written PDF) */
+  .sumcol { overflow:auto; padding:24px clamp(18px, 3vw, 38px) 72px; }
+  .sumwrap { max-width:820px; margin:0 auto; font-size:var(--fs); }
+  .bhead { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px; display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; }
+  .bhead img { width:72px; height:98px; object-fit:cover; border-radius:6px; border:1px solid var(--line); flex-shrink:0; }
+  .bhead h1 { margin:0 0 6px; font-size:clamp(19px, 2.3vw, 25px); font-weight:700; line-height:1.25; }
+  .bhead .bmeta { font-size:13px; color:var(--muted); margin-bottom:10px; }
+  .bhead .acts { display:flex; flex-wrap:wrap; gap:8px; }
+  .over { background:var(--acc-soft); border:1px solid var(--acc-border); border-radius:10px; padding:15px 18px; margin-bottom:20px; }
+  .over .lab { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--acc); margin-bottom:4px; }
+
+  .sec-bar { display:flex; justify-content:space-between; align-items:center; margin:6px 0 12px; }
+  .sec-bar h2 { margin:0; font-size:16px; font-weight:700; }
+  .sec-bar span { font-size:13px; color:var(--muted); }
+
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+  .card:target, .card.hl { border-color:var(--acc); box-shadow:0 0 0 2px var(--acc-soft); }
+  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
+  .chead h3 { margin:0; font-size:1.06em; font-weight:700; line-height:1.35; }
+  .jbtn { border:1px solid var(--acc-border); background:var(--acc-soft); color:var(--acc); border-radius:6px; padding:4px 10px; font-size:12px; font-weight:600; cursor:pointer; white-space:nowrap; }
+  .jbtn:hover { background:var(--acc); color:var(--acc-ink); }
+  .csum { margin:0 0 10px; }
+  .pts { margin:0; padding-left:20px; color:var(--muted); }
+  .pts li { margin-bottom:4px; color:var(--ink); opacity:.9; }
+
+  @media (max-width:980px) {
+    .layout { grid-template-columns:1fr; height:auto; }
+    .sidebar { max-height:260px; }
+    .pdfpane { height:72vh; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">MP Bookshelf</span>
+  <nav class="nav">
+    <a class="on" href="./books.html">Books</a>
+    <a href="./library.html">3D Bookshelf</a>
+  </nav>
+  <div class="seg" role="group" aria-label="View layout">
+    <button type="button" id="mSplit" aria-pressed="true">1. PDF → 2. Summary</button>
+    <button type="button" id="mPdf" aria-pressed="false">PDF Only</button>
+    <button type="button" id="mSum" aria-pressed="false">Summary Only (HD)</button>
+  </div>
+  <button type="button" class="toolbtn" id="fsDown" title="Smaller text">A-</button>
+  <button type="button" class="toolbtn" id="fsUp" title="Larger text">A+</button>
+  <button type="button" class="toolbtn" id="themeBtn">Dark / Light</button>
+</header>
+
+<div class="layout" id="layout">
+  <aside class="sidebar">
+    <div class="searchbox"><input id="q" type="search" placeholder="Search books or chapters…"></div>
+    <div class="side-tabs">
+      <button type="button" id="stBooks" aria-pressed="true">Books</button>
+      <button type="button" id="stChaps" aria-pressed="false">Chapters</button>
+    </div>
+    <div class="sidelist" id="sidelist"></div>
+  </aside>
+
+  <section class="pdfpane" aria-label="Written Part (PDF)">
+    <div class="pdfbar">
+      <b id="pdfName">1. Written Part (PDF)</b>
+      <div style="display:flex;gap:8px;align-items:center">
+        <span id="pdfPageBadge" style="color:var(--muted)">Page 1</span>
+        <a class="toolbtn" id="pdfTabLink" href="#" target="_blank" rel="noopener">Open PDF ↗</a>
+      </div>
+    </div>
+    <iframe id="pdfFrame" title="Book PDF"></iframe>
+  </section>
+
+  <main class="sumcol" id="sumcol" aria-label="Chapter-by-Chapter Summarization">
+    <div class="sumwrap" id="sumwrap">Loading MP Bookshelf…</div>
+  </main>
+</div>
+
+<script type="module">
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+
+let BOOKS = [], CUR = null, SIDE_TAB = 'books', MODE = 'split', FS = 16;
+
+function applyPrefs() {
+  document.documentElement.style.setProperty('--fs', FS + 'px');
+  try {
+    if (localStorage.getItem('books_dark') === '1') document.documentElement.dataset.reader = 'dark';
+    else delete document.documentElement.dataset.reader;
+  } catch (e) {}
+}
+$('#fsDown').onclick = () => { FS = Math.max(13, FS - 1); applyPrefs(); };
+$('#fsUp').onclick = () => { FS = Math.min(22, FS + 1); applyPrefs(); };
+$('#themeBtn').onclick = () => {
+  const dark = document.documentElement.dataset.reader !== 'dark';
+  try { localStorage.setItem('books_dark', dark ? '1' : '0'); } catch (e) {}
+  applyPrefs();
+};
+
+function setMode(m) {
+  MODE = m;
+  const l = $('#layout');
+  l.classList.toggle('sumonly', m === 'sum');
+  l.classList.toggle('pdfonly', m === 'pdf');
+  $('#mSplit').setAttribute('aria-pressed', m === 'split');
+  $('#mSum').setAttribute('aria-pressed', m === 'sum');
+  $('#mPdf').setAttribute('aria-pressed', m === 'pdf');
+}
+$('#mSplit').onclick = () => setMode('split');
+$('#mSum').onclick = () => setMode('sum');
+$('#mPdf').onclick = () => setMode('pdf');
+
+function setSideTab(t) {
+  SIDE_TAB = t;
+  $('#stBooks').setAttribute('aria-pressed', t === 'books');
+  $('#stChaps').setAttribute('aria-pressed', t === 'chaps');
+  renderSide();
+}
+$('#stBooks').onclick = () => setSideTab('books');
+$('#stChaps').onclick = () => setSideTab('chaps');
+$('#q').oninput = () => renderSide();
+
+function jumpPdf(page) {
+  if (!CUR) return;
+  if (MODE === 'sum') setMode('split');
+  const url = './' + encodeURI(CUR.pdf_url) + '#page=' + page;
+  $('#pdfFrame').src = url;
+  $('#pdfPageBadge').textContent = 'Page ' + page;
+}
+
+function focusChapter(idx, page) {
+  jumpPdf(page);
+  const el = document.getElementById('ch-' + idx);
+  if (el) {
+    document.querySelectorAll('.card.hl').forEach(x => x.classList.remove('hl'));
+    el.classList.add('hl');
+    el.scrollIntoView({ behavior:'smooth', block:'start' });
+  }
+  document.querySelectorAll('.chlink').forEach((b, k) => b.classList.toggle('active', k === idx - 1));
+}
+
+function renderSide() {
+  const q = $('#q').value.trim().toLowerCase();
+  const list = $('#sidelist');
+  if (SIDE_TAB === 'books') {
+    const filtered = BOOKS.filter(b => !q || b.title.toLowerCase().includes(q));
+    list.innerHTML = filtered.map(b =>
+      `<button class="bookbtn" type="button" data-id="${b.id}" aria-current="${CUR && CUR.id === b.id}">${esc(b.title)}</button>`
+    ).join('') || '<p style="padding:12px;color:var(--muted)">No matching books.</p>';
+    list.querySelectorAll('.bookbtn').forEach(btn => btn.onclick = () => selectBook(btn.dataset.id, true));
+  } else if (CUR) {
+    const chs = CUR.chapters.map((c, i) => ({ ...c, idx: i + 1 }))
+      .filter(c => !q || (c.title + ' ' + c.summary).toLowerCase().includes(q));
+    list.innerHTML = chs.map(c =>
+      `<button class="chlink" type="button" data-idx="${c.idx}" data-page="${c.start}"><span>${esc(c.title)}</span><span class="pg">p.${c.start}</span></button>`
+    ).join('') || '<p style="padding:12px;color:var(--muted)">No matching chapters.</p>';
+    list.querySelectorAll('.chlink').forEach(btn => btn.onclick = () => focusChapter(+btn.dataset.idx, +btn.dataset.page));
+  }
+}
+
+function renderSummary() {
+  if (!CUR) return;
+  const b = CUR;
+  const pdfUrl = './' + encodeURI(b.pdf_url);
+  const htmlUrl = './' + encodeURI(b.summary_html_url);
+  const mdUrl = './' + encodeURI(b.summary_md_url);
+
+  const cards = b.chapters.map((ch, i) => {
+    const pts = (ch.points || []).map(p => `<li>${esc(p)}</li>`).join('');
+    return `
+      <article class="card" id="ch-${i + 1}">
+        <div class="chead">
+          <h3>${esc(ch.title)}</h3>
+          <button class="jbtn" type="button" onclick="window.__jump(${ch.start})">Pages ${ch.start}–${ch.end} · View in PDF →</button>
+        </div>
+        <p class="csum">${esc(ch.summary)}</p>
+        ${pts ? `<ul class="pts">${pts}</ul>` : ''}
+      </article>`;
+  }).join('');
+
+  $('#sumwrap').innerHTML = `
+    <div class="bhead">
+      <img src="./${b.cover_url}" alt="">
+      <div style="flex:1;min-width:220px">
+        <h1>${esc(b.title)}</h1>
+        <div class="bmeta">${esc(b.author)} · ${b.pages} pages · ${b.size_mb} MB · ${esc(b.lang)} · ${b.chapters.length} chapters</div>
+        <div class="acts">
+          <a class="toolbtn" href="${pdfUrl}" target="_blank" rel="noopener">Open Written PDF ↗</a>
+          <a class="toolbtn" href="${htmlUrl}" target="_blank" rel="noopener">Standalone Summary ↗</a>
+          <a class="toolbtn" href="${mdUrl}" download="${esc(b.title)}.md">Download Summary.md</a>
+        </div>
+      </div>
+    </div>
+    <div class="over"><div class="lab">2. Summarization — Book Overview</div>${esc(b.overview)}</div>
+    <div class="sec-bar"><h2>Chapter-by-Chapter Summary</h2><span>${b.chapters.length} chapters</span></div>
+    ${cards}`;
+  $('#sumcol').scrollTop = 0;
+}
+
+window.__jump = jumpPdf;
+
+function selectBook(id, switchToChaps = false) {
+  const found = BOOKS.find(b => b.id === id) || BOOKS[0];
+  if (!found) return;
+  CUR = found;
+  history.replaceState(null, '', '#' + CUR.id);
+  $('#stChaps').textContent = `Chapters (${CUR.chapters.length})`;
+  const pdfUrl = './' + encodeURI(CUR.pdf_url);
+  $('#pdfName').textContent = '1. Written PDF · ' + CUR.title;
+  $('#pdfTabLink').href = pdfUrl;
+  $('#pdfFrame').src = pdfUrl + '#page=1';
+  $('#pdfPageBadge').textContent = 'Page 1';
+  renderSummary();
+  if (switchToChaps) setSideTab('chaps');
+  else renderSide();
+}
+
+applyPrefs();
+BOOKS = await fetch('./books-files/index.json').then(r => r.json()).catch(() => []);
+$('#stBooks').textContent = `Books (${BOOKS.length})`;
+const hashId = location.hash.slice(1);
+selectBook(hashId || BOOKS[0]?.id, Boolean(hashId));
+</script>
+</body>
+</html>
