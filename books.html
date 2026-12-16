@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MP Bookshelf</title>
+<title>MP Bookshelf — HD Reader &amp; Book Chat</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg:#f4f6f9; --panel:#ffffff; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb;
@@ -20,25 +20,26 @@
   * { box-sizing:border-box; }
   html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font-family:var(--font); font-size:15px; line-height:1.6; -webkit-font-smoothing:antialiased; }
   a { color:inherit; }
-  button { font:inherit; color:inherit; }
+  button, select { font:inherit; color:inherit; }
   :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
 
-  .topbar { height:56px; display:flex; align-items:center; gap:12px; padding:0 16px; background:var(--panel); border-bottom:1px solid var(--line); overflow-x:auto; }
+  .topbar { height:56px; display:flex; align-items:center; gap:10px; padding:0 16px; background:var(--panel); border-bottom:1px solid var(--line); overflow-x:auto; }
   .brand { font-weight:700; font-size:17px; white-space:nowrap; margin-right:6px; letter-spacing:-.01em; }
   .nav { display:flex; gap:14px; font-size:13px; font-weight:600; color:var(--muted); margin-right:auto; white-space:nowrap; }
   .nav a { text-decoration:none; padding:4px 0; border-bottom:2px solid transparent; }
   .nav a:hover, .nav a.on { color:var(--ink); border-color:var(--acc); }
   .seg { display:inline-flex; gap:3px; background:var(--bg); border:1px solid var(--line); padding:3px; border-radius:8px; flex-shrink:0; }
-  .seg button { border:0; background:none; padding:5px 11px; border-radius:6px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; white-space:nowrap; }
+  .seg button { border:0; background:none; padding:5px 10px; border-radius:6px; font-size:12.5px; font-weight:600; color:var(--muted); cursor:pointer; white-space:nowrap; }
   .seg button[aria-pressed="true"] { background:var(--acc); color:var(--acc-ink); }
-  .toolbtn { border:1px solid var(--line); background:var(--panel); border-radius:7px; padding:5px 10px; font-size:13px; font-weight:600; cursor:pointer; white-space:nowrap; text-decoration:none; }
+  .toolbtn { border:1px solid var(--line); background:var(--panel); border-radius:7px; padding:5px 10px; font-size:12.5px; font-weight:600; cursor:pointer; white-space:nowrap; text-decoration:none; }
   .toolbtn:hover { border-color:var(--acc); color:var(--acc); }
+  .toolbtn.primary { background:var(--acc); color:var(--acc-ink); border-color:var(--acc); }
 
-  /* 3-pane order: Sidebar (Books list) -> 1. Written PDF -> 2. Summarization (after written part) */
-  .layout { display:grid; grid-template-columns:270px 44% 1fr; height:calc(100vh - 56px); min-height:0; }
-  .layout.sumonly { grid-template-columns:270px 1fr; }
+  /* Order: Book Index -> 1. Written PDF -> 2. Summarization (after written part) */
+  .layout { display:grid; grid-template-columns:265px 44% 1fr; height:calc(100vh - 56px); min-height:0; }
+  .layout.sumonly { grid-template-columns:265px 1fr; }
   .layout.sumonly .pdfpane { display:none; }
-  .layout.pdfonly { grid-template-columns:270px 1fr; }
+  .layout.pdfonly { grid-template-columns:265px 1fr; }
   .layout.pdfonly .sumcol { display:none; }
 
   .sidebar { background:var(--panel); border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; }
@@ -56,13 +57,12 @@
   .chlink.active { background:var(--acc-soft); color:var(--acc); font-weight:600; }
   .chlink .pg { font-size:12px; color:var(--muted); flex-shrink:0; }
 
-  /* 1. Written Part (PDF) */
   .pdfpane { display:flex; flex-direction:column; border-right:1px solid var(--line); background:#1f2937; min-height:0; }
   .pdfbar { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:8px 12px; background:var(--panel); border-bottom:1px solid var(--line); font-size:13px; }
   .pdfbar b { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .pdfpane iframe { flex:1; width:100%; border:0; background:#1f2937; }
+  .nopdf { flex:1; display:grid; place-items:center; color:#cbd5e1; padding:24px; text-align:center; }
 
-  /* 2. Summarization (Appears after the Written PDF) */
   .sumcol { overflow:auto; padding:24px clamp(18px, 3vw, 38px) 72px; }
   .sumwrap { max-width:820px; margin:0 auto; font-size:var(--fs); }
   .bhead { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px; display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; }
@@ -98,14 +98,20 @@
 <header class="topbar">
   <span class="brand">MP Bookshelf</span>
   <nav class="nav">
-    <a class="on" href="./books.html">Books</a>
-    <a href="./library.html">3D Bookshelf</a>
+    <a href="./library.html">3D Cupboard</a>
+    <a class="on" href="./books.html">HD Reader</a>
   </nav>
   <div class="seg" role="group" aria-label="View layout">
     <button type="button" id="mSplit" aria-pressed="true">1. PDF → 2. Summary</button>
     <button type="button" id="mPdf" aria-pressed="false">PDF Only</button>
     <button type="button" id="mSum" aria-pressed="false">Summary Only (HD)</button>
   </div>
+  <select class="toolbtn" id="fontSel" aria-label="Font family">
+    <option value="inter">Font: Inter</option>
+    <option value="system">Font: Segoe UI / System</option>
+    <option value="serif">Font: Newsreader Serif</option>
+  </select>
+  <button type="button" class="toolbtn primary" id="chatOpenBtn">Book Chat</button>
   <button type="button" class="toolbtn" id="fsDown" title="Smaller text">A-</button>
   <button type="button" class="toolbtn" id="fsUp" title="Larger text">A+</button>
   <button type="button" class="toolbtn" id="themeBtn">Dark / Light</button>
@@ -130,6 +136,7 @@
       </div>
     </div>
     <iframe id="pdfFrame" title="Book PDF"></iframe>
+    <div class="nopdf" id="noPdf" hidden>No PDF attached to this custom entry. Read the summary on the right!</div>
   </section>
 
   <main class="sumcol" id="sumcol" aria-label="Chapter-by-Chapter Summarization">
@@ -138,6 +145,8 @@
 </div>
 
 <script type="module">
+import { getCustomBooks, mountBookChat } from './book_chat.js';
+
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
 
@@ -145,11 +154,20 @@ let BOOKS = [], CUR = null, SIDE_TAB = 'books', MODE = 'split', FS = 16;
 
 function applyPrefs() {
   document.documentElement.style.setProperty('--fs', FS + 'px');
+  const f = localStorage.getItem('mp_reader_font') || 'inter';
+  $('#fontSel').value = f;
+  const fMap = {
+    inter: '"Inter","Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif',
+    system: 'system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif',
+    serif: '"Newsreader",Georgia,"Noto Sans Devanagari","Noto Sans Gujarati",serif',
+  };
+  document.documentElement.style.setProperty('--font', fMap[f] || fMap.inter);
   try {
     if (localStorage.getItem('books_dark') === '1') document.documentElement.dataset.reader = 'dark';
     else delete document.documentElement.dataset.reader;
   } catch (e) {}
 }
+$('#fontSel').onchange = e => { localStorage.setItem('mp_reader_font', e.target.value); applyPrefs(); };
 $('#fsDown').onclick = () => { FS = Math.max(13, FS - 1); applyPrefs(); };
 $('#fsUp').onclick = () => { FS = Math.min(22, FS + 1); applyPrefs(); };
 $('#themeBtn').onclick = () => {
@@ -181,11 +199,17 @@ $('#stBooks').onclick = () => setSideTab('books');
 $('#stChaps').onclick = () => setSideTab('chaps');
 $('#q').oninput = () => renderSide();
 
+function pdfHref(b) {
+  if (b.pdf_data_url) return b.pdf_data_url;
+  return b.pdf_url ? ('./' + encodeURI(b.pdf_url)) : '';
+}
+
 function jumpPdf(page) {
   if (!CUR) return;
+  const href = pdfHref(CUR);
+  if (!href) return;
   if (MODE === 'sum') setMode('split');
-  const url = './' + encodeURI(CUR.pdf_url) + '#page=' + page;
-  $('#pdfFrame').src = url;
+  $('#pdfFrame').src = href + '#page=' + page;
   $('#pdfPageBadge').textContent = 'Page ' + page;
 }
 
@@ -210,7 +234,7 @@ function renderSide() {
     ).join('') || '<p style="padding:12px;color:var(--muted)">No matching books.</p>';
     list.querySelectorAll('.bookbtn').forEach(btn => btn.onclick = () => selectBook(btn.dataset.id, true));
   } else if (CUR) {
-    const chs = CUR.chapters.map((c, i) => ({ ...c, idx: i + 1 }))
+    const chs = (CUR.chapters || []).map((c, i) => ({ ...c, idx: i + 1 }))
       .filter(c => !q || (c.title + ' ' + c.summary).toLowerCase().includes(q));
     list.innerHTML = chs.map(c =>
       `<button class="chlink" type="button" data-idx="${c.idx}" data-page="${c.start}"><span>${esc(c.title)}</span><span class="pg">p.${c.start}</span></button>`
@@ -222,11 +246,11 @@ function renderSide() {
 function renderSummary() {
   if (!CUR) return;
   const b = CUR;
-  const pdfUrl = './' + encodeURI(b.pdf_url);
-  const htmlUrl = './' + encodeURI(b.summary_html_url);
-  const mdUrl = './' + encodeURI(b.summary_md_url);
+  const href = pdfHref(b);
+  const htmlUrl = b.summary_html_url ? ('./' + encodeURI(b.summary_html_url)) : '';
+  const mdUrl = b.summary_md_url ? ('./' + encodeURI(b.summary_md_url)) : '';
 
-  const cards = b.chapters.map((ch, i) => {
+  const cards = (b.chapters || []).map((ch, i) => {
     const pts = (ch.points || []).map(p => `<li>${esc(p)}</li>`).join('');
     return `
       <article class="card" id="ch-${i + 1}">
@@ -241,21 +265,23 @@ function renderSummary() {
 
   $('#sumwrap').innerHTML = `
     <div class="bhead">
-      <img src="./${b.cover_url}" alt="">
+      ${b.cover_url ? `<img src="./${b.cover_url}" alt="">` : ''}
       <div style="flex:1;min-width:220px">
         <h1>${esc(b.title)}</h1>
-        <div class="bmeta">${esc(b.author)} · ${b.pages} pages · ${b.size_mb} MB · ${esc(b.lang)} · ${b.chapters.length} chapters</div>
+        <div class="bmeta">${esc(b.author)} · ${b.pages || 1} pages · ${b.size_mb || 0} MB · ${esc(b.lang || 'English')} · ${(b.chapters || []).length} chapters</div>
         <div class="acts">
-          <a class="toolbtn" href="${pdfUrl}" target="_blank" rel="noopener">Open Written PDF ↗</a>
-          <a class="toolbtn" href="${htmlUrl}" target="_blank" rel="noopener">Standalone Summary ↗</a>
-          <a class="toolbtn" href="${mdUrl}" download="${esc(b.title)}.md">Download Summary.md</a>
+          ${href ? `<a class="toolbtn" href="${href}" target="_blank" rel="noopener">Open Written PDF ↗</a>` : ''}
+          ${htmlUrl ? `<a class="toolbtn" href="${htmlUrl}" target="_blank" rel="noopener">Standalone Summary ↗</a>` : ''}
+          ${mdUrl ? `<a class="toolbtn" href="${mdUrl}" download="${esc(b.title)}.md">Download Summary.md</a>` : ''}
+          <button class="toolbtn primary" type="button" id="askThisBook">Ask Book Chat →</button>
         </div>
       </div>
     </div>
     <div class="over"><div class="lab">2. Summarization — Book Overview</div>${esc(b.overview)}</div>
-    <div class="sec-bar"><h2>Chapter-by-Chapter Summary</h2><span>${b.chapters.length} chapters</span></div>
+    <div class="sec-bar"><h2>Chapter-by-Chapter Summary</h2><span>${(b.chapters || []).length} chapters</span></div>
     ${cards}`;
   $('#sumcol').scrollTop = 0;
+  $('#askThisBook').onclick = () => bookChat.open(CUR.id);
 }
 
 window.__jump = jumpPdf;
@@ -265,19 +291,35 @@ function selectBook(id, switchToChaps = false) {
   if (!found) return;
   CUR = found;
   history.replaceState(null, '', '#' + CUR.id);
-  $('#stChaps').textContent = `Chapters (${CUR.chapters.length})`;
-  const pdfUrl = './' + encodeURI(CUR.pdf_url);
+  $('#stChaps').textContent = `Chapters (${(CUR.chapters || []).length})`;
+  const href = pdfHref(CUR);
   $('#pdfName').textContent = '1. Written PDF · ' + CUR.title;
-  $('#pdfTabLink').href = pdfUrl;
-  $('#pdfFrame').src = pdfUrl + '#page=1';
+  $('#pdfTabLink').href = href || '#';
+  $('#pdfTabLink').hidden = !href;
+  $('#pdfFrame').hidden = !href;
+  $('#noPdf').hidden = Boolean(href);
+  if (href) $('#pdfFrame').src = href + '#page=1';
   $('#pdfPageBadge').textContent = 'Page 1';
   renderSummary();
   if (switchToChaps) setSideTab('chaps');
   else renderSide();
 }
 
+const bookChat = mountBookChat({
+  getBooks: () => BOOKS,
+  getActiveBookId: () => CUR?.id || 'all',
+  onOpenChapter: (bookId, chIdx, page) => {
+    bookChat.close();
+    selectBook(bookId, true);
+    setTimeout(() => focusChapter(chIdx, page), 120);
+  }
+});
+$('#chatOpenBtn').onclick = () => bookChat.open(CUR?.id || 'all');
+
 applyPrefs();
-BOOKS = await fetch('./books-files/index.json').then(r => r.json()).catch(() => []);
+const baseBooks = await fetch('./books-files/index.json').then(r => r.json()).catch(() => []);
+const customBooks = await getCustomBooks();
+BOOKS = [...baseBooks, ...customBooks];
 $('#stBooks').textContent = `Books (${BOOKS.length})`;
 const hashId = location.hash.slice(1);
 selectBook(hashId || BOOKS[0]?.id, Boolean(hashId));

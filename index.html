@@ -5,282 +5,1339 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MP Bookshelf</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:wght@400;500;600&family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500&family=DM+Serif+Display&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg:#f4f6f9; --panel:#ffffff; --card:#ffffff; --ink:#111827; --muted:#4b5563; --line:#e5e7eb;
-    --acc:#1d4ed8; --acc-ink:#ffffff; --acc-soft:#eff6ff; --acc-border:#bfdbfe;
-    --fs:16px;
-    --font:"Inter","Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,-apple-system,sans-serif;
-  }
-  :root[data-reader="dark"] {
-    --bg:#0f141c; --panel:#161d27; --card:#1b2430; --ink:#f3f4f6; --muted:#9ca3af; --line:#283445;
-    --acc:#60a5fa; --acc-ink:#0b1220; --acc-soft:rgba(59,130,246,.14); --acc-border:rgba(96,165,250,.35);
-  }
+  :root { --ink:#f3e6cf; --fade:rgba(243,230,207,.58); --acc:#d9a35b; --bg:#110c08; }
+  :root[data-theme="light"] { --ink:#f8ecdb; --fade:rgba(248,236,219,.75); --acc:#f2b27a; --bg:#4e4038; }
+  html,body,#hud h1,#crumbs,#crumbs b,#hint,#back,#otd,#addBtn,#setBtn,#chatBtn,#hdBtn,#demo,#tip,#hud { transition:color 1.2s ease, background-color 1.2s ease, border-color 1.2s ease, opacity .4s; }
+  :root { --serif:"Young Serif",Georgia,serif; --sans:"Inter","Albert Sans","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif; --hand:Caveat,cursive; }
   * { box-sizing:border-box; }
-  html,body { margin:0; height:100%; background:var(--bg); color:var(--ink); font-family:var(--font); font-size:15px; line-height:1.6; -webkit-font-smoothing:antialiased; }
-  a { color:inherit; }
-  button { font:inherit; color:inherit; }
-  :focus-visible { outline:2px solid var(--acc); outline-offset:2px; }
+  html,body { margin:0; height:100%; background:var(--bg); overflow:hidden; font-family:var(--sans); color:var(--ink); }
+  canvas#gl { display:block; width:100vw; height:100vh; }
 
-  .topbar { height:56px; display:flex; align-items:center; gap:12px; padding:0 16px; background:var(--panel); border-bottom:1px solid var(--line); overflow-x:auto; }
-  .brand { font-weight:700; font-size:17px; white-space:nowrap; margin-right:6px; letter-spacing:-.01em; }
-  .nav { display:flex; gap:14px; font-size:13px; font-weight:600; color:var(--muted); margin-right:auto; white-space:nowrap; }
-  .nav a { text-decoration:none; padding:4px 0; border-bottom:2px solid transparent; }
-  .nav a:hover, .nav a.on { color:var(--ink); border-color:var(--acc); }
-  .seg { display:inline-flex; gap:3px; background:var(--bg); border:1px solid var(--line); padding:3px; border-radius:8px; flex-shrink:0; }
-  .seg button { border:0; background:none; padding:5px 11px; border-radius:6px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; white-space:nowrap; }
-  .seg button[aria-pressed="true"] { background:var(--acc); color:var(--acc-ink); }
-  .toolbtn { border:1px solid var(--line); background:var(--panel); border-radius:7px; padding:5px 10px; font-size:13px; font-weight:600; cursor:pointer; white-space:nowrap; text-decoration:none; }
-  .toolbtn:hover { border-color:var(--acc); color:var(--acc); }
+  #hud { position:fixed; top:14px; left:16px; right:180px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; z-index:5; }
+  #hud h1 { margin:0 6px 0 0; font:600 21px var(--serif); }
+  #home { all:unset; cursor:pointer; color:var(--ink); border-radius:6px; padding:2px 4px; }
+  #home:hover { color:var(--acc); }
+  .pillnav { color:var(--ink); text-decoration:none; font:600 12.5px var(--sans); border:1px solid rgba(239,227,207,.28); padding:6px 11px; border-radius:999px; background:rgba(20,14,9,.68); cursor:pointer; backdrop-filter:blur(6px); white-space:nowrap; }
+  .pillnav:hover, .pillnav.on { border-color:var(--acc); color:var(--acc); background:rgba(217,163,91,.16); }
+  .pillnav.primary { color:#1a120d; background:var(--acc); border-color:var(--acc); }
+  .pillnav.primary:hover { filter:brightness(1.08); color:#1a120d; }
+  :root[data-theme="light"] .pillnav { background:rgba(48,34,24,.48); border-color:rgba(242,178,122,.45); }
+  :root[data-theme="light"] .pillnav.primary { background:var(--acc); color:#1a120d; }
+  #back { display:none; border:1px solid rgba(243,230,207,.28); background:rgba(20,14,9,.68); color:var(--ink); font:600 12.5px var(--sans); padding:6px 11px; border-radius:999px; cursor:pointer; backdrop-filter:blur(6px); }
+  #back:hover { border-color:var(--acc); }
+  #crumbs { font:500 13px var(--sans); color:var(--fade); }
+  #crumbs b { color:var(--ink); font-weight:600; }
 
-  /* 3-pane order: Sidebar (Books list) -> 1. Written PDF -> 2. Summarization (after written part) */
-  .layout { display:grid; grid-template-columns:270px 44% 1fr; height:calc(100vh - 56px); min-height:0; }
-  .layout.sumonly { grid-template-columns:270px 1fr; }
-  .layout.sumonly .pdfpane { display:none; }
-  .layout.pdfonly { grid-template-columns:270px 1fr; }
-  .layout.pdfonly .sumcol { display:none; }
+  #otd { position:fixed; top:14px; right:16px; z-index:5; border:1px solid rgba(217,163,91,.5); background:rgba(20,14,9,.68); color:var(--acc); font:600 12.5px var(--sans); padding:7px 13px; border-radius:999px; cursor:pointer; backdrop-filter:blur(6px); }
+  #otd:hover { background:rgba(217,163,91,.16); }
+  #hint { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); font:500 13px var(--sans); color:var(--fade); z-index:5; pointer-events:none; transition:opacity .4s; text-align:center; padding:6px 14px; background:rgba(20,14,9,.55); border-radius:999px; backdrop-filter:blur(4px); white-space:nowrap; }
+  #tip { position:fixed; pointer-events:none; z-index:6; background:rgba(20,14,9,.9); border:1px solid rgba(243,230,207,.2); padding:8px 12px; border-radius:10px; font:500 12px var(--sans); opacity:0; transition:opacity .15s; white-space:nowrap; }
+  #tip b { font:600 15px var(--sans); display:block; color:var(--ink); }
 
-  .sidebar { background:var(--panel); border-right:1px solid var(--line); display:flex; flex-direction:column; min-height:0; }
-  .searchbox { padding:10px 12px; border-bottom:1px solid var(--line); }
-  .searchbox input { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:7px; background:var(--bg); color:var(--ink); font:13px var(--font); }
-  .side-tabs { display:grid; grid-template-columns:1fr 1fr; border-bottom:1px solid var(--line); }
-  .side-tabs button { border:0; background:none; padding:9px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
-  .side-tabs button[aria-pressed="true"] { color:var(--acc); border-bottom-color:var(--acc); background:var(--acc-soft); }
-  .sidelist { flex:1; overflow:auto; padding:8px; }
-  .bookbtn { width:100%; text-align:left; border:1px solid transparent; background:none; border-radius:7px; padding:9px 11px; cursor:pointer; display:block; margin-bottom:3px; font-size:13.5px; font-weight:500; line-height:1.35; }
-  .bookbtn:hover { background:var(--bg); }
-  .bookbtn[aria-current="true"] { background:var(--acc-soft); border-color:var(--acc-border); color:var(--acc); font-weight:600; }
-  .chlink { width:100%; text-align:left; border:0; background:none; border-radius:7px; padding:8px 10px; cursor:pointer; display:flex; justify-content:space-between; gap:8px; align-items:baseline; font-size:13px; line-height:1.35; margin-bottom:2px; }
-  .chlink:hover { background:var(--acc-soft); color:var(--acc); }
-  .chlink.active { background:var(--acc-soft); color:var(--acc); font-weight:600; }
-  .chlink .pg { font-size:12px; color:var(--muted); flex-shrink:0; }
+  #lb { position:fixed; inset:0; background:rgba(8,5,3,.9); display:none; align-items:center; justify-content:center; flex-direction:column; gap:12px; z-index:20; cursor:zoom-out; }
+  #lb img { max-width:92vw; max-height:86vh; border-radius:4px; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+  #lb div { font:600 20px var(--sans); color:var(--ink); }
 
-  /* 1. Written Part (PDF) */
-  .pdfpane { display:flex; flex-direction:column; border-right:1px solid var(--line); background:#1f2937; min-height:0; }
-  .pdfbar { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:8px 12px; background:var(--panel); border-bottom:1px solid var(--line); font-size:13px; }
-  .pdfbar b { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .pdfpane iframe { flex:1; width:100%; border:0; background:#1f2937; }
+  /* Modals (Editor, Add Book/Entry, Font & Theme Settings, PDF + Summary) */
+  .modal-bg { position:fixed; inset:0; z-index:30; background:rgba(10,6,4,.75); backdrop-filter:blur(6px); display:flex; align-items:center; justify-content:center; padding:16px; }
+  .modal-bg[hidden] { display:none; }
+  .modal-card { width:min(540px, 100%); max-height:90vh; overflow:auto; background:#f4efe4; color:#1f2937; border-radius:14px; padding:22px 24px; box-shadow:0 30px 80px rgba(0,0,0,.6); font:14px/1.55 var(--sans); }
+  .modal-card header { display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:14px; border-bottom:1px solid rgba(0,0,0,.1); padding-bottom:10px; }
+  .modal-card h2 { margin:0; font:700 19px var(--sans); color:#111827; }
+  .modal-card .x { border:0; background:rgba(0,0,0,.07); width:32px; height:32px; border-radius:50%; cursor:pointer; font-size:20px; line-height:1; }
+  .modal-card label { display:block; font-weight:600; font-size:13px; color:#374151; margin:11px 0 4px; }
+  .modal-card input[type=text], .modal-card input[type=date], .modal-card select, .modal-card textarea { width:100%; padding:8px 10px; border:1px solid rgba(0,0,0,.18); border-radius:8px; background:#fff; color:#111827; font:inherit; }
+  .modal-card .tabs { display:flex; gap:6px; margin-bottom:12px; }
+  .modal-card .tabs button { flex:1; border:1px solid rgba(0,0,0,.15); background:#fff; border-radius:8px; padding:8px; font:600 13px var(--sans); cursor:pointer; }
+  .modal-card .tabs button[aria-pressed="true"] { background:#1d4ed8; color:#fff; border-color:#1d4ed8; }
+  .modal-card .save { margin-top:16px; border:0; background:#1d4ed8; color:#fff; border-radius:8px; padding:10px 18px; font:600 14px var(--sans); cursor:pointer; }
+  .modal-card .ghost { margin-top:16px; border:1px solid rgba(0,0,0,.2); background:#fff; color:#111827; border-radius:8px; padding:9px 14px; font:600 13px var(--sans); cursor:pointer; }
+  .modal-card .msg { font-size:13px; margin-top:8px; color:#047857; font-weight:600; min-height:18px; }
+  .choices { display:flex; flex-wrap:wrap; gap:8px; margin-top:6px; }
+  .choice { border:1px solid rgba(0,0,0,.18); background:#fff; color:#111827; border-radius:8px; padding:7px 12px; font:600 13px var(--sans); cursor:pointer; }
+  .choice[aria-pressed="true"] { border-color:#1d4ed8; background:#eff6ff; color:#1d4ed8; }
 
-  /* 2. Summarization (Appears after the Written PDF) */
-  .sumcol { overflow:auto; padding:24px clamp(18px, 3vw, 38px) 72px; }
-  .sumwrap { max-width:820px; margin:0 auto; font-size:var(--fs); }
-  .bhead { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px; display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; }
-  .bhead img { width:72px; height:98px; object-fit:cover; border-radius:6px; border:1px solid var(--line); flex-shrink:0; }
-  .bhead h1 { margin:0 0 6px; font-size:clamp(19px, 2.3vw, 25px); font-weight:700; line-height:1.25; }
-  .bhead .bmeta { font-size:13px; color:var(--muted); margin-bottom:10px; }
-  .bhead .acts { display:flex; flex-wrap:wrap; gap:8px; }
-  .over { background:var(--acc-soft); border:1px solid var(--acc-border); border-radius:10px; padding:15px 18px; margin-bottom:20px; }
-  .over .lab { font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--acc); margin-bottom:4px; }
+  #ed { position:fixed; top:64px; right:max(16px, calc(50vw - 640px)); width:min(430px, calc(100vw - 32px)); max-height:calc(100vh - 88px); overflow:auto; z-index:25;
+    background:#f3ead8; color:#2f2418; border-radius:12px; padding:20px 22px 18px; box-shadow:0 30px 80px -20px rgba(0,0,0,.65); font:15px/1.5 var(--sans); }
+  #ed[hidden] { display:none; }
+  #ed header { display:flex; align-items:center; gap:8px; margin-bottom:10px; }
+  #ed h2 { font:600 20px var(--sans); margin:0; flex:1; }
+  #ed .star, #ed .x { border:0; background:none; cursor:pointer; font-size:24px; line-height:1; color:#8a7560; width:36px; height:36px; border-radius:50%; }
+  #ed .star[aria-pressed="true"] { color:#b07d12; }
+  #ed label, #ed .lab { display:block; font-weight:600; font-size:13px; color:#6b5a48; margin:12px 0 0; }
+  #ed input, #ed textarea { display:block; width:100%; margin-top:5px; background:#fffaf0; color:#2f2418; border:1px solid rgba(47,36,24,.16); border-radius:8px; padding:8px 10px; font:400 15px/1.5 var(--sans); resize:vertical; }
+  .spaces, .inside .row { display:flex; flex-wrap:wrap; gap:7px; margin-top:8px; }
+  .pill { display:inline-flex; align-items:center; gap:7px; border:1px solid rgba(47,36,24,.16); background:#fffaf0; color:#2f2418; border-radius:999px; padding:6px 12px; font:500 13px var(--sans); cursor:pointer; }
+  .pill i { width:10px; height:10px; border-radius:50%; border:2.5px solid var(--c); box-sizing:border-box; }
+  .pill[aria-pressed="true"] { border-color:#2f2418; box-shadow:inset 0 0 0 1px #2f2418; }
+  .pill[aria-pressed="true"] i { background:var(--c); }
+  .pill.new { border-style:dashed; color:#6b5a48; background:none; }
+  .pill input { all:unset; width:120px; font:500 13px var(--sans); }
+  .inside { background:rgba(47,36,24,.06); border-radius:10px; padding:10px 12px; margin-top:10px; }
+  .inside[hidden] { display:none; }
+  #ed .pics { display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; } #ed .pics img { height:64px; border-radius:4px; }
+  #ed footer { display:flex; align-items:center; gap:12px; margin-top:16px; flex-wrap:wrap; }
+  #ed .save { border:0; background:#2f2418; color:#f3ead8; border-radius:8px; padding:10px 18px; font:600 14px var(--sans); cursor:pointer; }
+  #ed .ghost { border:0; background:none; color:#8a3b22; font:600 14px var(--sans); border-bottom:1px solid currentColor; cursor:pointer; padding:0; }
 
-  .sec-bar { display:flex; justify-content:space-between; align-items:center; margin:6px 0 12px; }
-  .sec-bar h2 { margin:0; font-size:16px; font-weight:700; }
-  .sec-bar span { font-size:13px; color:var(--muted); }
-
-  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:14px; box-shadow:0 1px 2px rgba(0,0,0,.04); }
-  .card:target, .card.hl { border-color:var(--acc); box-shadow:0 0 0 2px var(--acc-soft); }
-  .chead { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:8px; }
-  .chead h3 { margin:0; font-size:1.06em; font-weight:700; line-height:1.35; }
-  .jbtn { border:1px solid var(--acc-border); background:var(--acc-soft); color:var(--acc); border-radius:6px; padding:4px 10px; font-size:12px; font-weight:600; cursor:pointer; white-space:nowrap; }
-  .jbtn:hover { background:var(--acc); color:var(--acc-ink); }
-  .csum { margin:0 0 10px; }
-  .pts { margin:0; padding-left:20px; color:var(--muted); }
-  .pts li { margin-bottom:4px; color:var(--ink); opacity:.9; }
-
-  @media (max-width:980px) {
-    .layout { grid-template-columns:1fr; height:auto; }
-    .sidebar { max-height:260px; }
-    .pdfpane { height:72vh; }
-  }
+  #load { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; font:500 20px var(--sans); color:var(--fade); z-index:50; background:var(--bg); transition:opacity .5s; }
+  body.demo #hud, body.demo #otd, body.demo #hint, body.demo #tip { opacity:0 !important; pointer-events:none; }
+  body.demo canvas#gl { cursor:none !important; }
+  #fade { position:fixed; inset:0; background:#000; z-index:15; pointer-events:none; opacity:0; transition:opacity .7s ease; }
+  #dcur { position:fixed; left:0; top:0; z-index:16; pointer-events:none; opacity:0; transition:opacity .3s; will-change:transform; }
+  #dcur svg { display:block; filter:drop-shadow(0 3px 6px rgba(0,0,0,.5)); }
+  #dcur i { position:absolute; left:-17px; top:-17px; width:34px; height:34px; border-radius:50%; border:2px solid rgba(255,236,210,.95); opacity:0; }
+  #dcur i.go { animation:ripple .55s ease-out; }
+  @keyframes ripple { from { transform:scale(.3); opacity:1; } to { transform:scale(1.6); opacity:0; } }
+  #dpause { position:fixed; left:50%; bottom:28px; transform:translateX(-50%); z-index:17; display:none; gap:18px; align-items:center; background:rgba(20,14,9,.82); color:var(--ink); border:1px solid rgba(239,227,207,.25); border-radius:999px; padding:10px 20px; font:500 14px var(--sans); backdrop-filter:blur(6px); white-space:nowrap; }
+  #dpause.on { display:flex; }
 </style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script src="./theme.js"></script>
 </head>
 <body>
-<header class="topbar">
-  <span class="brand">MP Bookshelf</span>
-  <nav class="nav">
-    <a class="on" href="./books.html">Books</a>
-    <a href="./library.html">3D Bookshelf</a>
-  </nav>
-  <div class="seg" role="group" aria-label="View layout">
-    <button type="button" id="mSplit" aria-pressed="true">1. PDF → 2. Summary</button>
-    <button type="button" id="mPdf" aria-pressed="false">PDF Only</button>
-    <button type="button" id="mSum" aria-pressed="false">Summary Only (HD)</button>
+<canvas id="gl"></canvas>
+<div id="hud">
+  <h1><button id="home" title="Back to the cupboard">MP Bookshelf</button></h1>
+  <button class="pillnav" id="navYears" title="Jump to Years shelf">1. Years</button>
+  <button class="pillnav" id="navCats" title="Jump to Categories shelf">2. Categories</button>
+  <button class="pillnav primary" id="navBooks" title="Jump to Books shelf">3. Books Shelf</button>
+  <a class="pillnav" id="hdBtn" href="./books.html">HD Reader</a>
+  <button class="pillnav" id="chatBtn">Book Chat</button>
+  <button class="pillnav" id="addBtn">+ Add</button>
+  <button class="pillnav" id="setBtn">Font &amp; Theme</button>
+  <button class="pillnav" id="demo" title="Plays a short tour">▶ Demo</button>
+  <button id="back">‹ Back</button>
+  <div id="crumbs"></div>
+</div>
+<button id="otd"></button>
+<div id="hint">3-Compartment Cupboard: Years (Top) · Categories (Middle) · Individual Books (Below). Scroll or click above.</div>
+<div id="tip"></div>
+<div id="lb"><img alt=""><div></div></div>
+
+<!-- In-browser Add Book / Entry Modal -->
+<div class="modal-bg" id="addModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-label="Add Book or Entry">
+    <header><h2>Add to MP Bookshelf</h2><button class="x" id="addClose" aria-label="Close">×</button></header>
+    <div class="tabs">
+      <button type="button" id="addTabBook" aria-pressed="true">Add a PDF Book</button>
+      <button type="button" id="addTabEntry" aria-pressed="false">Write Journal Entry</button>
+    </div>
+    <div id="addBookPane">
+      <label>PDF File<input type="file" id="newBookPdf" accept=".pdf,application/pdf"></label>
+      <label>Book Title<input type="text" id="newBookTitle" placeholder="e.g. Atomic Habits"></label>
+      <label>Author / Edition<input type="text" id="newBookAuthor" placeholder="e.g. James Clear"></label>
+      <label>Language<input type="text" id="newBookLang" value="English"></label>
+      <label>Overview / Summary<textarea id="newBookOverview" rows="3" placeholder="What is this book about?"></textarea></label>
+      <label>Chapters (optional — one per line as: Chapter Title | Summary)<textarea id="newBookChaps" rows="4" placeholder="Chapter 1: The Surprising Power of Atomic Habits | Tiny 1% daily improvements compound massively."></textarea></label>
+      <button class="save" id="saveBookBtn" type="button">Add Book to Shelf</button>
+      <div class="msg" id="addBookMsg"></div>
+    </div>
+    <div id="addEntryPane" hidden>
+      <label>Date<input type="date" id="newEntryDate"></label>
+      <label>Title<input type="text" id="newEntryTitle" placeholder="Entry title"></label>
+      <label>Entry<textarea id="newEntryText" rows="5" placeholder="Write your entry…"></textarea></label>
+      <button class="save" id="saveEntryBtn" type="button">Save Journal Entry</button>
+      <div class="msg" id="addEntryMsg"></div>
+    </div>
   </div>
-  <button type="button" class="toolbtn" id="fsDown" title="Smaller text">A-</button>
-  <button type="button" class="toolbtn" id="fsUp" title="Larger text">A+</button>
-  <button type="button" class="toolbtn" id="themeBtn">Dark / Light</button>
-</header>
-
-<div class="layout" id="layout">
-  <aside class="sidebar">
-    <div class="searchbox"><input id="q" type="search" placeholder="Search books or chapters…"></div>
-    <div class="side-tabs">
-      <button type="button" id="stBooks" aria-pressed="true">Books</button>
-      <button type="button" id="stChaps" aria-pressed="false">Chapters</button>
-    </div>
-    <div class="sidelist" id="sidelist"></div>
-  </aside>
-
-  <section class="pdfpane" aria-label="Written Part (PDF)">
-    <div class="pdfbar">
-      <b id="pdfName">1. Written Part (PDF)</b>
-      <div style="display:flex;gap:8px;align-items:center">
-        <span id="pdfPageBadge" style="color:var(--muted)">Page 1</span>
-        <a class="toolbtn" id="pdfTabLink" href="#" target="_blank" rel="noopener">Open PDF ↗</a>
-      </div>
-    </div>
-    <iframe id="pdfFrame" title="Book PDF"></iframe>
-  </section>
-
-  <main class="sumcol" id="sumcol" aria-label="Chapter-by-Chapter Summarization">
-    <div class="sumwrap" id="sumwrap">Loading MP Bookshelf…</div>
-  </main>
 </div>
 
+<!-- Font & Theme Modal -->
+<div class="modal-bg" id="fontModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-label="Font & Theme Settings">
+    <header><h2>Font &amp; Theme</h2><button class="x" id="fontClose" aria-label="Close">×</button></header>
+    <label>Interface &amp; Reading Font</label>
+    <div class="choices" id="fontChoices">
+      <button type="button" class="choice" data-f="inter">Inter (Clean Computer)</button>
+      <button type="button" class="choice" data-f="system">Segoe UI / System</button>
+      <button type="button" class="choice" data-f="classic">Young Serif</button>
+      <button type="button" class="choice" data-f="editorial">Newsreader</button>
+      <button type="button" class="choice" data-f="soft">DM Serif Display</button>
+    </div>
+    <label>Page Text Font inside 3D Books</label>
+    <div class="choices" id="pageFontChoices">
+      <button type="button" class="choice" data-pf="sans">Clean Computer Sans</button>
+      <button type="button" class="choice" data-pf="serif">Book Serif</button>
+      <button type="button" class="choice" data-pf="hand">Handwriting (Caveat)</button>
+    </div>
+    <label>Lamp &amp; Room Lighting</label>
+    <div class="choices" id="lampChoices">
+      <button type="button" class="choice" data-l="on">Lamp On (Warm Lit)</button>
+      <button type="button" class="choice" data-l="off">Lamp Off (Dark Study)</button>
+    </div>
+    <div class="msg" id="fontMsg"></div>
+  </div>
+</div>
+
+<aside id="ed" hidden aria-labelledby="edDate">
+  <header><h2 id="edDate"></h2><button id="edStar" class="star" aria-pressed="false" aria-label="Star">☆</button><button class="x" id="edX" aria-label="Close">×</button></header>
+  <label>Title<input id="edTitle" placeholder="A title, if you like"></label>
+  <label>Text<textarea id="edText" rows="7"></textarea></label>
+  <label>Your note<textarea id="edNote" rows="3" placeholder="Why does this matter? (optional)"></textarea></label>
+  <div class="lab" id="edCatsLab">Categories</div>
+  <div class="spaces" id="edSpaces"></div>
+  <div class="inside" id="edInside" hidden></div>
+  <div class="pics" id="edPics"></div>
+  <footer><button class="save" id="edSave">Save</button><button class="ghost" id="edPhoto">Add a photo</button></footer>
+</aside>
+<input type="file" id="attachIn" accept="image/*,.heic" multiple hidden>
+<div id="fade"></div>
+<div id="dpause" role="status"><b>Paused</b><span><kbd>Space</kbd>play</span><span><kbd>R</kbd>restart</span><span><kbd>Esc</kbd>exit</span></div>
+<div id="dcur"><i></i><svg width="26" height="30" viewBox="0 0 26 30"><path d="M3 2 L3 24 L9 18.5 L13 27.5 L17 25.8 L13 17 L21 17 Z" fill="#fff8ee" stroke="#1a120d" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+<div id="load">Loading MP Bookshelf…</div>
+
 <script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import {
+  isStaticHost, getCustomBooks, saveCustomBook,
+  loadLocalEntries, saveLocalEntry, loadLocalMeta, saveLocalMeta, mountBookChat
+} from './book_chat.js';
+
 const $ = s => document.querySelector(s);
-const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+const MS = MONTHS.map(m => m.slice(0, 3));
+const WD = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const TODAY = new Date(), todayStr = iso(TODAY), thisYear = TODAY.getFullYear();
+const nice = (ds, yr = true) => { const [y,m,d] = ds.split('-').map(Number); return `${WD[new Date(y,m-1,d).getDay()]}, ${d} ${MS[m-1]}${yr ? ' ' + y : ''}`; };
+const mk = (w, h) => Object.assign(document.createElement('canvas'), { width: w, height: h });
 
-let BOOKS = [], CUR = null, SIDE_TAB = 'books', MODE = 'split', FS = 16;
-
-function applyPrefs() {
-  document.documentElement.style.setProperty('--fs', FS + 'px');
-  try {
-    if (localStorage.getItem('books_dark') === '1') document.documentElement.dataset.reader = 'dark';
-    else delete document.documentElement.dataset.reader;
-  } catch (e) {}
+// ---------- Font & Theme prefs (works offline & on GitHub Pages) ----------
+let UI_FONT = localStorage.getItem('mp_ui_font') || 'inter';
+let PAGE_FONT = localStorage.getItem('mp_page_font') || 'sans';
+function applyFontPrefs() {
+  const map = {
+    inter: '"Inter","Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",system-ui,sans-serif',
+    system: 'system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif',
+    classic: '"Young Serif",Georgia,"Noto Sans Devanagari","Noto Sans Gujarati",serif',
+    editorial: '"Newsreader",Georgia,"Noto Sans Devanagari","Noto Sans Gujarati",serif',
+    soft: '"DM Serif Display",Georgia,"Noto Sans Devanagari","Noto Sans Gujarati",serif',
+  };
+  document.documentElement.style.setProperty('--sans', map[UI_FONT] || map.inter);
+  if (UI_FONT === 'classic' || UI_FONT === 'editorial' || UI_FONT === 'soft') {
+    document.documentElement.style.setProperty('--serif', map[UI_FONT]);
+  }
 }
-$('#fsDown').onclick = () => { FS = Math.max(13, FS - 1); applyPrefs(); };
-$('#fsUp').onclick = () => { FS = Math.min(22, FS + 1); applyPrefs(); };
-$('#themeBtn').onclick = () => {
-  const dark = document.documentElement.dataset.reader !== 'dark';
-  try { localStorage.setItem('books_dark', dark ? '1' : '0'); } catch (e) {}
-  applyPrefs();
+applyFontPrefs();
+
+// ---------- state ----------
+let cur = null, busy = false, hoverId = null, spots = { L: [], R: [] }, stack = [];
+let mode = 'shelf', reading = null, hoverBook = null;
+
+// ---------- data ----------
+const data = await fetch('./data.json').then(r => r.json());
+const baseBooks = await fetch('./books-files/index.json').then(r => r.json()).catch(() => []);
+const customBooks = await getCustomBooks();
+let BOOK_LIST = [...baseBooks, ...customBooks];
+
+const localMeta = loadLocalMeta();
+const localEntries = loadLocalEntries();
+
+const rawPages = [...data.pages, ...localEntries].filter(p => !p.dropped && p.date && (p.image || p.typed));
+for (const p of rawPages) {
+  const lm = localMeta.pages?.[p.id];
+  if (lm) Object.assign(p, lm);
+}
+const pages = rawPages;
+const byDate = {};
+for (const p of pages) (byDate[p.date] ??= []).push(p);
+let ALLP = pages;
+// Exclude the old single umbrella "Books" category from Categories shelf because Books now has its own dedicated shelf compartment!
+let CATS = [...(data.categories || []), ...(localMeta.cats || [])].filter(c => c.id !== 'books' && c.parent !== 'books');
+const byId = Object.fromEntries(pages.map(p => [p.id, p]));
+const YEARS = [];
+for (let y = thisYear - 5; y <= thisYear; y++) YEARS.push(y);
+
+const imgs = {};
+function preload(list) {
+  for (const p of list) {
+    for (const src of [p.image && p.id, ...(p.attachments || [])].filter(Boolean)) {
+      if (imgs[src]) continue;
+      const im = new Image();
+      im.onload = () => { if (cur && !busy) redraw(); };
+      im.src = './' + (src === p.id ? p.image : src);
+      imgs[src] = im;
+    }
+  }
+  for (const b of BOOK_LIST) {
+    if (b.cover_url && !imgs[b.id]) {
+      const im = new Image();
+      im.onload = () => { if (cur && !busy) redraw(); };
+      im.src = b.cover_url.startsWith('data:') ? b.cover_url : ('./' + b.cover_url);
+      imgs[b.id] = im;
+    }
+  }
+}
+preload(pages);
+
+await Promise.all([
+  '600 40px "Inter"', '600 40px "Noto Sans Devanagari"', '600 40px "Noto Sans Gujarati"',
+  '600 60px "Cormorant Garamond"', '700 60px "Cormorant Garamond"'
+].map(f => document.fonts.load(f).catch(() => null)));
+
+// ---------- renderer / scene ----------
+const renderer = new THREE.WebGLRenderer({ canvas: $('#gl'), antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const MAXANI = renderer.capabilities.getMaxAnisotropy();
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x110c08);
+scene.fog = new THREE.Fog(0x110c08, 10, 26);
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+
+const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 60);
+const CAM = new THREE.Vector3(0, 1.55, 7.6), LOOK = new THREE.Vector3(0, 1.35, 0);
+camera.position.copy(CAM);
+
+scene.add(new THREE.HemisphereLight(0xffe6c4, 0x1a0f07, 0.58));
+const spot = new THREE.SpotLight(0xffd6a0, 260, 34, 0.65, 0.65, 1.5);
+spot.position.set(1.8, 7, 6.8); spot.target.position.set(0, 0.5, -0.6);
+spot.castShadow = true; spot.shadow.mapSize.set(2048, 2048); spot.shadow.bias = -0.0004; spot.shadow.normalBias = 0.02;
+scene.add(spot, spot.target);
+const rim = new THREE.PointLight(0xff9b52, 14, 12, 1.6); rim.position.set(-3.2, 3.6, 1.2); scene.add(rim);
+const fill = new THREE.PointLight(0xfff2de, 0, 14, 1.4); scene.add(fill);
+
+const tex = (c, srgb = true, rep) => {
+  const t = new THREE.CanvasTexture(c);
+  if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  t.anisotropy = MAXANI;
+  if (rep) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); }
+  return t;
 };
 
-function setMode(m) {
-  MODE = m;
-  const l = $('#layout');
-  l.classList.toggle('sumonly', m === 'sum');
-  l.classList.toggle('pdfonly', m === 'pdf');
-  $('#mSplit').setAttribute('aria-pressed', m === 'split');
-  $('#mSum').setAttribute('aria-pressed', m === 'sum');
-  $('#mPdf').setAttribute('aria-pressed', m === 'pdf');
+// ---------- procedural textures ----------
+function grain(c, amt) {
+  const x = c.getContext('2d'), d = x.getImageData(0, 0, c.width, c.height);
+  for (let i = 0; i < d.data.length; i += 4) { const n = (Math.random() - .5) * amt; d.data[i] += n; d.data[i+1] += n; d.data[i+2] += n; }
+  x.putImageData(d, 0, 0); return c;
 }
-$('#mSplit').onclick = () => setMode('split');
-$('#mSum').onclick = () => setMode('sum');
-$('#mPdf').onclick = () => setMode('pdf');
-
-function setSideTab(t) {
-  SIDE_TAB = t;
-  $('#stBooks').setAttribute('aria-pressed', t === 'books');
-  $('#stChaps').setAttribute('aria-pressed', t === 'chaps');
-  renderSide();
-}
-$('#stBooks').onclick = () => setSideTab('books');
-$('#stChaps').onclick = () => setSideTab('chaps');
-$('#q').oninput = () => renderSide();
-
-function jumpPdf(page) {
-  if (!CUR) return;
-  if (MODE === 'sum') setMode('split');
-  const url = './' + encodeURI(CUR.pdf_url) + '#page=' + page;
-  $('#pdfFrame').src = url;
-  $('#pdfPageBadge').textContent = 'Page ' + page;
-}
-
-function focusChapter(idx, page) {
-  jumpPdf(page);
-  const el = document.getElementById('ch-' + idx);
-  if (el) {
-    document.querySelectorAll('.card.hl').forEach(x => x.classList.remove('hl'));
-    el.classList.add('hl');
-    el.scrollIntoView({ behavior:'smooth', block:'start' });
+function wood(base = '#4a2f1b') {
+  const c = mk(1024, 256), x = c.getContext('2d'); x.fillStyle = base; x.fillRect(0, 0, 1024, 256);
+  for (let i = 0; i < 180; i++) {
+    const y = Math.random() * 256;
+    x.strokeStyle = `rgba(${20+Math.random()*40},${10+Math.random()*20},4,${.12+Math.random()*.3})`;
+    x.lineWidth = .5 + Math.random() * 2.5; x.beginPath(); x.moveTo(0, y);
+    for (let X = 0; X <= 1024; X += 32) x.lineTo(X, y + Math.sin(X / 140 + i) * 3 + Math.random() * 1.2);
+    x.stroke();
   }
-  document.querySelectorAll('.chlink').forEach((b, k) => b.classList.toggle('active', k === idx - 1));
+  return grain(c, 14);
+}
+function leather(color, w = 256, h = 256) { const c = mk(w, h), x = c.getContext('2d'); x.fillStyle = color; x.fillRect(0, 0, w, h); return grain(c, 22); }
+const GOLD = (x, y0, y1) => { const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, '#f1d48a'); g.addColorStop(.5, '#b98d3e'); g.addColorStop(1, '#e6c06e'); return g; };
+
+function spineArt(color, w, h, label, subtitle = 'Journal') {
+  const col = leather(color, w, h), met = mk(w, h);
+  const draws = (x, ink) => {
+    const band = (y, hh) => { x.fillStyle = ink; x.fillRect(10, y, w - 20, hh); };
+    band(54, 5); band(66, 2); band(h - 59, 5); band(h - 68, 2);
+    if (label) {
+      band(135, 2); band(h - 135, 2);
+      x.save(); x.translate(w / 2, h / 2); x.rotate(Math.PI / 2); x.fillStyle = ink; x.textAlign = 'center'; x.textBaseline = 'middle';
+      const txt = String(label);
+      let fs = Math.round(w * (txt.length > 10 ? .36 : .55));
+      x.font = `700 ${fs}px "Inter","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif`;
+      let tw = x.measureText(txt).width;
+      const maxLen = h - 300;
+      if (tw > maxLen) { fs = Math.max(18, Math.floor(fs * maxLen / tw)); x.font = `700 ${fs}px "Inter","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif`; }
+      x.fillText(txt.length > 34 ? txt.slice(0, 32) + '…' : txt, 0, 1); x.restore();
+      x.fillStyle = ink; x.font = `600 ${Math.round(w * .16)}px "Inter",sans-serif`; x.textAlign = 'center';
+      x.fillText(subtitle, w / 2, 108); x.fillText('✦', w / 2, h - 94);
+    }
+  };
+  const cx = col.getContext('2d');
+  for (const y of [110, h - 110]) { const g = cx.createLinearGradient(0, y - 10, 0, y + 10); g.addColorStop(0, 'rgba(0,0,0,.25)'); g.addColorStop(.5, 'rgba(255,255,255,.12)'); g.addColorStop(1, 'rgba(0,0,0,.25)'); cx.fillStyle = g; cx.fillRect(0, y - 10, w, 20); }
+  const sh = cx.createLinearGradient(0, 0, w, 0); sh.addColorStop(0, 'rgba(0,0,0,.35)'); sh.addColorStop(.45, 'rgba(255,255,255,.06)'); sh.addColorStop(1, 'rgba(0,0,0,.4)'); cx.fillStyle = sh; cx.fillRect(0, 0, w, h);
+  draws(cx, GOLD(cx, 0, h));
+  const mx = met.getContext('2d'); mx.fillStyle = '#000'; mx.fillRect(0, 0, w, h); draws(mx, '#fff');
+  return { col, met };
 }
 
-function renderSide() {
-  const q = $('#q').value.trim().toLowerCase();
-  const list = $('#sidelist');
-  if (SIDE_TAB === 'books') {
-    const filtered = BOOKS.filter(b => !q || b.title.toLowerCase().includes(q));
-    list.innerHTML = filtered.map(b =>
-      `<button class="bookbtn" type="button" data-id="${b.id}" aria-current="${CUR && CUR.id === b.id}">${esc(b.title)}</button>`
-    ).join('') || '<p style="padding:12px;color:var(--muted)">No matching books.</p>';
-    list.querySelectorAll('.bookbtn').forEach(btn => btn.onclick = () => selectBook(btn.dataset.id, true));
-  } else if (CUR) {
-    const chs = CUR.chapters.map((c, i) => ({ ...c, idx: i + 1 }))
-      .filter(c => !q || (c.title + ' ' + c.summary).toLowerCase().includes(q));
-    list.innerHTML = chs.map(c =>
-      `<button class="chlink" type="button" data-idx="${c.idx}" data-page="${c.start}"><span>${esc(c.title)}</span><span class="pg">p.${c.start}</span></button>`
-    ).join('') || '<p style="padding:12px;color:var(--muted)">No matching chapters.</p>';
-    list.querySelectorAll('.chlink').forEach(btn => btn.onclick = () => focusChapter(+btn.dataset.idx, +btn.dataset.page));
+function coverArt(color, label, subtitle = 'Journal') {
+  const w = 700, h = 1000, col = leather(color, w, h), met = mk(w, h);
+  const draws = (x, ink) => {
+    x.strokeStyle = ink; x.lineWidth = 6; x.strokeRect(38, 38, w - 76, h - 76); x.lineWidth = 2; x.strokeRect(56, 56, w - 112, h - 112);
+    x.fillStyle = ink; x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+    const txt = String(label);
+    const words = txt.split(/\s+/);
+    x.font = `700 ${txt.length > 22 ? 56 : txt.length > 10 ? 78 : 150}px "Inter","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif`;
+    // Word wrap onto up to 3 lines
+    const lines = []; let curL = '';
+    for (const wd of words) {
+      const test = curL ? curL + ' ' + wd : wd;
+      if (x.measureText(test).width > w - 150 && curL) { lines.push(curL); curL = wd; } else curL = test;
+    }
+    if (curL) lines.push(curL);
+    const lh = txt.length > 22 ? 72 : txt.length > 10 ? 94 : 165;
+    let y0 = 440 - (lines.length - 1) * lh / 2;
+    lines.slice(0, 4).forEach((ln, idx) => x.fillText(ln, w / 2, y0 + idx * lh));
+    x.font = '600 42px "Inter",sans-serif'; x.fillText(subtitle, w / 2, 680);
+    x.fillRect(w / 2 - 90, 720, 180, 3); x.font = '500 36px "Inter",sans-serif'; x.fillText('✦', w / 2, 790);
+  };
+  const cx = col.getContext('2d'); const v = cx.createRadialGradient(w/2, h/2, 100, w/2, h/2, 700); v.addColorStop(0, 'rgba(255,255,255,.05)'); v.addColorStop(1, 'rgba(0,0,0,.35)'); cx.fillStyle = v; cx.fillRect(0, 0, w, h);
+  draws(cx, GOLD(cx, 250, 750));
+  const mx = met.getContext('2d'); mx.fillStyle = '#000'; mx.fillRect(0, 0, w, h); draws(mx, '#fff');
+  return { col, met };
+}
+
+function pageEdges() {
+  const c = mk(64, 512), x = c.getContext('2d'); x.fillStyle = '#efe4cb'; x.fillRect(0, 0, 64, 512);
+  for (let i = 0; i < 512; i += 2) { x.fillStyle = `rgba(120,95,60,${Math.random() * .18})`; x.fillRect(0, i, 64, 1); }
+  return c;
+}
+const EDGE = tex(pageEdges());
+
+// ---------- bookcase (3 compartments: Years, Categories, Books) ----------
+const woodMat = new THREE.MeshStandardMaterial({ map: tex(wood(), true, [2, 1]), roughness: .75, metalness: 0, envMapIntensity: .3 });
+const backMat = new THREE.MeshStandardMaterial({ map: tex(wood('#2c1b10'), true, [1, 3]), roughness: .9, envMapIntensity: .2 });
+const box = (w, h, d, m, x, y, z, cast = true) => { const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); o.position.set(x, y, z); o.castShadow = cast; o.receiveShadow = true; scene.add(o); return o; };
+
+const ROWH = 2.8, PER_BOOKS = 12;
+const bookRows = Math.max(2, Math.ceil(BOOK_LIST.length / PER_BOOKS));
+const totalLowerRows = bookRows; // Books rows start at SHELF[0] (-2.59) and go down!
+const topY = 5.9, botY = -2.66 - (totalLowerRows - 1) * ROWH;
+const caseH = topY - botY + 0.14;
+const caseMidY = (topY + botY) / 2;
+
+box(7.9, caseH, .1, backMat, 0, caseMidY, -2.05, false);
+for (const x of [-3.98, 3.98]) box(.16, caseH, 2.25, woodMat, x, caseMidY, -.98, true);
+for (const y of [5.9, 3.02, 0.14, -2.66]) box(7.9, .14, 2.15, woodMat, 0, y, -1, true);
+for (let r = 1; r < totalLowerRows; r++) box(7.9, .14, 2.15, woodMat, 0, -2.66 - r * ROWH, -1, true);
+const wall = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0x1b120b, roughness: 1 }));
+wall.position.set(0, caseMidY, -2.2); wall.receiveShadow = true; scene.add(wall);
+
+// ---------- books placement ----------
+const SHELF = [-2.59, .21, 3.09]; // [Books row 0, Categories (middle), Years (top)]
+const PAL = ['#2f4a3a', '#6b2a2a', '#233452', '#7a5430', '#4a2140', '#2c3a3f', '#5b4a2a', '#3d2a1e', '#1f3b36', '#6a3b22'];
+const YCOL = ['#28433a', '#5e2424', '#20304d', '#71492a', '#4f1f3b', '#2a2d33'];
+const CCOL = ['#7a5a1a', '#3b5a4a', '#6a2f2f', '#2b3e5e', '#7c5a2a', '#5a2a4a', '#2f4f4f', '#6b4a2a', '#3a3a5a'];
+const BCOL = ['#1f4e5f', '#7a2e2e', '#264653', '#5c3d2e', '#2d5a27', '#3d348b', '#7f4f24', '#4a2545', '#1d3557', '#6b4226'];
+
+const CW = 1000, CH = 1410;
+const [Lc, Rc, Fc, Bc] = [0, 0, 0, 0].map(() => mk(CW, CH));
+const [Lt, Rt, Ft, Bt] = [Lc, Rc, Fc, Bc].map(c => tex(c));
+Bt.wrapS = THREE.RepeatWrapping; Bt.repeat.x = -1; Bt.offset.x = 1;
+function pageMat(t) { return new THREE.MeshStandardMaterial({ map: t, roughness: .95, emissive: 0xffffff, emissiveMap: t, emissiveIntensity: .06, envMapIntensity: .2 }); }
+
+function buildBook({ W, H, T, color, label, subtitle = 'Journal' }) {
+  const book = new THREE.Group();
+  const lm = new THREE.MeshStandardMaterial({ map: tex(leather(color)), roughness: .62, envMapIntensity: .5 });
+  const add = (parent, geo, mat, x, y, z) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent.add(m); return m; };
+  add(book, new THREE.BoxGeometry(W, H, .03), lm, W / 2, 0, -T / 2 + .015);
+  add(book, new THREE.BoxGeometry(W - .05, H - .07, T - .03), new THREE.MeshStandardMaterial({ map: EDGE, roughness: .95 }), .005 + (W - .05) / 2, 0, .015);
+  add(book, new THREE.BoxGeometry(.035, H, T + .03), lm, -.0175, 0, .015);
+  const sa = spineArt(color, 160, Math.round(160 * H / (T + .03)), label, subtitle);
+  const sp = add(book, new THREE.PlaneGeometry(T + .03, H), new THREE.MeshStandardMaterial({ map: tex(sa.col), metalnessMap: tex(sa.met, false), metalness: 1, roughness: .45, envMapIntensity: 1.3 }), -.0355, 0, .015);
+  sp.rotation.y = -Math.PI / 2;
+  const cover = new THREE.Group(); cover.position.set(0, 0, T / 2); book.add(cover);
+  add(cover, new THREE.BoxGeometry(W, H, .03), lm, W / 2, 0, .015);
+  const b = { book, cover, W, H, T };
+  if (label) {
+    const ca = coverArt(color, label, subtitle);
+    add(cover, new THREE.PlaneGeometry(W - .02, H - .02), new THREE.MeshStandardMaterial({ map: tex(ca.col), metalnessMap: tex(ca.met, false), metalness: 1, roughness: .45, envMapIntensity: 1.3 }), W / 2, 0, .0305);
+    const pw = W - .09, ph = H - .12; b.pw = pw;
+    b.L = add(cover, new THREE.PlaneGeometry(pw, ph), pageMat(Lt), pw / 2 + .03, 0, -.003); b.L.rotation.y = Math.PI; b.L.castShadow = false;
+    b.R = add(book, new THREE.PlaneGeometry(pw, ph), pageMat(Rt), pw / 2 + .03, 0, T / 2 + .003); b.R.castShadow = false;
+    const geo = new THREE.PlaneGeometry(pw, ph, 32, 1); geo.translate(pw / 2 + .03, 0, 0);
+    const pivot = new THREE.Group(); pivot.position.set(0, 0, T / 2 + .008); pivot.visible = false; book.add(pivot);
+    pivot.add(new THREE.Mesh(geo, pageMat(Ft)), new THREE.Mesh(geo, Object.assign(pageMat(Bt), { side: THREE.BackSide })));
+    b.sheet = { pivot, geo, base: geo.attributes.position.array.slice(), span: pw + .03 };
+  }
+  return b;
+}
+
+function place(b, x, shelfY, z = 0, lean = 0) {
+  const holder = new THREE.Group(); holder.position.set(x, shelfY + b.H / 2, z); scene.add(holder);
+  b.restQ = new THREE.Quaternion().setFromEuler(new THREE.Euler(0, Math.PI / 2, lean));
+  b.book.quaternion.copy(b.restQ); holder.add(b.book); b.holder = holder; return b;
+}
+const rnd = (a, b) => a + Math.random() * (b - a);
+function fillers(x0, x1, shelfY) {
+  let x = x0;
+  while (x < x1) { const T = rnd(.18, .38), H = rnd(1.75, 2.38); if (x + T + .03 > x1) break; place(buildBook({ W: rnd(1.3, 1.65), H, T, color: PAL[Math.floor(Math.random() * PAL.length)] }), x + .0355, shelfY, rnd(-.12, 0)); x += T + .05 + rnd(0, .03); }
+}
+
+const books = {};
+// 1. Top Khana (SHELF[2]): User Years (2021..2026)
+const yearX0 = -(YEARS.length * .5) / 2;
+YEARS.forEach((y, i) => {
+  const b = place(buildBook({ W: 1.7, H: 2.36, T: .42, color: YCOL[i % YCOL.length], label: y, subtitle: 'Journal' }), yearX0 + i * .5 + .0355, SHELF[2]);
+  b.year = y; b.key = y; books[y] = b;
+});
+fillers(-3.86, yearX0 - .15, SHELF[2]);
+fillers(yearX0 + YEARS.length * .5 + .1, 3.86, SHELF[2]);
+
+// 2. Middle Khana (SHELF[1]): Categories / Hobbies
+const catList = [{ id: 'starred', name: 'Starred' }, ...CATS.filter(c => !c.parent)];
+const catX0 = -(catList.length * .5) / 2;
+catList.forEach((c, j) => {
+  const b = place(buildBook({ W: 1.7, H: 2.3, T: .42, color: CCOL[j % CCOL.length], label: c.name, subtitle: 'Category' }), catX0 + j * .5 + .0355, SHELF[1]);
+  b.cat = c; b.key = 'cat:' + c.id; books[b.key] = b;
+});
+fillers(-3.86, catX0 - .15, SHELF[1]);
+fillers(catX0 + catList.length * .5 + .1, 3.86, SHELF[1]);
+
+// 3. Dedicated Books Khana (SHELF[0] and lower rows): Every single PDF Book individually!
+function placeBookItem(bk, idx) {
+  const r = Math.floor(idx / PER_BOOKS), c = idx % PER_BOOKS;
+  const rowCount = Math.min(PER_BOOKS, BOOK_LIST.length - r * PER_BOOKS);
+  const step = Math.min(0.56, 7.2 / Math.max(1, rowCount));
+  const x0 = -(rowCount * step) / 2;
+  const b = place(buildBook({ W: 1.7, H: 2.35, T: Math.min(0.42, step - 0.08), color: BCOL[idx % BCOL.length], label: bk.title, subtitle: bk.lang || 'Book' }), x0 + c * step + .0355, SHELF[0] - r * ROWH);
+  b.pdfBook = bk; b.key = 'bk:' + bk.id; books[b.key] = b;
+}
+BOOK_LIST.forEach((bk, idx) => placeBookItem(bk, idx));
+
+let camRow = 1; // Start showing Categories + Books Row 1 right away!
+const maxRow = totalLowerRows; // 0=Top(Years+Cats), 1=Mid(Cats+Books1), 2=Books1+Books2
+const yearBooks = () => Object.values(books);
+
+// ---------- tweens ----------
+const tweens = new Set();
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const tween = (ms, fn) => new Promise(r => tweens.add({ s: performance.now(), ms, fn, r }));
+
+// ---------- page drawing ----------
+const INK = '#2f2418', FADE = 'rgba(47,36,24,.45)', ACC = '#8a3b22';
+const INDIC = /[\u0900-\u097F\u0A80-\u0AFF]/;
+const SERIF = s => `600 ${s}px "Cormorant Garamond","Noto Sans Devanagari","Noto Sans Gujarati",serif`;
+const ITAL = s => `italic 500 ${s}px "Cormorant Garamond","Noto Sans Devanagari","Noto Sans Gujarati",serif`;
+const READ = s => `500 ${s}px "Inter","Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif`;
+const READB = s => `700 ${s}px "Inter","Segoe UI","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif`;
+const PAGEF = s => PAGE_FONT === 'serif' ? SERIF(s) : PAGE_FONT === 'hand' ? `600 ${s}px "Caveat","Noto Sans Devanagari","Noto Sans Gujarati",sans-serif` : READ(s);
+
+function T(c, txt, x, y, font, color = INK, align = 'left') {
+  const f = INDIC.test(String(txt || '')) ? READ(parseInt(font.match(/\d+/)?.[0] || 32, 10)) : font;
+  c.font = f; c.fillStyle = color; c.textAlign = align; c.textBaseline = 'alphabetic'; c.fillText(txt, x, y);
+}
+const noise = (() => { const c = mk(256, 256), x = c.getContext('2d'), d = x.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i+1] = d.data[i+2] = v; d.data[i+3] = 16; } x.putImageData(d, 0, 0); return c; })();
+function paper(c, side) {
+  c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#f2e8d2'; c.fillRect(0, 0, CW, CH);
+  c.fillStyle = c.createPattern(noise, 'repeat'); c.fillRect(0, 0, CW, CH);
+  const g = side === 'L' ? c.createLinearGradient(CW, 0, CW - 150, 0) : c.createLinearGradient(0, 0, 150, 0);
+  g.addColorStop(0, 'rgba(70,45,20,.32)'); g.addColorStop(1, 'rgba(70,45,20,0)'); c.fillStyle = g; c.fillRect(0, 0, CW, CH);
+  const o = side === 'L' ? c.createLinearGradient(0, 0, 50, 0) : c.createLinearGradient(CW, 0, CW - 50, 0);
+  o.addColorStop(0, 'rgba(90,60,30,.14)'); o.addColorStop(1, 'rgba(90,60,30,0)'); c.fillStyle = o; c.fillRect(0, 0, CW, CH);
+}
+function hl(c, x, y, w, h, on) { if (!on) return; c.fillStyle = 'rgba(138,59,34,.1)'; c.beginPath(); c.roundRect(x, y, w, h, 14); c.fill(); }
+function photo(c, im, cx, cy, maxW, maxH, rot, hov) {
+  const ok = im && im.complete && im.naturalWidth, ar = ok ? im.naturalWidth / im.naturalHeight : .72;
+  let w = maxW, h = w / ar; if (h > maxH) { h = maxH; w = h * ar; }
+  const b = Math.max(5, w * .028);
+  c.save(); c.translate(cx, cy); c.rotate(rot);
+  c.shadowColor = 'rgba(40,25,10,.38)'; c.shadowBlur = hov ? 30 : 14; c.shadowOffsetY = hov ? 12 : 5;
+  c.fillStyle = '#fffdf6'; c.fillRect(-w/2 - b, -h/2 - b, w + 2*b, h + 2*b); c.shadowColor = 'transparent';
+  if (ok) c.drawImage(im, -w/2, -h/2, w, h); else { c.fillStyle = '#e4d9c2'; c.fillRect(-w/2, -h/2, w, h); }
+  if (hov) { c.strokeStyle = ACC; c.lineWidth = 4; c.strokeRect(-w/2 - b, -h/2 - b, w + 2*b, h + 2*b); }
+  c.restore();
+}
+const folio = (c, side, txt) => T(c, txt, side === 'L' ? 80 : CW - 80, CH - 50, READ(26), FADE, side === 'L' ? 'left' : 'right');
+function render(canvas, side, fn, collect) {
+  const c = canvas.getContext('2d'), list = []; let i = 0;
+  paper(c, side);
+  fn(c, (x, y, w, h, go) => { const id = side + (i++); list.push({ x, y, w, h, go, id }); return collect && hoverId === id; }, side);
+  if (collect) spots[side] = list;
+}
+function redraw() { render(Lc, 'L', cur.L, true); render(Rc, 'R', cur.R, true); Lt.needsUpdate = Rt.needsUpdate = true; }
+function wrapLines(c, text, maxW, max) {
+  const out = []; let line = '';
+  for (const w of String(text || '').split(' ')) {
+    const t = line ? line + ' ' + w : w;
+    if (c.measureText(t).width > maxW && line) { out.push(line); line = w; if (out.length === max) break; } else line = t;
+  }
+  if (out.length < max && line) out.push(line);
+  else if (out.length === max) out[max - 1] = out[max - 1].replace(/\s*\S*$/, '') + '…';
+  return out;
+}
+function arrows(sp) {
+  const L = sp.L, R = sp.R;
+  sp.L = (c, spot, side) => { L(c, spot, side); if (sp.prev && sp.prev()) { const h = spot(40, CH - 120, 260, 90, () => go(-1)); T(c, '‹ back a page', 85, CH - 50, READ(32), h ? ACC : FADE); } };
+  sp.R = (c, spot, side) => { R(c, spot, side); if (sp.next && sp.next()) { const h = spot(CW - 300, CH - 120, 260, 90, () => go(1)); T(c, 'next page ›', CW - 85, CH - 50, READ(32), h ? ACC : FADE, 'right'); } };
+  return sp;
+}
+
+// ---------- Individual PDF Book Spreads (1. Written Part -> 2. Chapter-by-Chapter Summarization) ----------
+function openBookPdfUrl(bk, page = 1) {
+  if (bk.pdf_data_url) { window.open(bk.pdf_data_url, '_blank'); return; }
+  location.href = './books.html#' + bk.id;
+}
+
+function pdfBookSpread(bk, i = 0) {
+  const chaps = bk.chapters || [];
+  const idxPages = Math.max(1, Math.ceil(chaps.length / 8));
+  let sp;
+  if (i < idxPages) {
+    const slice = chaps.slice(i * 8, i * 8 + 8);
+    sp = {
+      label: i ? `${bk.title} (${i + 1}/${idxPages})` : bk.title,
+      L: (c, spot, side) => {
+        T(c, '1. Written Part (PDF)', 85, 130, READB(36), ACC);
+        T(c, `${bk.author || ''} · ${bk.pages || '?'} pages · ${bk.lang || ''}`, 85, 175, READ(25), FADE);
+        const hov = spot(70, 210, CW - 140, 900, () => openBookPdfUrl(bk, 1));
+        photo(c, imgs[bk.id], CW / 2, 650, 660, 840, 0, hov);
+        const bh = spot(85, CH - 220, 480, 64, () => openBookPdfUrl(bk, 1));
+        hl(c, 85, CH - 220, 480, 64, bh);
+        T(c, 'Open Written PDF + HD Reader →', 105, CH - 176, READB(30), ACC);
+        folio(c, side, 'PDF');
+      },
+      R: (c, spot, side) => {
+        T(c, i ? `2. Chapters (${i * 8 + 1}–${i * 8 + slice.length})` : '2. Summarization (Chapters)', 85, 130, READB(38), INK);
+        const chBtn = spot(CW - 320, 90, 250, 56, () => bookChat.open(bk.id));
+        hl(c, CW - 320, 90, 250, 56, chBtn);
+        T(c, 'Ask Book Chat →', CW - 95, 130, READB(26), ACC, 'right');
+
+        slice.forEach((ch, k) => {
+          const ry = 185 + k * 130;
+          const h = spot(70, ry, CW - 140, 118, () => go(1, pdfBookSpread(bk, idxPages + i * 8 + k)));
+          hl(c, 70, ry, CW - 140, 118, h);
+          c.strokeStyle = 'rgba(47,36,24,.15)'; c.lineWidth = 2; c.strokeRect(85, ry + 8, CW - 170, 102);
+          T(c, String(ch.title).slice(0, 42), 108, ry + 48, READB(28), h ? ACC : INK);
+          T(c, `Pages ${ch.start}–${ch.end} · Click to read chapter summary`, 108, ry + 88, READ(23), FADE);
+        });
+        if (i + 1 < idxPages) T(c, 'Turn page for more chapters ›', 85, CH - 115, READ(25), FADE);
+        folio(c, side, i ? `ii.${i + 1}` : 'ii');
+      }
+    };
+  } else {
+    const k = i - idxPages, ch = chaps[k];
+    sp = {
+      label: `${bk.title.slice(0, 22)} · Ch ${k + 1}`,
+      L: (c, spot, side) => {
+        T(c, '1. Written Part (PDF)', 85, 130, READB(36), ACC);
+        T(c, `Chapter ${k + 1} of ${chaps.length} · Pages ${ch.start}–${ch.end}`, 85, 175, READ(26), FADE);
+        const hov = spot(70, 210, CW - 140, 880, () => openBookPdfUrl(bk, ch.start));
+        photo(c, imgs[bk.id], CW / 2, 640, 640, 820, 0, hov);
+        const bh = spot(85, CH - 220, 500, 64, () => openBookPdfUrl(bk, ch.start));
+        hl(c, 85, CH - 220, 500, 64, bh);
+        T(c, `Open Written PDF (Page ${ch.start}) →`, 105, CH - 176, READB(30), ACC);
+        folio(c, side, `p.${ch.start}`);
+      },
+      R: (c, spot, side) => {
+        T(c, '2. Chapter Summarization', 85, 130, READB(38), INK);
+        const chBtn = spot(CW - 320, 90, 250, 56, () => bookChat.open(bk.id));
+        hl(c, CW - 320, 90, 250, 56, chBtn);
+        T(c, 'Ask Book Chat →', CW - 95, 130, READB(26), ACC, 'right');
+
+        let y = 210;
+        c.font = READB(34);
+        for (const tl of wrapLines(c, ch.title, CW - 170, 3)) { T(c, tl, 85, y, READB(34), ACC); y += 44; }
+        y += 16;
+        c.font = READ(28);
+        for (const l of wrapLines(c, ch.summary, CW - 170, 14)) { T(c, l, 85, y, READ(28), INK); y += 38; }
+        y += 18;
+        if ((ch.points || []).length) {
+          T(c, 'Key Takeaways:', 85, y, READB(27), ACC); y += 38;
+          c.font = READ(26);
+          for (const pt of ch.points) {
+            for (const l of wrapLines(c, '• ' + pt, CW - 170, 4)) {
+              if (y > CH - 190) break;
+              T(c, l, 85, y, READ(26), INK); y += 34;
+            }
+          }
+        }
+        const hd = spot(85, CH - 210, 480, 60, () => openBookPdfUrl(bk, ch.start));
+        hl(c, 85, CH - 210, 480, 60, hd);
+        T(c, 'Open Full HD Split View →', 105, CH - 168, READB(28), ACC);
+        folio(c, side, `${k + 1} / ${chaps.length}`);
+      }
+    };
+  }
+  sp.next = () => i + 1 < idxPages + chaps.length ? pdfBookSpread(bk, i + 1) : null;
+  sp.prev = () => i > 0 ? pdfBookSpread(bk, i - 1) : null;
+  return arrows(sp);
+}
+
+// ---------- Journal Year & Category Spreads ----------
+const datesOf = y => Object.keys(byDate).filter(d => d.startsWith(y + '-')).sort();
+const lineOf = p => p.source === 'obsidian' || !p.title ? ((p.text || '').split('\n').find(l => l.trim() && !/^\d{1,2}:\d{2}$/.test(l.trim())) || p.title || '') : p.title;
+function thumb(c, p, cx, cy, w, h, rot, hov) {
+  const src = p.image ? p.id : p.attachments?.[0];
+  if (src) return photo(c, imgs[src], cx, cy, w, h, rot, hov);
+  c.save(); c.translate(cx, cy); c.rotate(rot); c.shadowColor = 'rgba(40,25,10,.3)'; c.shadowBlur = 10; c.shadowOffsetY = 4;
+  c.fillStyle = '#fbf6ea'; c.fillRect(-w / 2, -h / 2, w, h); c.shadowColor = 'transparent';
+  c.strokeStyle = 'rgba(70,90,140,.25)'; c.lineWidth = 1.5; for (let k = 1; k < 5; k++) { c.beginPath(); c.moveTo(-w / 2 + 8, -h / 2 + k * h / 5); c.lineTo(w / 2 - 8, -h / 2 + k * h / 5); c.stroke(); }
+  c.fillStyle = ACC; c.fillRect(-w / 2 + 8, -h / 2 + h / 5 - 8, w * .45, 4); c.restore();
+}
+
+function yearSpread(y) {
+  const ds = datesOf(y), n = ds.reduce((a, d) => a + byDate[d].length, 0);
+  const perM = Array(12).fill(0), daysM = Array(12).fill(0);
+  ds.forEach(d => { const m = +d.slice(5, 7) - 1; perM[m] += byDate[d].length; daysM[m]++; });
+  return { label: String(y), y,
+    L: (c, spot, side) => {
+      T(c, String(y), CW / 2, 330, SERIF(230), INK, 'center');
+      T(c, 'journal entries & snapshots', CW / 2, 410, ITAL(42), FADE, 'center');
+      c.fillStyle = FADE; c.fillRect(CW / 2 - 70, 450, 140, 2);
+      if (n) { T(c, `${n} entries · ${ds.length} days`, CW / 2, 560, PAGEF(46), INK, 'center'); T(c, `${nice(ds[0], false)} to ${nice(ds.at(-1), false)}`, CW / 2, 625, PAGEF(38), FADE, 'center'); }
+      else { T(c, 'No entries yet', CW / 2, 560, PAGEF(46), INK, 'center'); T(c, 'Click + Add to write your first entry.', CW / 2, 625, PAGEF(34), FADE, 'center'); }
+      const max = Math.max(1, ...perM), base = 1130;
+      for (let m = 0; m < 12; m++) { const x = 115 + m * 66, h = Math.max(5, perM[m] / max * 300); c.fillStyle = perM[m] ? ACC : 'rgba(47,36,24,.13)'; c.beginPath(); c.roundRect(x, base - h, 38, h, 8); c.fill(); T(c, MS[m][0], x + 19, base + 52, READ(30), FADE, 'center'); }
+      folio(c, side, 'i');
+    },
+    R: (c, spot, side) => {
+      T(c, 'Months', 85, 165, SERIF(90));
+      for (let m = 0; m < 12; m++) {
+        const tx = 70 + (m % 3) * 290, ty = 215 + Math.floor(m / 3) * 285, w = 270, h = 265;
+        const hov = spot(tx, ty, w, h, () => push(monthSpread(y, m)));
+        hl(c, tx, ty, w, h, hov);
+        c.strokeStyle = hov ? ACC : 'rgba(47,36,24,.22)'; c.lineWidth = hov ? 3 : 2; c.beginPath(); c.roundRect(tx + 6, ty + 6, w - 12, h - 12, 16); c.stroke();
+        T(c, MONTHS[m], tx + 30, ty + 82, SERIF(50), daysM[m] ? INK : FADE);
+        T(c, daysM[m] ? `${daysM[m]} day${daysM[m] > 1 ? 's' : ''}` : 'empty', tx + 30, ty + 140, READ(32), daysM[m] ? ACC : FADE);
+        const dim = new Date(y, m + 1, 0).getDate();
+        for (let d = 1; d <= dim; d++) { const has = byDate[`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`]; c.fillStyle = has ? ACC : 'rgba(47,36,24,.14)'; c.beginPath(); c.arc(tx + 34 + ((d - 1) % 8) * 26, ty + 180 + Math.floor((d - 1) / 8) * 20, has ? 6.5 : 4, 0, 7); c.fill(); }
+      }
+      folio(c, side, 'ii');
+    } };
+}
+
+function monthSpread(y, m) {
+  const pad = n => String(n).padStart(2, '0'), dim = new Date(y, m + 1, 0).getDate(), first = (new Date(y, m, 1).getDay() + 6) % 7;
+  const ds = datesOf(y).filter(d => +d.slice(5, 7) === m + 1);
+  return arrows({ prev: () => m > 0 ? monthSpread(y, m - 1) : null, next: () => m < 11 ? monthSpread(y, m + 1) : null, label: MONTHS[m],
+    L: (c, spot, side) => {
+      T(c, MONTHS[m], 85, 200, SERIF(116)); T(c, String(y), CW - 85, 200, READ(52), FADE, 'right');
+      const x0 = 85, y0 = 360, cw = 118;
+      'MTWTFSS'.split('').forEach((d, i) => T(c, d, x0 + i * cw + cw / 2, 320, SERIF(36), FADE, 'center'));
+      for (let d = 1; d <= dim; d++) {
+        const k = first + d - 1, cx = x0 + (k % 7) * cw, cy = y0 + Math.floor(k / 7) * cw, key = `${y}-${pad(m+1)}-${pad(d)}`, has = byDate[key];
+        const hov = spot(cx, cy, cw, cw, () => push(daySpread(y, key, 0)));
+        hl(c, cx + 4, cy + 4, cw - 8, cw - 8, hov);
+        if (has) { c.strokeStyle = ACC; c.lineWidth = 4; c.beginPath(); c.ellipse(cx + cw / 2, cy + cw / 2 - 4, 44, 38, -.25 + (d % 3) * .1, 0.3, Math.PI * 2 + .15); c.stroke(); }
+        if (key === todayStr) { c.fillStyle = ACC; c.fillRect(cx + cw / 2 - 22, cy + cw / 2 + 30, 44, 4); }
+        T(c, String(d), cx + cw / 2, cy + cw / 2 + 14, READ(40), has ? INK : FADE, 'center');
+      }
+      folio(c, side, MS[m].toLowerCase());
+    },
+    R: (c, spot, side) => {
+      T(c, 'Written this month', 85, 165, SERIF(70));
+      if (!ds.length) { T(c, 'Nothing written this month.', 85, 300, PAGEF(42), FADE); }
+      ds.slice(0, 8).forEach((d, i) => {
+        const ry = 215 + i * 145, ps = byDate[d], lead = ps.find(p => p.image || p.attachments?.length) || ps[0];
+        const hov = spot(70, ry, CW - 140, 135, () => push(daySpread(y, d, 0)));
+        hl(c, 70, ry, CW - 140, 135, hov);
+        thumb(c, lead, 140, ry + 67, 90, 112, (i % 2 ? .03 : -.03), false);
+        T(c, nice(d, false), 230, ry + 58, READB(36), hov ? ACC : INK);
+        T(c, lineOf(byId[lead.id] || lead).slice(0, 34), 230, ry + 105, READ(28), FADE);
+        T(c, `${ps.length} item${ps.length > 1 ? 's' : ''}`, CW - 95, ry + 58, READ(28), FADE, 'right');
+      });
+      folio(c, side, String(y));
+    } });
+}
+
+function writeText(c, p) {
+  c.strokeStyle = 'rgba(70,90,140,.13)'; c.lineWidth = 2;
+  for (let ly = 300; ly < CH - 150; ly += 62) { c.beginPath(); c.moveTo(85, ly); c.lineTo(CW - 85, ly); c.stroke(); }
+  let ly = 284;
+  if (p.title) { T(c, p.title, 85, ly - 10, READB(46), ACC); ly += 68; }
+  const att = p.attachments || [];
+  const stop = att.length ? CH - 520 : CH - 170;
+  if (att.length) att.slice(0, 3).forEach((a, k, arr) => photo(c, imgs[a], CW / 2 + (k - (arr.length - 1) / 2) * 270, CH - 330, 230, 300, (k % 2 ? .03 : -.025), false));
+  c.font = PAGEF(38); c.fillStyle = INK; c.textAlign = 'left';
+  for (const para of String(p.text || '').split('\n')) {
+    let line = '';
+    for (const w of para.split(' ')) {
+      const t = line ? line + ' ' + w : w;
+      if (c.measureText(t).width > CW - 180 && line) { T(c, line, 90, ly, PAGEF(38), INK); ly += 54; line = w; } else line = t;
+      if (ly > stop) { T(c, '…', 90, ly, PAGEF(38), INK); return; }
+    }
+    T(c, line, 90, ly, PAGEF(38), INK); ly += 54;
   }
 }
 
-function renderSummary() {
-  if (!CUR) return;
-  const b = CUR;
-  const pdfUrl = './' + encodeURI(b.pdf_url);
-  const htmlUrl = './' + encodeURI(b.summary_html_url);
-  const mdUrl = './' + encodeURI(b.summary_md_url);
-
-  const cards = b.chapters.map((ch, i) => {
-    const pts = (ch.points || []).map(p => `<li>${esc(p)}</li>`).join('');
-    return `
-      <article class="card" id="ch-${i + 1}">
-        <div class="chead">
-          <h3>${esc(ch.title)}</h3>
-          <button class="jbtn" type="button" onclick="window.__jump(${ch.start})">Pages ${ch.start}–${ch.end} · View in PDF →</button>
-        </div>
-        <p class="csum">${esc(ch.summary)}</p>
-        ${pts ? `<ul class="pts">${pts}</ul>` : ''}
-      </article>`;
-  }).join('');
-
-  $('#sumwrap').innerHTML = `
-    <div class="bhead">
-      <img src="./${b.cover_url}" alt="">
-      <div style="flex:1;min-width:220px">
-        <h1>${esc(b.title)}</h1>
-        <div class="bmeta">${esc(b.author)} · ${b.pages} pages · ${b.size_mb} MB · ${esc(b.lang)} · ${b.chapters.length} chapters</div>
-        <div class="acts">
-          <a class="toolbtn" href="${pdfUrl}" target="_blank" rel="noopener">Open Written PDF ↗</a>
-          <a class="toolbtn" href="${htmlUrl}" target="_blank" rel="noopener">Standalone Summary ↗</a>
-          <a class="toolbtn" href="${mdUrl}" download="${esc(b.title)}.md">Download Summary.md</a>
-        </div>
-      </div>
-    </div>
-    <div class="over"><div class="lab">2. Summarization — Book Overview</div>${esc(b.overview)}</div>
-    <div class="sec-bar"><h2>Chapter-by-Chapter Summary</h2><span>${b.chapters.length} chapters</span></div>
-    ${cards}`;
-  $('#sumcol').scrollTop = 0;
+function photoPage(c, spot, p0, ds, count) {
+  const p = byId[p0.id] || p0;
+  T(c, nice(ds), 85, 140, READB(42)); T(c, p.type === 'notes' ? 'notes' : 'journal', CW - 85, 140, ITAL(34), FADE, 'right');
+  if (p.typed) writeText(c, p);
+  else if (p.pdf) {
+    const bk = BOOK_LIST.find(x => x.id === p.id);
+    const hov = spot(70, 180, CW - 140, 1020, () => bk ? openBookPdfUrl(bk, 1) : (location.href = './books.html#' + p.id));
+    photo(c, imgs[p.id], CW / 2, 680, 720, 920, 0, hov);
+    const bh = spot(85, CH - 210, 460, 62, () => bk ? openBookPdfUrl(bk, 1) : (location.href = './books.html#' + p.id));
+    hl(c, 85, CH - 210, 460, 62, bh);
+    T(c, 'Open Written PDF + Summary →', 105, CH - 166, READB(30), ACC);
+  }
+  else { const hov = spot(70, 180, CW - 140, 1110, () => openLB(p, ds)); photo(c, imgs[p.id], CW / 2, 735, 790, 1040, ((p.id.charCodeAt(2) % 5) - 2) * .006, hov); }
+  if (count) T(c, count, CW - 85, CH - 110, READ(30), FADE, 'right');
 }
 
-window.__jump = jumpPdf;
-
-function selectBook(id, switchToChaps = false) {
-  const found = BOOKS.find(b => b.id === id) || BOOKS[0];
-  if (!found) return;
-  CUR = found;
-  history.replaceState(null, '', '#' + CUR.id);
-  $('#stChaps').textContent = `Chapters (${CUR.chapters.length})`;
-  const pdfUrl = './' + encodeURI(CUR.pdf_url);
-  $('#pdfName').textContent = '1. Written PDF · ' + CUR.title;
-  $('#pdfTabLink').href = pdfUrl;
-  $('#pdfFrame').src = pdfUrl + '#page=1';
-  $('#pdfPageBadge').textContent = 'Page 1';
-  renderSummary();
-  if (switchToChaps) setSideTab('chaps');
-  else renderSide();
+function textPage(c, spot, p0, o = {}) {
+  const p = byId[p0.id] || p0;
+  T(c, o.heading || (p.pdf ? '2. Summarization' : p.typed ? 'About this entry' : 'What it says'), 85, 150, READB(44));
+  const sh = spot(CW - 180, 80, 110, 100, () => setMeta(p, { star: !p.star }));
+  T(c, p.star ? '★' : '☆', CW - 90, 156, SERIF(70), p.star ? '#b07d12' : sh ? ACC : FADE, 'right');
+  const bottom = CH - 250 - (p.note ? 150 : 0);
+  let y = o.open ? 280 : 235;
+  if (!p.typed) {
+    if (p.title) { for (const tl of wrapLines(c, p.title, CW - 170, 2)) { T(c, tl, 85, y, READB(34), ACC); y += 46; } y += 8; }
+    c.font = PAGEF(28);
+    const lines = (p.text || '').split('\n').filter(l => l.trim()).flatMap(par => { c.font = PAGEF(28); return wrapLines(c, par.trim(), CW - 170, 99); });
+    for (const l of lines) { if (y > bottom - (p.pdf ? 60 : 0)) { T(c, '…', 85, y, PAGEF(28), INK); break; } T(c, l, 85, y, PAGEF(28), INK); y += 38; }
+    if (p.pdf) {
+      const rh = spot(85, CH - 295, 500, 58, () => { location.href = './books.html#' + p.id; });
+      hl(c, 85, CH - 295, 500, 58, rh);
+      T(c, 'Open Full HD Summary + Chat →', 100, CH - 254, READB(28), ACC);
+    }
+  } else if (!p.note) T(c, 'Add a note or category below.', 85, y, READ(28), FADE);
+  if (p.note) {
+    const ny = CH - 380; c.fillStyle = 'rgba(176,125,18,.1)'; c.beginPath(); c.roundRect(70, ny, CW - 140, 128, 14); c.fill();
+    T(c, 'Your note', 95, ny + 38, READ(24), FADE);
+    c.font = READ(28); wrapLines(c, p.note.replace(/\s+/g, ' '), CW - 200, 2).forEach((l, k) => T(c, l, 95, ny + 80 + k * 36, READ(28), INK));
+  }
+  const names = (p.cats || []).map(id => CATS.find(x => x.id === id)?.name).filter(Boolean);
+  T(c, names.length ? `Filed in ${names.join(', ')}` : 'Not filed in a category yet', 85, CH - 200, READ(26), FADE);
+  [['+ Note', 85, 140, () => openEditor(p, 'note')], ['Categories', 245, 190, () => openEditor(p, 'cats')], ['Edit', 460, 110, () => openEditor(p, 'text')]]
+    .forEach(([label, x, w, fn]) => { const h = spot(x - 15, CH - 175, w, 60, fn); T(c, label, x, CH - 132, READ(30), h ? ACC : FADE); });
+  if (o.open) { const oh = spot(CW - 420, 175, 350, 60, o.open); T(c, o.openLabel, CW - 85, 222, READ(30), oh ? ACC : FADE, 'right'); }
 }
 
-applyPrefs();
-BOOKS = await fetch('./books-files/index.json').then(r => r.json()).catch(() => []);
-$('#stBooks').textContent = `Books (${BOOKS.length})`;
-const hashId = location.hash.slice(1);
-selectBook(hashId || BOOKS[0]?.id, Boolean(hashId));
+function daySummary(c, spot, y, ds, ps) {
+  T(c, nice(ds), CW / 2, 300, READB(56), INK, 'center');
+  if (!ps.length) { T(c, 'Nothing written on this day.', CW / 2, 400, SERIF(48), FADE, 'center'); return; }
+  T(c, `${ps.length} item${ps.length > 1 ? 's' : ''} on this day`, CW / 2, 380, READ(34), FADE, 'center');
+  ps.slice(0, 7).forEach((p0, k) => {
+    const p = byId[p0.id] || p0, ry = 460 + k * 110, h = spot(80, ry - 60, CW - 160, 100, () => go(-1, daySpread(y, ds, k)));
+    hl(c, 80, ry - 60, CW - 160, 100, h);
+    T(c, `${p.star ? '★ ' : ''}${(p.title || p.text || 'Page').replace(/\s+/g, ' ').slice(0, 36)}`, 110, ry, READ(34), h ? ACC : INK);
+  });
+}
+
+function otdPage(c, spot, y, ds) {
+  const md = ds.slice(5), [mm, dd] = md.split('-').map(Number);
+  T(c, 'On this day', 85, 165, SERIF(88)); T(c, `${dd} ${MONTHS[mm - 1]}`, CW - 85, 165, READ(46), ACC, 'right');
+  YEARS.filter(yy => yy !== y).sort((a, b) => b - a).forEach((yy, r) => {
+    const ry = 230 + r * 215, key = `${yy}-${md}`, has = byDate[key] || [];
+    const hov = has.length ? spot(70, ry, CW - 140, 200, () => push(visitSpread(yy, key, 0, y))) : false;
+    hl(c, 70, ry, CW - 140, 200, hov);
+    T(c, String(yy), 95, ry + 95, SERIF(70), has.length ? INK : FADE);
+    if (has.length) {
+      const snip = has.map(p => [p.title, p.text].filter(Boolean).join('. ')).join(' ').replace(/\s+/g, ' ');
+      c.font = READ(27); wrapLines(c, snip, CW - 390, 4).forEach((l, k) => T(c, l, 300, ry + 52 + k * 37, READ(27), INK));
+    } else T(c, 'nothing written', 300, ry + 100, READ(32), 'rgba(47,36,24,.28)');
+    c.fillStyle = 'rgba(47,36,24,.1)'; c.fillRect(85, ry + 205, CW - 170, 2);
+  });
+}
+
+function daySpread(y, ds, i = 0) {
+  const ps = byDate[ds] || [], n = ps.length, dates = datesOf(y);
+  const sp = i < n
+    ? { label: nice(ds, false) + (n > 1 ? ` (${i + 1} of ${n})` : ''), L: (c, spot) => photoPage(c, spot, ps[i], ds, n > 1 ? `${i + 1} / ${n}` : ''), R: (c, spot) => textPage(c, spot, ps[i]) }
+    : { label: `${nice(ds, false)}, other years`, L: (c, spot) => daySummary(c, spot, y, ds, ps), R: (c, spot) => otdPage(c, spot, y, ds) };
+  sp.next = () => i < n ? daySpread(y, ds, i + 1) : (d => d ? daySpread(y, d, 0) : null)(dates.find(d => d > ds));
+  sp.prev = () => i > 0 ? daySpread(y, ds, i - 1) : (d => d ? daySpread(y, d, 0) : null)([...dates].reverse().find(d => d < ds));
+  return arrows(sp);
+}
+
+function visitSpread(yy, key, i, fromY) {
+  const ps = byDate[key] || [], p = ps[i];
+  const sp = { label: `${yy}`, L: (c, spot) => photoPage(c, spot, p, key, ''), R: (c, spot) => textPage(c, spot, p, { open: () => jumpTo(yy, key), openLabel: `Open ${yy} book ›` }) };
+  sp.next = () => i + 1 < ps.length ? visitSpread(yy, key, i + 1, fromY) : null;
+  sp.prev = () => i > 0 ? visitSpread(yy, key, i - 1, fromY) : null;
+  return arrows(sp);
+}
+
+function catPages(cat) {
+  if (cat.id === 'starred') return ALLP.filter(p => p.star && !p.pdf).sort((a, b) => a.date < b.date ? -1 : 1);
+  const ids = new Set([cat.id, ...CATS.filter(c => c.parent === cat.id).map(c => c.id)]);
+  return ALLP.filter(p => !p.pdf && (p.cats || []).some(c => ids.has(c))).sort((a, b) => a.date < b.date ? -1 : 1);
+}
+function catSpread(cat, i = 0) {
+  const ps = catPages(cat), subs = CATS.filter(c => c.parent === cat.id);
+  const idxPages = Math.max(1, Math.ceil(ps.length / 8));
+  let sp;
+  if (i < idxPages) {
+    const slice = ps.slice(i * 8, i * 8 + 8);
+    sp = { label: cat.name,
+      L: (c, spot, side) => {
+        T(c, cat.name, CW / 2, 330, SERIF(Math.min(160, Math.round(1600 / Math.max(5, cat.name.length)))), INK, 'center');
+        T(c, ps.length ? `${ps.length} item${ps.length > 1 ? 's' : ''}` : 'No entries yet', CW / 2, 420, READ(36), FADE, 'center');
+        if (subs.length) { T(c, 'Inside this category', 85, 580, SERIF(46));
+          subs.forEach((sub, k) => { const ry = 635 + k * 96, n = catPages(sub).length, h = spot(70, ry, CW - 140, 86, () => push(catSpread(sub, 0)));
+            hl(c, 70, ry, CW - 140, 86, h); T(c, sub.name, 100, ry + 56, READ(36), h ? ACC : INK); T(c, `${n}`, CW - 100, ry + 56, READ(32), FADE, 'right'); }); }
+        folio(c, side, 'i');
+      },
+      R: (c, spot, side) => {
+        T(c, 'Entries', 85, 165, SERIF(76));
+        slice.forEach((p, k) => { const ry = 215 + k * 135, lead = byId[p.id] || p, h = spot(70, ry, CW - 140, 125, () => go(1, catSpread(cat, idxPages + i * 8 + k)));
+          hl(c, 70, ry, CW - 140, 125, h);
+          thumb(c, lead, 140, ry + 62, 80, 105, k % 2 ? .03 : -.03, false);
+          T(c, `${lead.star ? '★ ' : ''}${nice(lead.date)}`, 230, ry + 55, READB(32), h ? ACC : INK);
+          T(c, (lead.title || lead.text || '').replace(/\s+/g, ' ').slice(0, 36), 230, ry + 100, READ(26), FADE); });
+        folio(c, side, 'ii');
+      } };
+  } else {
+    const k = i - idxPages, p = ps[k], yy = +p.date.slice(0, 4);
+    sp = { label: `${nice(p.date, false)} ${yy}`, L: (c, spot) => photoPage(c, spot, p, p.date, `${k + 1} / ${ps.length}`),
+      R: (c, spot) => textPage(c, spot, p, { open: () => jumpTo(yy, p.date), openLabel: `Open ${yy} book ›` }) };
+  }
+  sp.next = () => i + 1 < idxPages + ps.length ? catSpread(cat, i + 1) : null;
+  sp.prev = () => i > 0 ? catSpread(cat, i - 1) : null;
+  return arrows(sp);
+}
+
+// ---------- page flipping ----------
+function bend(s, t, dir) {
+  s.pivot.rotation.y = -Math.PI * t;
+  const pos = s.geo.attributes.position, lift = Math.sin(Math.PI * t);
+  for (let i = 0; i < pos.count; i++) { const xn = s.base[i * 3] / s.span; pos.setZ(i, -dir * lift * .38 * xn * xn + .01 * lift); }
+  pos.needsUpdate = true; s.geo.computeVertexNormals();
+}
+async function show(sp, dir) {
+  const b = reading;
+  if (!dir) { cur = sp; redraw(); return; }
+  busy = true; spots = { L: [], R: [] }; hoverId = null; $('#gl').style.cursor = 'default';
+  const fc = Fc.getContext('2d'), bc = Bc.getContext('2d');
+  if (dir > 0) {
+    fc.drawImage(Rc, 0, 0); render(Bc, 'L', sp.L, false); render(Rc, 'R', sp.R, false);
+    Ft.needsUpdate = Bt.needsUpdate = Rt.needsUpdate = true; b.sheet.pivot.visible = true; bend(b.sheet, 0, 1);
+    await tween(800, t => bend(b.sheet, t, 1));
+  } else {
+    bc.drawImage(Lc, 0, 0); render(Fc, 'R', sp.R, false); render(Lc, 'L', sp.L, false);
+    Ft.needsUpdate = Bt.needsUpdate = Lt.needsUpdate = true; b.sheet.pivot.visible = true; bend(b.sheet, 1, -1);
+    await tween(800, t => bend(b.sheet, 1 - t, -1));
+  }
+  b.sheet.pivot.visible = false; cur = sp; redraw(); busy = false;
+}
+function crumbs() {
+  $('#crumbs').innerHTML = stack.map((s, i) => i === stack.length - 1 ? `<b>${s.label}</b>` : s.label).join(' › ');
+  $('#back').style.display = mode === 'shelf' ? 'none' : 'inline-block';
+  $('#navYears').classList.toggle('on', mode === 'shelf' && camRow === 0);
+  $('#navCats').classList.toggle('on', mode === 'shelf' && camRow === 1);
+  $('#navBooks').classList.toggle('on', mode === 'shelf' && camRow >= 2);
+  $('#hint').textContent = mode === 'shelf'
+    ? '3-Shelf Cupboard: 1. Years (Top) · 2. Categories (Middle) · 3. Individual Books (Below). Click any book!'
+    : 'Arrow keys turn pages · Esc closes book.';
+}
+async function push(sp) { if (busy || !sp) return; stack.push(sp); crumbs(); await show(sp, 1); }
+async function go(dir, to) {
+  if (busy || mode !== 'read' || !cur) return;
+  if (edP) closeEditor();
+  const sp = to || (dir > 0 ? cur.next?.() : cur.prev?.()); if (!sp) return;
+  stack[stack.length - 1] = sp; crumbs(); await show(sp, dir);
+}
+async function back() {
+  if (!$('#addModal').hidden) { $('#addModal').hidden = true; return; }
+  if (!$('#fontModal').hidden) { $('#fontModal').hidden = true; return; }
+  if ($('#lb').style.display === 'flex') return closeLB();
+  if (edP) return closeEditor();
+  if (busy || mode !== 'read') return;
+  if (stack.length > 1) { stack.pop(); crumbs(); await show(stack.at(-1), -1); } else await closeBook();
+}
+
+// ---------- open / close ----------
+const v3 = new THREE.Vector3();
+function readPose(b) {
+  const tanH = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const d = Math.max(b.H * 1.2 / (2 * tanH), (2 * b.W + .2) * 1.2 / (2 * tanH * camera.aspect));
+  return new THREE.Vector3(0, CAM.y - .15, CAM.z - d);
+}
+async function openBook(key, ds) {
+  if (busy || mode !== 'shelf') return;
+  const b = books[key]; if (!b) return;
+  const year = b.year; busy = true; mode = 'anim'; reading = b; hoverBook = null; $('#tip').style.opacity = 0;
+  if (b.pdfBook) stack = [pdfBookSpread(b.pdfBook, 0)];
+  else if (b.cat) stack = [catSpread(b.cat, 0)];
+  else {
+    stack = [yearSpread(year)];
+    if (ds) { const m = +ds.slice(5, 7) - 1; stack.push(monthSpread(year, m), daySpread(year, ds, 0)); }
+  }
+  cur = stack.at(-1); redraw(); crumbs();
+  scene.attach(b.book);
+  const p0 = b.book.position.clone(), q0 = b.book.quaternion.clone(), tgt = readPose(b);
+  const p1 = tgt.clone().setX(-b.W / 2), q1 = new THREE.Quaternion().setFromEuler(new THREE.Euler(-.05, 0, 0));
+  await tween(1000, t => { b.book.position.lerpVectors(p0, p1, t); b.book.position.z += Math.sin(t * Math.PI) * .9; b.book.position.y += Math.sin(t * Math.PI) * .25; b.book.quaternion.slerpQuaternions(q0, q1, t); });
+  await tween(900, t => { b.cover.rotation.y = -Math.PI * t; b.book.position.x = -b.W / 2 * (1 - t); });
+  mode = 'read'; busy = false; crumbs();
+}
+async function closeBook() {
+  const b = reading; busy = true; mode = 'anim'; spots = { L: [], R: [] }; stack = []; crumbs();
+  await tween(800, t => { b.cover.rotation.y = -Math.PI * (1 - t); b.book.position.x = -b.W / 2 * t; });
+  b.holder.attach(b.book);
+  const p0 = b.book.position.clone(), q0 = b.book.quaternion.clone();
+  await tween(900, t => { b.book.position.lerpVectors(p0, v3.set(0, 0, 0), t); b.book.position.z += Math.sin(t * Math.PI) * .6; b.book.quaternion.slerpQuaternions(q0, b.restQ, t); });
+  reading = null; cur = null; mode = 'shelf'; busy = false; crumbs();
+}
+async function jumpTo(year, ds) {
+  if (mode === 'read' && reading.year === year) return push(daySpread(year, ds, 0));
+  if (mode === 'read') await closeBook();
+  await openBook(year, ds);
+}
+
+// ---------- Editor (static-safe via localStorage) ----------
+const DOTS = ['#3fbf8f', '#ef8a4b', '#e8c547', '#e77a8f', '#5b7cf0', '#9a7fd1'];
+const catColor = id => DOTS[[...id].reduce((a, ch) => a + ch.charCodeAt(0), 0) % DOTS.length];
+const ed = $('#ed');
+let edP = null, edCats = new Set(), edFocus = null, edStar = false;
+function openEditor(p0, focus) {
+  const p = byId[p0.id] || p0; edP = p; edCats = new Set(p.cats || []); edStar = !!p.star;
+  edFocus = CATS.find(c => !c.parent && (edCats.has(c.id) || CATS.some(x => x.parent === c.id && edCats.has(x.id))))?.id || null;
+  $('#edDate').textContent = nice(p.date);
+  $('#edTitle').value = p.title || ''; $('#edText').value = p.text || ''; $('#edNote').value = p.note || '';
+  $('#edPics').innerHTML = [p.image && './' + p.image, ...(p.attachments || []).map(a => './' + a)].filter(Boolean).map(s => `<img src="${s}" alt="">`).join('');
+  drawSpaces(); ed.hidden = false;
+  if (focus === 'note') $('#edNote').focus(); else if (focus === 'text') $('#edText').focus();
+}
+function closeEditor() { ed.hidden = true; edP = null; }
+function drawSpaces() {
+  $('#edStar').textContent = edStar ? '★' : '☆'; $('#edStar').setAttribute('aria-pressed', edStar);
+  const pill = c => `<button class="pill" data-cat="${c.id}" aria-pressed="${edCats.has(c.id)}"><i style="--c:${catColor(c.id)}"></i>${c.name.replace(/</g, '&lt;')}</button>`;
+  $('#edSpaces').innerHTML = CATS.filter(c => !c.parent).map(pill).join('');
+}
+ed.onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.cat) { const id = b.dataset.cat; edCats.has(id) ? edCats.delete(id) : edCats.add(id); drawSpaces(); }
+};
+$('#edStar').onclick = () => { edStar = !edStar; drawSpaces(); };
+$('#edX').onclick = closeEditor;
+$('#edPhoto').onclick = () => { if (edP) { const inp = $('#attachIn'); inp.dataset.page = edP.id; inp.click(); } };
+$('#attachIn').onchange = async e => {
+  const inp = e.target, files = [...inp.files]; inp.value = ''; if (!files.length) return;
+  if (!isStaticHost()) {
+    for (const f of files) await fetch(`/api/attach?page=${encodeURIComponent(inp.dataset.page)}&name=${encodeURIComponent(f.name)}`, { method:'POST', body:f }).catch(() => null);
+  }
+  closeEditor();
+};
+async function persistPageMeta(pageId, patch) {
+  const p = byId[pageId];
+  if (p) Object.assign(p, patch);
+  localMeta.pages[pageId] = { ...(localMeta.pages[pageId] || {}), ...patch };
+  saveLocalMeta(localMeta);
+  if (!isStaticHost()) {
+    await fetch('/api/meta', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify({ page: pageId, ...patch }) }).catch(() => null);
+  }
+  if (cur && !busy) redraw();
+}
+async function setMeta(p, patch) { await persistPageMeta(p.id, patch); }
+$('#edSave').onclick = async () => {
+  if (!edP) return;
+  await persistPageMeta(edP.id, { note: $('#edNote').value.trim(), cats: [...edCats], star: edStar, text: $('#edText').value, title: $('#edTitle').value.trim() });
+  closeEditor();
+};
+
+// ---------- Add Book / Journal Entry Modal ----------
+$('#addBtn').onclick = () => {
+  $('#newEntryDate').value = todayStr;
+  $('#addBookMsg').textContent = ''; $('#addEntryMsg').textContent = '';
+  $('#addModal').hidden = false;
+};
+$('#addClose').onclick = () => { $('#addModal').hidden = true; };
+$('#addTabBook').onclick = () => {
+  $('#addTabBook').setAttribute('aria-pressed', 'true'); $('#addTabEntry').setAttribute('aria-pressed', 'false');
+  $('#addBookPane').hidden = false; $('#addEntryPane').hidden = true;
+};
+$('#addTabEntry').onclick = () => {
+  $('#addTabEntry').setAttribute('aria-pressed', 'true'); $('#addTabBook').setAttribute('aria-pressed', 'false');
+  $('#addEntryPane').hidden = false; $('#addBookPane').hidden = true;
+};
+$('#newBookPdf').onchange = e => {
+  const f = e.target.files[0];
+  if (f && !$('#newBookTitle').value) $('#newBookTitle').value = f.name.replace(/\.pdf$/i, '');
+};
+$('#saveBookBtn').onclick = async () => {
+  const file = $('#newBookPdf').files[0];
+  const title = $('#newBookTitle').value.trim();
+  if (!title) { $('#addBookMsg').textContent = 'Enter a book title first.'; return; }
+  const author = $('#newBookAuthor').value.trim() || 'Added by You';
+  const lang = $('#newBookLang').value.trim() || 'English';
+  const overview = $('#newBookOverview').value.trim() || 'Personal book added in MP Bookshelf.';
+  const rawChaps = $('#newBookChaps').value.trim().split('\n').map(l => l.trim()).filter(Boolean);
+  const chapters = rawChaps.length
+    ? rawChaps.map((ln, idx) => { const [t, s] = ln.split('|').map(x => x.trim()); return { num: idx + 1, title: t || `Chapter ${idx + 1}`, start: 1, end: 1, summary: s || t, points: [] }; })
+    : [{ num: 1, title: 'Overview & Notes', start: 1, end: 1, summary: overview, points: [] }];
+  let pdfDataUrl = '';
+  if (file) {
+    pdfDataUrl = await new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result); r.readAsDataURL(file); });
+  }
+  const id = 'CB' + Date.now().toString(36).toUpperCase();
+  const bk = {
+    id, folder: title, title, author, lang, pages: chapters.length, size_mb: file ? +(file.size / 1048576).toFixed(2) : 0,
+    overview, chapters, pdf_data_url: pdfDataUrl, pdf_url: '', cover_url: '', custom: true,
+  };
+  await saveCustomBook(bk);
+  BOOK_LIST.push(bk);
+  placeBookItem(bk, BOOK_LIST.length - 1);
+  bookChat.syncScope();
+  $('#addBookMsg').textContent = `Added "${title}" to the 3D Books Shelf!`;
+  $('#newBookPdf').value = ''; $('#newBookTitle').value = ''; $('#newBookOverview').value = ''; $('#newBookChaps').value = '';
+  camRow = 2; crumbs();
+};
+$('#saveEntryBtn').onclick = async () => {
+  const ds = $('#newEntryDate').value || todayStr;
+  const title = $('#newEntryTitle').value.trim();
+  const text = $('#newEntryText').value.trim();
+  if (!text) { $('#addEntryMsg').textContent = 'Write your entry first.'; return; }
+  const entry = { id: 'LE' + Date.now().toString(36), batch: 'typed', typed: true, date: ds, date_set: ds, title, text, type: 'journal', cats: [] };
+  saveLocalEntry(entry);
+  pages.push(entry); byId[entry.id] = entry; (byDate[ds] ??= []).push(entry);
+  if (!isStaticHost()) {
+    await fetch('/api/entry', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify({ date: ds, title, text, type: 'journal' }) }).catch(() => null);
+  }
+  $('#addEntryMsg').textContent = `Saved entry to ${nice(ds)}!`;
+  $('#newEntryTitle').value = ''; $('#newEntryText').value = '';
+};
+
+// ---------- Font & Theme Settings Modal ----------
+function syncFontModal() {
+  document.querySelectorAll('#fontChoices .choice').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === UI_FONT));
+  document.querySelectorAll('#pageFontChoices .choice').forEach(b => b.setAttribute('aria-pressed', b.dataset.pf === PAGE_FONT));
+  document.querySelectorAll('#lampChoices .choice').forEach(b => b.setAttribute('aria-pressed', (lampOn ? 'on' : 'off') === b.dataset.l));
+}
+$('#setBtn').onclick = () => { syncFontModal(); $('#fontMsg').textContent = ''; $('#fontModal').hidden = false; };
+$('#fontClose').onclick = () => { $('#fontModal').hidden = true; };
+$('#fontChoices').onclick = e => {
+  const b = e.target.closest('.choice'); if (!b) return;
+  UI_FONT = b.dataset.f; localStorage.setItem('mp_ui_font', UI_FONT); applyFontPrefs(); syncFontModal();
+  $('#fontMsg').textContent = 'Font updated!';
+};
+$('#pageFontChoices').onclick = e => {
+  const b = e.target.closest('.choice'); if (!b) return;
+  PAGE_FONT = b.dataset.pf; localStorage.setItem('mp_page_font', PAGE_FONT); syncFontModal();
+  if (cur && !busy) redraw();
+  $('#fontMsg').textContent = 'Book page font updated!';
+};
+$('#lampChoices').onclick = e => {
+  const b = e.target.closest('.choice'); if (!b) return;
+  const want = b.dataset.l === 'on';
+  if (want !== lampOn) pullCord();
+  syncFontModal();
+};
+
+// ---------- Book Chat Integration ----------
+const bookChat = mountBookChat({
+  getBooks: () => BOOK_LIST,
+  getActiveBookId: () => reading?.pdfBook?.id || 'all',
+  onOpenChapter: async (bookId, chIdx, page) => {
+    const bk = BOOK_LIST.find(x => x.id === bookId);
+    if (!bk) return;
+    bookChat.close();
+    if (mode === 'read') await closeBook();
+    camRow = 2;
+    await openBook('bk:' + bookId);
+    const idxPages = Math.max(1, Math.ceil((bk.chapters || []).length / 8));
+    await push(pdfBookSpread(bk, idxPages + chIdx - 1));
+  }
+});
+$('#chatBtn').onclick = () => bookChat.open(reading?.pdfBook?.id || 'all');
+
+// ---------- lightbox & lamp ----------
+function openLB(p, ds) { const lb = $('#lb'); lb.querySelector('img').src = './' + p.image; lb.querySelector('div').textContent = nice(ds); lb.style.display = 'flex'; }
+function closeLB() { $('#lb').style.display = 'none'; }
+$('#lb').onclick = closeLB;
+
+const glowTex = (() => { const c = mk(256, 256), x = c.getContext('2d'), g = x.createRadialGradient(128, 128, 0, 128, 128, 128);
+  g.addColorStop(0, 'rgba(255,214,150,1)'); g.addColorStop(.25, 'rgba(255,150,70,.55)'); g.addColorStop(1, 'rgba(255,120,40,0)'); x.fillStyle = g; x.fillRect(0, 0, 256, 256); return tex(c); })();
+const black = new THREE.MeshStandardMaterial({ color: 0x18130f, metalness: .55, roughness: .4 });
+const oak = new THREE.MeshStandardMaterial({ color: 0x6b4a2e, roughness: .6 });
+const glows = [], shades = [], lights = [];
+const opalGrad = (() => { const c = mk(8, 256), x = c.getContext('2d'), g = x.createLinearGradient(0, 0, 0, 256);
+  g.addColorStop(0, '#4a2c14'); g.addColorStop(.45, '#c98a4c'); g.addColorStop(.8, '#ffd9a6'); g.addColorStop(1, '#fff2dc'); x.fillStyle = g; x.fillRect(0, 0, 8, 256); return tex(c); })();
+const opal = (grad = true) => { const m = new THREE.MeshPhysicalMaterial({ color: 0xe6ded2, roughness: .42, clearcoat: .7, clearcoatRoughness: .22, emissive: 0xffc890, emissiveMap: grad ? opalGrad : null, emissiveIntensity: 0, envMapIntensity: .8 }); shades.push(m); return m; };
+const lathe = (pts, mat, y, parent, seg = 64) => mesh(new THREE.LatheGeometry(pts.map(([x, yy]) => new THREE.Vector2(x, yy)), seg), mat, y, parent);
+const roundDisc = (r, h, c) => { const p = [[0, -h / 2]]; for (let i = 0; i <= 6; i++) { const t = -Math.PI / 2 + i / 6 * Math.PI / 2; p.push([r - c + Math.cos(t) * c, -h / 2 + c + Math.sin(t) * c]); } for (let i = 0; i <= 6; i++) { const t = i / 6 * Math.PI / 2; p.push([r - c + Math.cos(t) * c, h / 2 - c + Math.sin(t) * c]); } p.push([0, h / 2]); return p; };
+const mesh = (geo, mat, y = 0, parent) => { const m = new THREE.Mesh(geo, mat); m.position.y = y; m.castShadow = true; parent && parent.add(m); return m; };
+function addGlow(parent, size, y = 0, sx = 1) { const g = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowTex, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending })); g.scale.set(size * sx, size, 1); g.position.y = y; parent.add(g); glows.push(g); return g; }
+function addLight(parent, power, y = 0) { const l = new THREE.PointLight(0xffa25a, 0, 0, 1.6); l.position.y = y; l.userData.power = power; parent.add(l); lights.push(l); return l; }
+
+const capPts = [[0, 0], [.03, 0], [.034, .012], [.034, .085], [.02, .1], [.006, .104], [0, .104]];
+const lamp = new THREE.Group(); lamp.position.set(-2.55, 3.05, 2.0); scene.add(lamp);
+lathe(capPts, black, .045, lamp, 32); mesh(new THREE.CylinderGeometry(.005, .005, 4, 8), black, 2.15, lamp);
+const puckA = lathe(roundDisc(.17, .056, .022), opal(), .012, lamp), puckB = lathe(roundDisc(.17, .056, .022), opal(), -.085, lamp);
+mesh(new THREE.CylinderGeometry(.1, .1, .045, 48), opal(false), -.036, lamp);
+addGlow(lamp, 1.35, -.04, 1.15); addLight(lamp, 5, -.06);
+const cord = new THREE.Group(); cord.position.set(.035, .07, .02); const CORD = .62, CY = .07;
+mesh(new THREE.CylinderGeometry(.0028, .0028, CORD, 6), new THREE.MeshStandardMaterial({ color: 0xcdbb9a, roughness: .9 }), -CORD / 2, cord);
+mesh(new THREE.SphereGeometry(.02, 16, 12), oak, -CORD - .015, cord);
+const grab = mesh(new THREE.CylinderGeometry(.07, .07, CORD + .15, 8), new THREE.MeshBasicMaterial({ transparent: true, opacity: 0, depthWrite: false }), -CORD / 2 - .04, cord);
+lamp.add(cord);
+
+const lamp2 = new THREE.Group(); lamp2.position.set(2.65, 3.15, 1.6); scene.add(lamp2);
+lathe([[0, 0], [.034, 0], [.04, .03], [.03, .1], [.014, .115], [0, .115]], oak, .095, lamp2, 32); mesh(new THREE.CylinderGeometry(.005, .005, 4, 8), black, 2.2, lamp2);
+const mushPts = []; for (let i = 0; i <= 24; i++) { const t = i / 24 * Math.PI; const sx = Math.sin(t), cy = -Math.cos(t); mushPts.push([.215 * Math.sign(sx) * Math.abs(sx) ** .72, .125 * Math.sign(cy) * Math.abs(cy) ** .9]); }
+mushPts[0][0] = 0; mushPts[mushPts.length - 1][0] = 0;
+const mush = lathe(mushPts, opal(), 0, lamp2);
+addGlow(lamp2, 1.5, -.02, 1.2); addLight(lamp2, 5, -.05);
+
+const table = new THREE.Group(); table.position.set(-2.08, SHELF[1], -.55); scene.add(table);
+mesh(new THREE.CylinderGeometry(.13, .14, .035, 40), black, .018, table);
+mesh(new THREE.CylinderGeometry(.022, .022, .78, 16), black, .41, table);
+const dome = mesh(new THREE.SphereGeometry(.3, 48, 16, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshStandardMaterial({ color: 0x18130f, metalness: .55, roughness: .4, side: THREE.DoubleSide }), .78, table);
+dome.scale.y = .62; mesh(new THREE.SphereGeometry(.028, 16, 12), black, .78 + .3 * .62, table);
+const bulb = mesh(new THREE.SphereGeometry(.05, 20, 16), opal(), .77, table);
+addGlow(table, 1.9, .55, 1.5);
+const pool = new THREE.SpotLight(0xffb070, 0, 5, 1.15, .9, 1.4); pool.position.set(0, .75, 0); pool.target.position.set(0, -1, 0);
+pool.userData.power = 30; table.add(pool, pool.target); lights.push(pool);
+
+const lampHits = [puckA, puckB, grab, mush, dome, bulb];
+const DARK = { bg: new THREE.Color(0x120d0a), wall: new THREE.Color(0x1b120b), hemi: .58, spot: 260, exp: 1.05 };
+const LIGHT = { bg: new THREE.Color(0x4e4038), wall: new THREE.Color(0x6f5f53), hemi: .82, spot: 230, exp: 1.08 };
+const hemi = scene.children.find(o => o.isHemisphereLight);
+let lightAmt = 0, lampOn = false;
+function applyLight(a) {
+  lightAmt = a;
+  scene.background.copy(DARK.bg).lerp(LIGHT.bg, a); scene.fog.color.copy(scene.background);
+  wall.material.color.copy(DARK.wall).lerp(LIGHT.wall, a);
+  hemi.intensity = DARK.hemi + (LIGHT.hemi - DARK.hemi) * a;
+  spot.intensity = DARK.spot + (LIGHT.spot - DARK.spot) * a;
+  renderer.toneMappingExposure = DARK.exp + (LIGHT.exp - DARK.exp) * a;
+  shades.forEach(m => m.emissiveIntensity = a * 1.5); glows.forEach(g => g.material.opacity = a * .8); lights.forEach(l => l.intensity = a * l.userData.power);
+}
+const flick = t => t < .32 ? (Math.random() < .45 ? 0.05 : t * 1.6) * (0.6 + Math.random() * .4) : ease((t - .32) / .68) * .9 + .1;
+let lampBusy = false;
+async function pullCord() {
+  if (lampBusy) return; lampBusy = true;
+  await tween(170, t => { cord.position.y = CY - .09 * t; });
+  lampOn = !lampOn;
+  try { localStorage.setItem('lamp', lampOn ? 'on' : 'off'); } catch (e) {}
+  document.documentElement.dataset.theme = lampOn ? 'light' : 'dark';
+  const from = lightAmt;
+  const spring = tween(520, t => { cord.position.y = CY - .09 * Math.exp(-5 * t) * Math.cos(t * 11); });
+  if (lampOn) await tween(1600, t => applyLight(Math.max(from, flick(t))));
+  else await tween(700, t => applyLight(from * (1 - t)));
+  await spring; lampBusy = false;
+}
+try { if (localStorage.getItem('lamp') === 'on') { lampOn = true; document.documentElement.dataset.theme = 'light'; applyLight(1); } } catch (e) {}
+
+// ---------- input ----------
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(), mouse = { x: 0, y: 0 };
+const tip = $('#tip');
+function overLamp(e) {
+  ndc.set(e.clientX / innerWidth * 2 - 1, -e.clientY / innerHeight * 2 + 1); ray.setFromCamera(ndc, camera);
+  return ray.intersectObjects(lampHits, false).length > 0;
+}
+function pick(e) {
+  ndc.set(e.clientX / innerWidth * 2 - 1, -e.clientY / innerHeight * 2 + 1); ray.setFromCamera(ndc, camera);
+  if (mode === 'shelf') {
+    const allB = yearBooks();
+    const hit = ray.intersectObjects(allB.map(b => b.book), true)[0];
+    if (!hit) return { book: null };
+    let o = hit.object; while (o && !allB.some(b => b.book === o)) o = o.parent;
+    return { book: allB.find(b => b.book === o) };
+  }
+  if (mode === 'read' && !busy) {
+    const hit = ray.intersectObjects([reading.L, reading.R])[0];
+    if (!hit) return {};
+    const side = hit.object === reading.L ? 'L' : 'R', x = hit.uv.x * CW, y = (1 - hit.uv.y) * CH;
+    return { spot: spots[side].find(s => x >= s.x && x <= s.x + s.w && y >= s.y && y <= s.y + s.h) };
+  }
+  return {};
+}
+addEventListener('pointermove', e => {
+  if (demoOn) return;
+  mouse.x = e.clientX / innerWidth - .5; mouse.y = e.clientY / innerHeight - .5;
+  if (overLamp(e)) { $('#gl').style.cursor = 'grab'; tip.innerHTML = lampOn ? 'Turn lamp off' : 'Pull the cord'; tip.style.left = e.clientX + 16 + 'px'; tip.style.top = e.clientY + 16 + 'px'; tip.style.opacity = 1; hoverBook = null; return; }
+  if (mode !== 'shelf') tip.style.opacity = 0;
+  const r = pick(e);
+  if (mode === 'shelf') {
+    hoverBook = r.book;
+    if (r.book) {
+      let label = '', sub = '';
+      if (r.book.pdfBook) {
+        label = r.book.pdfBook.title;
+        sub = `${(r.book.pdfBook.chapters || []).length} chapters · ${r.book.pdfBook.pages}p · ${r.book.pdfBook.lang}`;
+      } else if (r.book.cat) {
+        label = r.book.cat.name;
+        const n = catPages(r.book.cat).length;
+        sub = n ? `${n} items` : 'empty so far';
+      } else {
+        label = String(r.book.year);
+        const ds = datesOf(r.book.year), n = ds.reduce((a, d) => a + byDate[d].length, 0);
+        sub = n ? `${n} entries` : 'empty so far';
+      }
+      tip.innerHTML = `<b>${label.replace(/</g, '&lt;')}</b>${sub}`;
+      tip.style.left = e.clientX + 16 + 'px'; tip.style.top = e.clientY + 16 + 'px'; tip.style.opacity = 1;
+    } else tip.style.opacity = 0;
+    $('#gl').style.cursor = r.book ? 'pointer' : 'default';
+  } else if (mode === 'read' && !busy) {
+    const id = r.spot ? r.spot.id : null;
+    if (id !== hoverId) { hoverId = id; redraw(); }
+    $('#gl').style.cursor = id ? 'pointer' : 'default';
+  }
+});
+addEventListener('click', e => {
+  if (e.target !== $('#gl') || demoOn) return;
+  if (overLamp(e)) return pullCord();
+  const r = pick(e);
+  if (mode === 'shelf' && r.book) openBook(r.book.key);
+  else if (mode === 'read' && r.spot) r.spot.go();
+});
+
+let wheelAcc = 0, wheelLock = 0;
+function scrollRow(d) { const r = Math.max(0, Math.min(maxRow, camRow + d)); if (r !== camRow) { camRow = r; hoverBook = null; crumbs(); } }
+async function jumpCompartment(targetRow) {
+  if (mode === 'read' && !busy) await closeBook();
+  camRow = targetRow; hoverBook = null; crumbs();
+}
+$('#navYears').onclick = () => jumpCompartment(0);
+$('#navCats').onclick = () => jumpCompartment(1);
+$('#navBooks').onclick = () => jumpCompartment(2);
+$('#home').onclick = async () => { closeLB(); if (mode === 'read' && !busy) await closeBook(); camRow = 1; crumbs(); };
+$('#back').onclick = back;
+$('#otd').textContent = `On this day · ${TODAY.getDate()} ${MS[TODAY.getMonth()]}`;
+$('#otd').onclick = () => jumpTo(thisYear, todayStr);
+
+addEventListener('wheel', e => { if (mode !== 'shelf' || !$('#addModal').hidden || !$('#fontModal').hidden) return; wheelAcc += e.deltaY; if (performance.now() < wheelLock || Math.abs(wheelAcc) < 40) return; scrollRow(Math.sign(wheelAcc)); wheelAcc = 0; wheelLock = performance.now() + 500; }, { passive: true });
+addEventListener('keydown', e => { if (e.target.matches?.('input, textarea, select') || demoOn) return;
+  if (mode === 'read' && e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (mode === 'read' && e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+  if (mode === 'shelf' && e.key === 'ArrowDown') { e.preventDefault(); scrollRow(1); } if (mode === 'shelf' && e.key === 'ArrowUp') { e.preventDefault(); scrollRow(-1); }
+  if (e.key === 'Escape' || e.key === 'Backspace') back();
+  if (e.key === 'l' || e.key === 'L') pullCord();
+});
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); if (mode === 'read') reading.book.position.copy(readPose(reading)); });
+
+// ---------- demo tour ----------
+let demoOn = false, demoCam = null, paused = false, demoStop = false, demoPromise = null, demoGrace = 0;
+const STOP = new Error('demo stopped');
+const wait = ms => new Promise((res, rej) => { let left = ms, last = performance.now(); const tick = () => { if (demoStop) return rej(STOP); const now = performance.now(); if (!paused) left -= now - last; last = now; left <= 0 ? res() : setTimeout(tick, 30); }; tick(); });
+const ck = () => { if (demoStop) throw STOP; };
+function demo() {
+  if (demoOn || busy || !BOOK_LIST.length) return;
+  demoStop = false; paused = false; demoGrace = performance.now() + 2000;
+  demoPromise = (async () => {
+    demoOn = true; document.body.classList.add('demo');
+    if (mode === 'read') await closeBook(); ck();
+    camRow = 2; await wait(900); ck();
+    await openBook('bk:' + BOOK_LIST[0].id); ck();
+    await wait(1600); ck();
+    await go(1); ck();
+    await wait(1600); ck();
+    demoOn = false; document.body.classList.remove('demo'); crumbs();
+  })().catch(() => { demoOn = false; document.body.classList.remove('demo'); });
+}
+$('#demo').onclick = () => demo();
+
+// ---------- loop ----------
+const clock = new THREE.Clock(), camLook = LOOK.clone(); let lastNow = performance.now();
+renderer.setAnimationLoop(() => {
+  const now = performance.now(), dt = Math.min(clock.getDelta(), .05);
+  if (paused) for (const tw of tweens) tw.s += now - lastNow;
+  lastNow = now;
+  for (const tw of tweens) { const t = Math.min(1, (now - tw.s) / tw.ms); tw.fn(ease(t)); if (t >= 1) { tweens.delete(tw); tw.r(); } }
+  for (const b of yearBooks()) {
+    const on = mode === 'shelf' && hoverBook === b;
+    b.holder.position.z += ((on ? .55 : 0) - b.holder.position.z) * Math.min(1, dt * 10);
+    b.holder.rotation.x += ((on ? .07 : 0) - b.holder.rotation.x) * Math.min(1, dt * 10);
+  }
+  const k = mode === 'shelf' ? .32 : .06;
+  camera.position.x += (CAM.x + mouse.x * k - camera.position.x) * Math.min(1, dt * 3);
+  camera.position.y += (CAM.y - mouse.y * k * .4 - camera.position.y) * Math.min(1, dt * 3);
+  if (!paused) CAM.y += (1.55 - camRow * ROWH - CAM.y) * Math.min(1, dt * 4); LOOK.y = CAM.y - .2;
+  camera.position.z += (CAM.z - camera.position.z) * Math.min(1, dt * 3);
+  camLook.lerp(LOOK, Math.min(1, dt * 4)); camera.lookAt(camLook);
+  fill.position.copy(camera.position);
+  lamp.rotation.z = Math.sin(now / 1400) * .004; lamp2.rotation.z = Math.sin(now / 1700 + 2) * .004; cord.rotation.z = Math.sin(now / 900 + 1) * .03;
+  fill.intensity += ((mode === 'shelf' ? 0 : 2.2) - fill.intensity) * Math.min(1, dt * 3);
+  renderer.render(scene, camera);
+});
+crumbs();
+$('#load').style.opacity = 0; setTimeout(() => $('#load')?.remove(), 500);
 </script>
 </body>
 </html>
