@@ -83,6 +83,8 @@ export function dataUrlToBlobUrl(dataUrl) {
   for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
   return URL.createObjectURL(new Blob([arr], { type: mime }));
 }
+
+export function getBookChatKey() {
   try { return localStorage.getItem('mp_gemini_key') || ''; } catch { return ''; }
 }
 
@@ -165,9 +167,9 @@ export function mountBookChat({ getBooks, getActiveBookId, onOpenChapter }) {
     #mpChatDrawer .hit small { display:block; color:#9ca3af; font-size:12px; margin-bottom:4px; }
     #mpChatDrawer .hit button { margin-top:6px; border:1px solid #60a5fa; background:rgba(96,165,250,.15); color:#bfdbfe; border-radius:6px; padding:3px 9px; font-size:12px; font-weight:600; cursor:pointer; }
     #mpChatDrawer .hit button:hover { background:#2563eb; color:#fff; }
-    #mpChatDrawer form { display:flex; gap:8px; padding:12px 14px; border-top:1px solid rgba(255,255,255,.12); background:#0f141c; }
-    #mpChatDrawer form input { flex:1; background:#18202b; color:#f3f4f6; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:9px 11px; font:inherit; }
-    #mpChatDrawer form button { border:0; background:#2563eb; color:#fff; border-radius:8px; padding:9px 14px; font-weight:600; cursor:pointer; }
+    #mpChatDrawer #mpChatForm { display:flex; gap:8px; padding:12px 14px; border-top:1px solid rgba(255,255,255,.12); background:#0f141c; }
+    #mpChatDrawer #mpChatForm input { flex:1; background:#18202b; color:#f3f4f6; border:1px solid rgba(255,255,255,.18); border-radius:8px; padding:9px 11px; font:inherit; }
+    #mpChatDrawer #mpChatForm button { border:0; background:#2563eb; color:#fff; border-radius:8px; padding:9px 14px; font-weight:600; cursor:pointer; }
     #mpChatDrawer .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
     #mpChatDrawer .chips button { border:1px solid rgba(255,255,255,.18); background:rgba(255,255,255,.05); color:#d1d5db; border-radius:999px; padding:4px 10px; font-size:12px; cursor:pointer; }
     #mpChatDrawer .chips button:hover { border-color:#60a5fa; color:#fff; }
